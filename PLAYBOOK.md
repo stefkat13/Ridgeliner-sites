@@ -28,6 +28,8 @@ _Nothing proven yet._
 
 ## Open questions (retest)
 
+- Lead yield (Dec 12, all trades): about 1 in 20 strong-review contractors had a business-published email and no working site. The best source was businesses whose own site is broken on phones (old Wix or Google Sites desktop layouts): they still print an email. Do no-website leads ever have findable emails at scale, or do they need another channel? **Retest.**
+
 - Which deadline offer wins, A or B?
 - Do previews get opened? Does opening one predict a reply?
 - Which subject line style gets the most replies?

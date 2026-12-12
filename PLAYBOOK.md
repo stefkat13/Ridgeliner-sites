@@ -11,10 +11,10 @@ Rules for keeping it:
 
 ## Starting assumptions (Dec 11, 2026, untested)
 
-- Audience: roofing contractors in Sun Belt states with 20+ Google reviews and no real website.
-- Offer: $750 flat, live in 48 hours, optional $49/month care plan, free preview first.
-- Channel: personal cold email from a new domain, 20 to 30 a day, ramping slowly, two follow-ups max.
-- Deadline offer test: (A) 3 free months of care plan vs (B) $100 off, both ending Dec 31.
+- Audience: roofers, HVAC, plumbers and landscapers in Sun Belt states with 20+ Google reviews and no real website. Each trade has its own landing page and its own counts.
+- Pricing (set for customer acquisition, not max profit; raise prices if demand is strong): website $497 one time; care plan $29/month; Google Business Profile tune-up $149, or $99 added to a website. Market check on Dec 11: entry-level freelancers charge about $500 to $1,500 for a small site; one-time profile optimization commonly runs $300 to $500.
+- Channel: personal cold email from one new inbox (no budget for more), 15 to 30 a day, ramping slowly, two follow-ups max. Free inbound channels where possible.
+- Deadline offer test: (A) 3 free months of care plan vs (B) $100 off ($397), both ending Dec 31.
 
 ## What worked (keep)
 

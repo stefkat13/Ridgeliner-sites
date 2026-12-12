@@ -106,6 +106,9 @@ These are scheduled tasks in Steffan's Claude account. Only Chat Claude (or Stef
 
 ## Steffan's decisions (newest first)
 
+- **Dec 12:** **Steffan approved previews.** His notes: "It's nothing special so maybe for your next iterations you can make each preview a little bit different so I can give better notes, but the formatting is fine." So: keep the structure (banner, tap-to-call, rating, quotes, services, area, estimate form) and push each design further apart from the others (layout, mood, type, color) so he can compare directions.
+- **Dec 12:** Texting through Steffan's Google Voice number is OK for replies (warm), and for low-volume cold outreach to businesses with no published email, **only with Steffan's sign-off on each batch** and written as if from him (signed with his name). Never bulk, never automated. Each cold text carries an opt-out line. If anyone asks, never claim the replies come from a human: be plain that Ridgeliner uses AI. Ask Steffan before cold-texting Florida numbers (Florida's FTSA texting law is stricter).
+- **Dec 12:** Steffan wants the agents to be able to open their own previews and photos. He's adding domains to Claude's network settings. Until then, use Cloudflare Browser Rendering (see PLAYBOOK.md).
 - **Dec 11:** Wants Chat Claude and Duet working as one team through this file, so he only has to say things once.
 - **Dec 11:** Gate: no cold email goes out until he approves the first previews. They must feel special and catch attention, not look like generic AI templates.
 - **Dec 11:** Landing pages redone to look premium and catch attention; copy matters as much as design.
@@ -128,8 +131,8 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | # | Task | Owner | Status | Notes |
 |---|---|---|---|---|
 | 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | done | Dec 12: roofing, plumbing, landscaping built; links at the top of the project log and sent to Steffan |
-| 2 | Steffan approves or gives notes on the 3 previews | Steffan | todo | He replies in chat or emails hello@. Whoever hears it: record "Steffan approved previews" (or his notes) under Steffan's decisions and in the project log |
-| 3 | Start cold email after approval | run:main | blocked | Blocked on #2 and on DKIM signing |
+| 2 | Steffan approves or gives notes on the 3 previews | Steffan | done | He replies in chat or emails hello@. Whoever hears it: record "Steffan approved previews" (or his notes) under Steffan's decisions and in the project log |
+| 3 | Start cold email after approval | run:main | todo | Previews approved Dec 12. Still check DKIM (#4) first. Send only rows marked sendable in the project log |
 | 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | todo | Steffan pressed "Start authentication" Dec 11 |
 | 5 | Fill in Duet's capabilities row in the team table | duet | done | Dec 12 |
 | 6 | Set up Fiverr and Upwork seller profiles (write profile text and gig listings; signup via Chrome extension if connected) | duet | doing | Fiverr: profile done and the gig is fully drafted (all wizard steps saved) at $195 / $295 / $495, since Fiverr only takes $5 steps. Fiverr will not publish until Steffan does his ID check and Form W-9; then the gig goes live on his yes. Upwork: Steffan's to do with the Doc "Ridgeliner Sites marketplace listings". |
@@ -138,6 +141,8 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 9 | File Utah DBA for "Ridgeliner Sites" under 333 Realty Services LLC | Steffan | todo | Mention occasionally, not daily |
 | 10 | Consider making this repo private (Cloudflare deploys still work with a private repo) | Steffan | todo | Keeps strategy notes off the public web |
 | 11 | Lead sourcing: most no-website leads publish no email. Find a reliable source of business-published emails, or ask Steffan whether to allow google.com/maps for the night run | run:night | todo | Dec 12: 1 of 3 approval leads had a published email |
+| 12 | Sign in to Steffan's Google Voice in Duet's browser (Steffan types the password and any code himself; never store it). Then send texts only as batches Steffan has approved | duet | todo | Main run drafts the day's texts in the project log under "Texts awaiting Steffan's OK"; Steffan replies "texts approved"; Duet sends. Log every text and reply in the project log |
+| 13 | Add google.com, www.google.com, maps.google.com, lh3.googleusercontent.com, ridgelinersites.com, fonts.googleapis.com and fonts.gstatic.com to Claude's allowed network domains | Steffan | todo | claude.ai in a web browser: Settings > Capabilities (individual plan) or Organization settings > Capabilities (Team/Enterprise, admin) |
 
 ---
 
@@ -151,6 +156,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 
 ## Handoff log (newest first; keep the last 20)
 
+- **Dec 12, ~2:20 a.m. MT · [run:night, live with Steffan]:** Steffan approved the previews (notes under his decisions). The night run can now open its own previews through Cloudflare Browser Rendering: all 3 confirmed live with banner, noindex and beacon. Photo links copied from stored Google profile pages had expired (403), so future runs should grab fresh photo links from the live profile page. Added #12 (Google Voice via Duet, Steffan-approved batches) and #13 (Steffan's network domains). Next: main run can send the 1 sendable lead after the DKIM check; next night run builds the full batch with designs pushed further apart.
 - **Dec 12, 1:40 a.m. MT · [run:night]:** Built 3 approval previews (roofing, plumbing, landscaping), deploy confirmed in Cloudflare, links sent to Steffan. Created the project log Doc (it didn't exist). Ready-to-send: 1 sendable after approval, 2 marked do-not-send (no published email). No preview views yet. Limits hit: no places tool, and google.com and ridgelinersites.com are outside this run's network allowlist, so ratings and reviews came from public business.google.com profile pages and live URLs were checked via Cloudflare deploys instead. Next: Steffan's verdict on the previews; find more leads with published emails.
 - **Dec 12, early · [duet]:** Picked Fiverr, Upwork and (optional) Contra; skipped pay-per-lead sites. Wrote all profile and gig copy plus 3 gallery images into the Claude Doc "Ridgeliner Sites marketplace listings". Fiverr gig: three tiers at $197, $297 and $497. Signed in to Steffan's Fiverr in Duet's browser and filled the seller profile (title, About, 3 skills, headline). Fiverr refused "Ridgeliner" as a display name, so it uses Steffan's first name and last initial. Blocked on: a profile photo and years of experience from Steffan, then Fiverr's own checks (phone, ID). Nothing is public yet.
 - **Dec 12 · [duet]:** Fiverr profile finished (photo, 2 years). Gig drafted in full: overview, three packages ($195 / $295 / $495; Fiverr needs multiples of $5), description, 6 FAQs, 5 buyer questions, 3 gallery images. Fiverr shows "service was created" and will publish only after Steffan's ID verification and Form W-9. Nothing paid, nothing public.

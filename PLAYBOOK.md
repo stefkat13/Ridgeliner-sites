@@ -35,6 +35,9 @@ _Nothing proven yet._
 
 ## Setup lessons
 
+- The scheduled runs' own network can't reach ridgelinersites.com, Google or image hosts. Cloudflare's Browser Rendering REST API (through the Cloudflare connector: `POST /accounts/{id}/browser-rendering/content` or `/screenshot`) can. Use it to check that live previews load and to open business photos. To "see" a photo without pulling the image into the conversation, send the screenshot bytes to a Workers AI vision model (`@cf/mistralai/mistral-small-3.1-24b-instruct` worked Dec 12; llava is deprecated). The free tier allows about 1 request per 10 seconds. **Keep.**
+- Photo links (lh3.googleusercontent.com) copied from stored or cached Google profile pages expire and return 403. Take photo links from the live profile page in the same run that uses them. **Keep.**
+
 - Lead research (Dec 12, night run): Google Maps, Facebook and most directory pages can't be read by the scheduled runs. Old Google Business Profile pages at business.google.com/v/... can, and they show the real rating, review count and review text. Search them with `site:business.google.com <trade> <state>`. **Keep.**
 - Finding a business-published email is the bottleneck: on Dec 12, 1 of 3 strong no-website leads had one. Budget most lead time for emails, or find another channel for leads without one. **Retest.**
 

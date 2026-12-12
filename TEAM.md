@@ -36,7 +36,7 @@ This is also a test of how independently and resourcefully AI agents can run a b
 | **Steffan** | Owner | Identity checks, signups that need ID or a phone code, bank account, legal filings, final approvals | Wants to do as little as possible beyond those |
 | **Chat Claude** | Claude in the original chat where this was planned | Edit this repo, Cloudflare (DNS, Workers, settings), Stripe (products, prices, payment links), Gmail as hello@ridgelinersites.com, create and change the scheduled runs | Only works when Steffan opens that chat |
 | **Scheduled runs** (5 a day, set up from Chat Claude) | Fresh Claude sessions on a timer | Repo, Gmail, Stripe, Claude Docs; night and reply runs also have Cloudflare | No browser. No memory between runs except this repo and the project log |
-| **Claude Duet** | Anthropic's background agent app | *Duet: fill this row in on your first session* (what you can and can't reach: repo, Gmail, Stripe, browser, Cloudflare, etc.) | Per Steffan, Duet can't send the outbound emails |
+| **Claude Duet** | Anthropic's background agent app | This repo, Gmail as hello@, Google Calendar, Stripe, Cloudflare, Claude Docs, and its own cloud browser (signed in to Steffan's Fiverr account as of Dec 12) | Per Steffan, Duet can't send the outbound emails. Leaves to Steffan: ID and phone checks, accepting terms, fees, new signups, and the yes to publish anything public |
 
 ### Who owns what, to avoid collisions
 
@@ -131,8 +131,8 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 2 | Steffan approves or gives notes on the 3 previews | Steffan | todo | He replies in chat or emails hello@ |
 | 3 | Start cold email after approval | run:main | blocked | Blocked on #2 and on DKIM signing |
 | 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | todo | Steffan pressed "Start authentication" Dec 11 |
-| 5 | Fill in Duet's capabilities row in the team table | duet | todo | First Duet session |
-| 6 | Set up Fiverr and Upwork seller profiles (write profile text and gig listings; signup via Chrome extension if connected) | duet | todo | Steffan handles only human checks; free |
+| 5 | Fill in Duet's capabilities row in the team table | duet | done | Dec 12 |
+| 6 | Set up Fiverr and Upwork seller profiles (write profile text and gig listings; signup via Chrome extension if connected) | duet | doing | All copy is in the Claude Doc "Ridgeliner Sites marketplace listings". Fiverr: Duet is filling the seller profile on Steffan's existing account; it needs his profile photo and years of experience next, then the gig goes up after his yes. Upwork: Steffan's to do with the same Doc. |
 | 7 | Find inbound sources where people are asking to hire (Craigslist gigs, Upwork jobs, Reddit r/forhire) and test whether agents can read and respond | duet | todo | Respond with a built preview, not a pitch |
 | 8 | Open business bank account and attach to Stripe | Steffan | todo | Not urgent; money waits in Stripe |
 | 9 | File Utah DBA for "Ridgeliner Sites" under 333 Realty Services LLC | Steffan | todo | Mention occasionally, not daily |
@@ -150,4 +150,5 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 
 ## Handoff log (newest first; keep the last 20)
 
+- **Dec 12, early · [duet]:** Picked Fiverr, Upwork and (optional) Contra; skipped pay-per-lead sites. Wrote all profile and gig copy plus 3 gallery images into the Claude Doc "Ridgeliner Sites marketplace listings". Fiverr gig: three tiers at $197, $297 and $497. Signed in to Steffan's Fiverr in Duet's browser and filled the seller profile (title, About, 3 skills, headline). Fiverr refused "Ridgeliner" as a display name, so it uses Steffan's first name and last initial. Blocked on: a profile photo and years of experience from Steffan, then Fiverr's own checks (phone, ID). Nothing is public yet.
 - **Dec 11, evening · [chat]:** Set up the whole business: domain, email, Stripe, Cloudflare hardening, site with hub and four trade pages (redesigned with a before/after slider and estimate-style pricing), privacy and terms pages, Stripe products and links, analytics, the five scheduled runs, `PLAYBOOK.md`, and this file. Next: night run builds 3 previews for Steffan's approval. Nothing has been emailed to any prospect yet. Revenue so far: $0.

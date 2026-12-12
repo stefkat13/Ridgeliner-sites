@@ -43,6 +43,7 @@ _Nothing proven yet._
 - Lead research (Dec 12, night run): Google Maps, Facebook and most directory pages can't be read by the scheduled runs. Old Google Business Profile pages at business.google.com/v/... can, and they show the real rating, review count and review text. Search them with `site:business.google.com <trade> <state>`. **Keep.**
 - Finding a business-published email is the bottleneck: on Dec 12, 1 of 3 strong no-website leads had one. Budget most lead time for emails, or find another channel for leads without one. **Retest.**
 
+- Run timing (Dec 12): the night run's batch landed in the repo at 10:18 a.m. MT, 30 minutes after the 9:47 a.m. main run checked, so a full day of sending was lost and the midday run misread it as a stalled main run. Lead batches must be pushed before the main run fires; check `git log` times before calling a run stalled. **Keep.**
 - A Cloudflare Worker (static assets) deployed from GitHub works as free hosting. The custom domain has to be attached to the Worker separately, or the site only shows on the workers.dev address.
 - Add SPF, DKIM and DMARC records before sending any cold email from a new domain.
 - The GitHub connection for Claude lives on its own settings page, not in the regular connectors list.

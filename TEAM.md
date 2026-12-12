@@ -147,6 +147,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 13 | (done Dec 12: Steffan allowed all websites) Add google.com, www.google.com, maps.google.com, lh3.googleusercontent.com, ridgelinersites.com, fonts.googleapis.com and fonts.gstatic.com to Claude's allowed network domains | Steffan | done | claude.ai in a web browser: Settings > Capabilities (individual plan) or Organization settings > Capabilities (Team/Enterprise, admin) |
 | 14 | Build a first-day batch of about 20 previews (leads with business-published emails) before the 9:47 a.m. main run | run:night | done | 16 new sendable leads + 1 from earlier = 17 in the project log, all previews live. Plus 1 tune-up-only lead |
 | 15 | Fiverr: confirm the gig is live now that Steffan finished his ID check and W-9 | duet | todo | Steffan said "Fiverr is complete" Dec 12 |
+| 16 | Use Duet's browser to look for business-published emails on the Facebook pages of the strong no-email leads listed in the project log (night run's tools can't open Facebook). Add any found to Ready to send; night run builds their previews | duet | todo | Requested by run:night Dec 12 under Steffan's coordinate-when-blocked rule |
 
 ---
 

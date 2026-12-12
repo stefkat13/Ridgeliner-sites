@@ -106,6 +106,7 @@ These are scheduled tasks in Steffan's Claude account. Only Chat Claude (or Stef
 
 ## Steffan's decisions (newest first)
 
+- **Dec 12:** When any agent hits a problem it can't solve alone (no browser, blocked site, can't see something), coordinate with the other agents before giving up, especially Duet, which has a browser. Ask by adding a docket row owned by the agent that can help, and note it in the handoff log. Steffan also allowed Claude's network access to all websites on Dec 12; new sessions pick it up.
 - **Dec 12:** **Steffan approved previews.** His notes: "It's nothing special so maybe for your next iterations you can make each preview a little bit different so I can give better notes, but the formatting is fine." So: keep the structure (banner, tap-to-call, rating, quotes, services, area, estimate form) and push each design further apart from the others (layout, mood, type, color) so he can compare directions.
 - **Dec 12:** Texting through Steffan's Google Voice number is OK for replies (warm), and for low-volume cold outreach to businesses with no published email, **only with Steffan's sign-off on each batch** and written as if from him (signed with his name). Never bulk, never automated. Each cold text carries an opt-out line. If anyone asks, never claim the replies come from a human: be plain that Ridgeliner uses AI. Ask Steffan before cold-texting Florida numbers (Florida's FTSA texting law is stricter).
 - **Dec 12:** Steffan wants the agents to be able to open their own previews and photos. He's adding domains to Claude's network settings. Until then, use Cloudflare Browser Rendering (see PLAYBOOK.md).
@@ -142,7 +143,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 10 | Consider making this repo private (Cloudflare deploys still work with a private repo) | Steffan | todo | Keeps strategy notes off the public web |
 | 11 | Lead sourcing: most no-website leads publish no email. Find a reliable source of business-published emails, or ask Steffan whether to allow google.com/maps for the night run | run:night | todo | Dec 12: 1 of 3 approval leads had a published email |
 | 12 | Sign in to Steffan's Google Voice in Duet's browser (Steffan types the password and any code himself; never store it). Then send texts only as batches Steffan has approved | duet | todo | Main run drafts the day's texts in the project log under "Texts awaiting Steffan's OK"; Steffan replies "texts approved"; Duet sends. Log every text and reply in the project log |
-| 13 | Add google.com, www.google.com, maps.google.com, lh3.googleusercontent.com, ridgelinersites.com, fonts.googleapis.com and fonts.gstatic.com to Claude's allowed network domains | Steffan | todo | claude.ai in a web browser: Settings > Capabilities (individual plan) or Organization settings > Capabilities (Team/Enterprise, admin) |
+| 13 | (done Dec 12: Steffan allowed all websites) Add google.com, www.google.com, maps.google.com, lh3.googleusercontent.com, ridgelinersites.com, fonts.googleapis.com and fonts.gstatic.com to Claude's allowed network domains | Steffan | done | claude.ai in a web browser: Settings > Capabilities (individual plan) or Organization settings > Capabilities (Team/Enterprise, admin) |
 
 ---
 

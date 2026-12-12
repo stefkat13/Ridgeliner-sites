@@ -3,6 +3,8 @@
 The lessons from this experiment that carry forward: what worked, what didn't, and what to skip next time.
 It's written so that any future project (a different trade, a different product) can start from here instead of from zero.
 
+> **Team coordination:** every agent working on this project (scheduled runs, Chat Claude, Claude Duet) must also read **TEAM.md** at the start of each session and update its docket and handoff log before finishing. TEAM.md holds the mission, who does what, Steffan's decisions and the to-do docket. This file holds the lessons learned.
+
 Rules for keeping it:
 - Lessons only. No prospect names, emails, phone numbers or other personal details (this repo is public).
 - Each lesson says what was tried, the result in numbers, and the decision: **keep**, **drop**, or **retest**.

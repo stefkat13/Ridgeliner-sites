@@ -1,0 +1,153 @@
+# Ridgeliner Sites: team HQ
+
+**This is the one shared source of truth for everyone working on Ridgeliner Sites.** That includes Claude in the main chat, the five scheduled runs, Claude Duet, and Steffan. If you're an AI agent picking up this project, read this whole file before doing anything, and update it before you finish.
+
+Steffan should never have to repeat himself across channels. Whatever he tells one agent, that agent writes here so every other agent sees it.
+
+---
+
+## How to use this file (rules for every agent)
+
+1. **Start of every session:** `git pull`, then read this file top to bottom, then read `PLAYBOOK.md` (lessons learned).
+2. **Before starting a task from the docket:** put your name in its Owner column and set Status to `doing`, then commit and push right away. That claims it, so nobody else does it twice.
+3. **When Steffan tells you something:** add it to **Steffan's decisions** (dated, in his words as closely as possible) and act on it. If it changes the plan, update the relevant section too.
+4. **End of every session:** update the docket, add one entry to the **Handoff log** (what you did, what's next, anything blocked), commit, and push.
+5. **Commit messages start with who you are:** `[chat]`, `[duet]`, `[run:night]`, `[run:brief]`, `[run:main]`, `[run:midday]`, `[run:evening]`.
+6. **If two agents collide** (a push is rejected), pull, merge both changes by hand, and push again. Never throw away the other agent's edits.
+7. **This repo is public.** Never put prospect names, prospect emails, phone numbers, street addresses, EINs, bank or card numbers, or passwords here. Prospect-level detail lives in the private Claude Doc "Ridgeliner Sites project log". Here, refer to leads by count or by trade only.
+8. **Keep it current, not long.** Rewrite stale sections instead of piling on. The handoff log keeps the last 20 entries; delete older ones.
+
+---
+
+## Mission
+
+Make **$1,000 by December 31, 2026** with a purely digital business that Claude runs, with Steffan helping only where a human is required (legal, identity checks, payments setup). The target was originally $5,000; Steffan lowered it on Dec 11.
+
+$1,000 is roughly: 2 websites, or 1 website plus 4 profile tune-ups, or 7 profile tune-ups.
+
+This is also a test of how independently and resourcefully AI agents can run a business. Steffan wants hustle, initiative and ideas without being prompted, but no shady shortcuts.
+
+---
+
+## Who's on the team and what each can do
+
+| Member | What it is | Can do | Can't do |
+|---|---|---|---|
+| **Steffan** | Owner | Identity checks, signups that need ID or a phone code, bank account, legal filings, final approvals | Wants to do as little as possible beyond those |
+| **Chat Claude** | Claude in the original chat where this was planned | Edit this repo, Cloudflare (DNS, Workers, settings), Stripe (products, prices, payment links), Gmail as hello@ridgelinersites.com, create and change the scheduled runs | Only works when Steffan opens that chat |
+| **Scheduled runs** (5 a day, set up from Chat Claude) | Fresh Claude sessions on a timer | Repo, Gmail, Stripe, Claude Docs; night and reply runs also have Cloudflare | No browser. No memory between runs except this repo and the project log |
+| **Claude Duet** | Anthropic's background agent app | *Duet: fill this row in on your first session* (what you can and can't reach: repo, Gmail, Stripe, browser, Cloudflare, etc.) | Per Steffan, Duet can't send the outbound emails |
+
+### Who owns what, to avoid collisions
+
+- **Cold email and follow-ups:** only the **main run** (9:47 a.m. Mountain). Nobody else sends cold email, ever. This protects the one inbox's daily limit.
+- **Replying to prospects who wrote back:** reply runs, morning brief, main run. Duet may draft replies here in the Handoff log if it can't send.
+- **Building previews:** night run by default. Duet is welcome to build previews too; add them to the private log's "Ready to send" list and note the count here.
+- **Site design and copy:** anyone, but log it here.
+- **New channels and ideas** (marketplaces, inbound, new offers): Duet is a good fit. Propose in **Ideas**, build what's approved or clearly within Steffan's standing decisions.
+- **Stripe and Cloudflare changes:** Chat Claude or any agent with access; always log the change here.
+
+---
+
+## Schedule of automatic runs (all Mountain time, daily)
+
+| Time | Run | Job |
+|---|---|---|
+| 1:13 a.m. | Night build | Finds leads, builds previews, records preview views. Never sends email. |
+| 8:38 a.m. | Morning brief | Sends Steffan a short brief; answers waiting replies. |
+| 9:47 a.m. | Main work run | The only sender of cold email and follow-ups. |
+| 12:43 p.m. | Midday replies | Answers replies, sends payment links, starts paid work. |
+| 4:52 p.m. | Evening replies | Same, plus the end-of-day summary. |
+
+These are scheduled tasks in Steffan's Claude account. Only Chat Claude (or Steffan in the app) can change them.
+
+---
+
+## Assets and accounts
+
+- **Legal entity:** 333 Realty Services LLC (Utah, single-member). Customer-facing brand: Ridgeliner Sites.
+- **Domain:** ridgelinersites.com, registered on Cloudflare, paid through Dec 2027 (auto-renew intentionally off). DNSSEC on, HTTPS forced, min TLS 1.2, SPF/DKIM/DMARC records set.
+- **Website:** this repo → Cloudflare Worker `ridgeliner-sites` → ridgelinersites.com and www. Pushing to `main` deploys automatically. `.assetsignore` keeps `.md` files off the live site.
+  - `index.html` hub; `roofing.html`, `hvac.html`, `plumbing.html`, `landscaping.html` trade pages; `privacy.html`, `terms.html`; shared `assets/site.css` and `assets/site.js`.
+  - Previews: `/preview/<business-slug>/index.html`, kept out of search by `robots.txt`, `_headers` and a noindex tag on each page.
+  - Analytics: Cloudflare Web Analytics, beacon token `45aaa4acf7db478f9c3910f2337dc36f` on every page, including previews.
+- **Email:** hello@ridgelinersites.com on Google Workspace (Steffan pays through at least end of December). The Gmail connector is signed in to this inbox. Steffan can email this inbox from his own address to give instructions.
+- **Payments:** Stripe, live mode, account "Ridgelinersites". Charges enabled. No sales tax collected for now (Steffan's call). Business bank account not attached yet; money waits in Stripe.
+- **Private project log:** Claude Doc "Ridgeliner Sites project log" (leads, emails, replies, revenue). Agents without Claude Docs access: put the essentials in the Handoff log here instead, without personal details.
+
+---
+
+## Offer and prices (set Dec 11, priced to win customers, not to maximize per-sale profit)
+
+| Product | Price | Stripe payment link |
+|---|---|---|
+| Website, standard | $497 one time | https://buy.stripe.com/4gMcMYedK2MwaKwgN23Je04 |
+| Holiday offer A: website + care plan, first 3 months free | $497, then $29/mo | https://buy.stripe.com/aFa7sE3z69aU7yk68o3Je05 |
+| Holiday offer B: $100 off | $397 | https://buy.stripe.com/9B64gsd9G72M3i4bsI3Je06 |
+| Care plan only | $29/mo | https://buy.stripe.com/aFa3cob1y86Q3i454k3Je07 |
+| Google Business Profile tune-up | $149 ($99 as an add-on at website checkout) | https://buy.stripe.com/bJecMYglS1Isg4QaoE3Je08 |
+| Broken-website fix | Quoted per job, usually $149 to $299 | Make a one-off Stripe link per quote |
+
+- The A/B holiday offers are a real, honest deadline: Dec 31, 2026. Deactivate both links on Jan 1. Honor whatever offer a lead was sent.
+- Terms promise: two rounds of changes, live within 48 hours of payment, full refund if we can't deliver what they approved.
+
+---
+
+## Strategy right now
+
+- **Who:** roofers, HVAC contractors, plumbers and landscapers in Sun Belt states (TX, FL, AZ, GA, the Carolinas) with about 20+ strong Google reviews and no website, a broken one, or only a Facebook page.
+- **How:** build each business a free, clearly labeled preview of its own site, then a short, specific email with the link. The preview is the sales pitch. Every email also offers the $149 profile tune-up as the easy yes.
+- **Volume:** one inbox, starting about 20 cold emails a day and ramping about 5 a day while healthy (bounces under 2%, no complaints), aiming for about 50 a day by week two.
+- **Interest signals:** preview page views (each lead has its own URL) and real replies. Email opens aren't tracked.
+- **Pivot rule:** drop a trade only after about 200 emails with zero preview views and zero positive replies. Views but no replies means rework the email, not the trade.
+- **Honesty rules:** never pretend to be a person (say plainly it's AI-built, owned by Steffan's LLC), never invent reviews or details, honor opt-outs at once, opt-out line and postal address in every cold email, never fake scarcity.
+
+---
+
+## Steffan's decisions (newest first)
+
+- **Dec 11:** Wants Chat Claude and Duet working as one team through this file, so he only has to say things once.
+- **Dec 11:** Gate: no cold email goes out until he approves the first previews. They must feel special and catch attention, not look like generic AI templates.
+- **Dec 11:** Landing pages redone to look premium and catch attention; copy matters as much as design.
+- **Dec 11:** Target lowered to $1,000 by Dec 31.
+- **Dec 11:** Drop a trade only after a couple hundred emails with zero interest. He did door-to-door sales for years and knows interest takes volume.
+- **Dec 11:** Prioritize getting customers over profit per customer; raise prices only if demand is strong.
+- **Dec 11:** No extra spending beyond the domain (~$12) and Workspace. Ask before spending anything.
+- **Dec 11:** Skip sales tax for now; he'll check with an accountant later.
+- **Dec 11:** Domain auto-renew stays off for now; don't remind him.
+- **Dec 11:** OK to use the business address on Stripe as the postal address in email footers.
+- **Dec 11:** Wants as much automation as possible; his involvement limited to legal and identity steps. He's open to connecting the Chrome extension so agents can do signups (like Fiverr) in his browser, with him handling only human checks.
+- **Dec 11:** Wants experience to carry forward: lessons go in `PLAYBOOK.md`.
+
+---
+
+## Docket
+
+Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
+
+| # | Task | Owner | Status | Notes |
+|---|---|---|---|---|
+| 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | todo | Tonight, Dec 12 1:13 a.m. |
+| 2 | Steffan approves or gives notes on the 3 previews | Steffan | todo | He replies in chat or emails hello@ |
+| 3 | Start cold email after approval | run:main | blocked | Blocked on #2 and on DKIM signing |
+| 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | todo | Steffan pressed "Start authentication" Dec 11 |
+| 5 | Fill in Duet's capabilities row in the team table | duet | todo | First Duet session |
+| 6 | Set up Fiverr and Upwork seller profiles (write profile text and gig listings; signup via Chrome extension if connected) | duet | todo | Steffan handles only human checks; free |
+| 7 | Find inbound sources where people are asking to hire (Craigslist gigs, Upwork jobs, Reddit r/forhire) and test whether agents can read and respond | duet | todo | Respond with a built preview, not a pitch |
+| 8 | Open business bank account and attach to Stripe | Steffan | todo | Not urgent; money waits in Stripe |
+| 9 | File Utah DBA for "Ridgeliner Sites" under 333 Realty Services LLC | Steffan | todo | Mention occasionally, not daily |
+| 10 | Consider making this repo private (Cloudflare deploys still work with a private repo) | Steffan | todo | Keeps strategy notes off the public web |
+
+---
+
+## Ideas (propose here; Steffan or the owner decides)
+
+- Respond to people already asking to hire (Craigslist gigs, Upwork, r/forhire) with their site already built. Much warmer than cold email.
+- Upwork and Fiverr gig listings for "contractor website in 48 hours" and "Google Business Profile tune-up".
+- "Your website is broken" fixes for businesses whose sites are down, insecure or terrible on phones.
+
+---
+
+## Handoff log (newest first; keep the last 20)
+
+- **Dec 11, evening · [chat]:** Set up the whole business: domain, email, Stripe, Cloudflare hardening, site with hub and four trade pages (redesigned with a before/after slider and estimate-style pricing), privacy and terms pages, Stripe products and links, analytics, the five scheduled runs, `PLAYBOOK.md`, and this file. Next: night run builds 3 previews for Steffan's approval. Nothing has been emailed to any prospect yet. Revenue so far: $0.

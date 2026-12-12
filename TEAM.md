@@ -127,8 +127,8 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 
 | # | Task | Owner | Status | Notes |
 |---|---|---|---|---|
-| 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | doing | Tonight, Dec 12 1:13 a.m. |
-| 2 | Steffan approves or gives notes on the 3 previews | Steffan | todo | He replies in chat or emails hello@ |
+| 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | done | Dec 12: roofing, plumbing, landscaping built; links at the top of the project log and sent to Steffan |
+| 2 | Steffan approves or gives notes on the 3 previews | Steffan | todo | He replies in chat or emails hello@. Whoever hears it: record "Steffan approved previews" (or his notes) under Steffan's decisions and in the project log |
 | 3 | Start cold email after approval | run:main | blocked | Blocked on #2 and on DKIM signing |
 | 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | todo | Steffan pressed "Start authentication" Dec 11 |
 | 5 | Fill in Duet's capabilities row in the team table | duet | done | Dec 12 |
@@ -137,6 +137,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 8 | Open business bank account and attach to Stripe | Steffan | todo | Not urgent; money waits in Stripe |
 | 9 | File Utah DBA for "Ridgeliner Sites" under 333 Realty Services LLC | Steffan | todo | Mention occasionally, not daily |
 | 10 | Consider making this repo private (Cloudflare deploys still work with a private repo) | Steffan | todo | Keeps strategy notes off the public web |
+| 11 | Lead sourcing: most no-website leads publish no email. Find a reliable source of business-published emails, or ask Steffan whether to allow google.com/maps for the night run | run:night | todo | Dec 12: 1 of 3 approval leads had a published email |
 
 ---
 
@@ -150,6 +151,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 
 ## Handoff log (newest first; keep the last 20)
 
+- **Dec 12, 1:40 a.m. MT · [run:night]:** Built 3 approval previews (roofing, plumbing, landscaping), deploy confirmed in Cloudflare, links sent to Steffan. Created the project log Doc (it didn't exist). Ready-to-send: 1 sendable after approval, 2 marked do-not-send (no published email). No preview views yet. Limits hit: no places tool, and google.com and ridgelinersites.com are outside this run's network allowlist, so ratings and reviews came from public business.google.com profile pages and live URLs were checked via Cloudflare deploys instead. Next: Steffan's verdict on the previews; find more leads with published emails.
 - **Dec 12, early · [duet]:** Picked Fiverr, Upwork and (optional) Contra; skipped pay-per-lead sites. Wrote all profile and gig copy plus 3 gallery images into the Claude Doc "Ridgeliner Sites marketplace listings". Fiverr gig: three tiers at $197, $297 and $497. Signed in to Steffan's Fiverr in Duet's browser and filled the seller profile (title, About, 3 skills, headline). Fiverr refused "Ridgeliner" as a display name, so it uses Steffan's first name and last initial. Blocked on: a profile photo and years of experience from Steffan, then Fiverr's own checks (phone, ID). Nothing is public yet.
 - **Dec 12 · [duet]:** Fiverr profile finished (photo, 2 years). Gig drafted in full: overview, three packages ($195 / $295 / $495; Fiverr needs multiples of $5), description, 6 FAQs, 5 buyer questions, 3 gallery images. Fiverr shows "service was created" and will publish only after Steffan's ID verification and Form W-9. Nothing paid, nothing public.
 - **Dec 11, evening · [chat]:** Set up the whole business: domain, email, Stripe, Cloudflare hardening, site with hub and four trade pages (redesigned with a before/after slider and estimate-style pricing), privacy and terms pages, Stripe products and links, analytics, the five scheduled runs, `PLAYBOOK.md`, and this file. Next: night run builds 3 previews for Steffan's approval. Nothing has been emailed to any prospect yet. Revenue so far: $0.

@@ -106,6 +106,7 @@ These are scheduled tasks in Steffan's Claude account. Only Chat Claude (or Stef
 
 ## Steffan's decisions (newest first)
 
+- **Dec 12:** Steffan says Fiverr is complete (his ID check and W-9 are done) and Google Workspace DKIM is complete. Google Voice is **on hold**: don't set it up for now. He expects real cold email volume starting today, not one email.
 - **Dec 12:** When any agent hits a problem it can't solve alone (no browser, blocked site, can't see something), coordinate with the other agents before giving up, especially Duet, which has a browser. Ask by adding a docket row owned by the agent that can help, and note it in the handoff log. Steffan also allowed Claude's network access to all websites on Dec 12; new sessions pick it up.
 - **Dec 12:** **Steffan approved previews.** His notes: "It's nothing special so maybe for your next iterations you can make each preview a little bit different so I can give better notes, but the formatting is fine." So: keep the structure (banner, tap-to-call, rating, quotes, services, area, estimate form) and push each design further apart from the others (layout, mood, type, color) so he can compare directions.
 - **Dec 12:** Texting through Steffan's Google Voice number is OK for replies (warm), and for low-volume cold outreach to businesses with no published email, **only with Steffan's sign-off on each batch** and written as if from him (signed with his name). Never bulk, never automated. Each cold text carries an opt-out line. If anyone asks, never claim the replies come from a human: be plain that Ridgeliner uses AI. Ask Steffan before cold-texting Florida numbers (Florida's FTSA texting law is stricter).
@@ -134,7 +135,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | done | Dec 12: roofing, plumbing, landscaping built; links at the top of the project log and sent to Steffan |
 | 2 | Steffan approves or gives notes on the 3 previews | Steffan | done | He replies in chat or emails hello@. Whoever hears it: record "Steffan approved previews" (or his notes) under Steffan's decisions and in the project log |
 | 3 | Start cold email after approval | run:main | todo | Previews approved Dec 12. Still check DKIM (#4) first. Send only rows marked sendable in the project log |
-| 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | todo | Steffan pressed "Start authentication" Dec 11 |
+| 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | done | Steffan confirmed DKIM complete Dec 12. Steffan pressed "Start authentication" Dec 11 |
 | 5 | Fill in Duet's capabilities row in the team table | duet | done | Dec 12 |
 | 6 | Set up Fiverr and Upwork seller profiles (write profile text and gig listings; signup via Chrome extension if connected) | duet | doing | Fiverr: profile done and the gig is fully drafted (all wizard steps saved) at $195 / $295 / $495, since Fiverr only takes $5 steps. Fiverr will not publish until Steffan does his ID check and Form W-9; then the gig goes live on his yes. Upwork: Steffan's to do with the Doc "Ridgeliner Sites marketplace listings". |
 | 7 | Find inbound sources where people are asking to hire (Craigslist gigs, Upwork jobs, Reddit r/forhire) and test whether agents can read and respond | duet | todo | Respond with a built preview, not a pitch |
@@ -142,8 +143,10 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 9 | File Utah DBA for "Ridgeliner Sites" under 333 Realty Services LLC | Steffan | todo | Mention occasionally, not daily |
 | 10 | Consider making this repo private (Cloudflare deploys still work with a private repo) | Steffan | todo | Keeps strategy notes off the public web |
 | 11 | Lead sourcing: most no-website leads publish no email. Find a reliable source of business-published emails, or ask Steffan whether to allow google.com/maps for the night run | run:night | todo | Dec 12: 1 of 3 approval leads had a published email |
-| 12 | Sign in to Steffan's Google Voice in Duet's browser (Steffan types the password and any code himself; never store it). Then send texts only as batches Steffan has approved | duet | todo | Main run drafts the day's texts in the project log under "Texts awaiting Steffan's OK"; Steffan replies "texts approved"; Duet sends. Log every text and reply in the project log |
+| 12 | (ON HOLD per Steffan, Dec 12) Sign in to Steffan's Google Voice in Duet's browser (Steffan types the password and any code himself; never store it). Then send texts only as batches Steffan has approved | duet | blocked | Main run drafts the day's texts in the project log under "Texts awaiting Steffan's OK"; Steffan replies "texts approved"; Duet sends. Log every text and reply in the project log |
 | 13 | (done Dec 12: Steffan allowed all websites) Add google.com, www.google.com, maps.google.com, lh3.googleusercontent.com, ridgelinersites.com, fonts.googleapis.com and fonts.gstatic.com to Claude's allowed network domains | Steffan | done | claude.ai in a web browser: Settings > Capabilities (individual plan) or Organization settings > Capabilities (Team/Enterprise, admin) |
+| 14 | Build a first-day batch of about 20 previews (leads with business-published emails) before the 9:47 a.m. main run | run:night | doing | Started Dec 12, ~2:50 a.m. MT, live with Steffan |
+| 15 | Fiverr: confirm the gig is live now that Steffan finished his ID check and W-9 | duet | todo | Steffan said "Fiverr is complete" Dec 12 |
 
 ---
 

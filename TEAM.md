@@ -127,7 +127,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 
 | # | Task | Owner | Status | Notes |
 |---|---|---|---|---|
-| 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | todo | Tonight, Dec 12 1:13 a.m. |
+| 1 | Build first 3 previews (three different trades) and send Steffan the links for approval | run:night | doing | Tonight, Dec 12 1:13 a.m. |
 | 2 | Steffan approves or gives notes on the 3 previews | Steffan | todo | He replies in chat or emails hello@ |
 | 3 | Start cold email after approval | run:main | blocked | Blocked on #2 and on DKIM signing |
 | 4 | Confirm Google Workspace DKIM is signing outgoing mail | run:main | todo | Steffan pressed "Start authentication" Dec 11 |

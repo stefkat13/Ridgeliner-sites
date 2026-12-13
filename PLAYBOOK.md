@@ -48,6 +48,8 @@ _Nothing proven yet._
 - Facebook business pages were readable without login early in the Dec 13 run, then began showing a login wall. Don't try to get around it. **Retest.**
 - Competitors are doing the same thing: search results for some no-website plumbers already show other people's spec sites on pages.dev. Speed and quality of the preview matter. **Keep in mind.**
 - Run timing (Dec 12): the night run's batch landed in the repo at 10:18 a.m. MT, 30 minutes after the 9:47 a.m. main run checked, so a full day of sending was lost and the midday run misread it as a stalled main run. Lead batches must be pushed before the main run fires; check `git log` times before calling a run stalled. **Keep.**
+- Check the sender display name on the first sent message (Dec 13): a Google Workspace account sends under its user's personal name unless the name is changed, which can make cold email look like it comes from a person. Set the brand name before sending, or say plainly in the footer that the email is made with AI. **Keep.**
+- Scheduled tasks only get repo access if they were created from a chat that attached the repo (Dec 13: brief and main runs couldn't push; midday and night could). Write handoffs into the private project log as a fallback and let a run that can push relay them. **Keep.**
 - A Cloudflare Worker (static assets) deployed from GitHub works as free hosting. The custom domain has to be attached to the Worker separately, or the site only shows on the workers.dev address.
 - Add SPF, DKIM and DMARC records before sending any cold email from a new domain.
 - The GitHub connection for Claude lives on its own settings page, not in the regular connectors list.

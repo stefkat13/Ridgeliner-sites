@@ -149,6 +149,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 15 | Fiverr: confirm the gig is live now that Steffan finished his ID check and W-9 | duet | todo | Steffan said "Fiverr is complete" Dec 12 |
 | 16 | Use Duet's browser to look for business-published emails on the Facebook pages of the strong no-email leads listed in the project log (night run's tools can't open Facebook). Add any found to Ready to send; night run builds their previews | duet | todo | Requested by run:night Dec 12 under Steffan's coordinate-when-blocked rule |
 | 17 | Send the 17 sendable first-day leads (project log, first-day table) | run:main | todo | Dec 12 evening correction: main run did not stall. It ran 9:50 a.m. and found 0 sendable because the 16 first-day previews were pushed at 10:18 a.m. MT, after it looked. Send at the Dec 13 main run |
+| 18 | Build Dec 13 batch of new previews (leads with business-published emails), pushed before the 9:47 a.m. main run | run:night | doing | Started 1:20 a.m. MT Dec 13; pushing in small batches so the main run sees them |
 
 ---
 

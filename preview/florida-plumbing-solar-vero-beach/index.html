@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Florida Plumbing &amp; Solar LLC · Vero Beach</title>
+<meta name="description" content="Florida Plumbing & Solar LLC: commercial and residential plumbing, remodels, and plumbing and solar for new construction across the Treasure Coast. Call (772) 907-5001.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sun:#ffc531;
+  --sun-soft:#ffe8a3;
+  --citrus:#ff9f1c;
+  --teal:#0a7f7a;
+  --sea:#065a5a;
+  --abyss:#033838;
+  --foam:#f2fbf9;
+  --sand:#fff9ec;
+  --ink:#14302f;
+  --muted:#4b6362;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Outfit,system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.deco{font-family:Limelight,Georgia,serif;font-weight:400}
+
+.preview-bar{background:var(--abyss);color:#d5efec;font-size:14px;line-height:1.45;padding:9px 16px;text-align:center}
+.preview-bar a{color:var(--sun);font-weight:600}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .disc{width:42px;height:42px;border-radius:50%;flex:none;background:conic-gradient(from 0deg,var(--sun) 0 25%,var(--teal) 25% 50%,var(--sun) 50% 75%,var(--teal) 75% 100%);border:3px solid var(--ink)}
+.logo b{font-family:Limelight,serif;font-weight:400;font-size:22px;line-height:1.05;display:block}
+.logo small{font-size:13px;color:var(--muted);font-weight:500}
+.top-call{text-decoration:none;font-weight:700;background:var(--ink);color:var(--sun);padding:10px 18px;border-radius:6px;white-space:nowrap;font-size:16px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:24px 0 72px}
+.hero h1{font-family:Limelight,serif;font-weight:400;font-size:clamp(44px,6.2vw,84px);line-height:1.02;color:var(--sea)}
+.hero .lede{margin-top:22px;font-size:20px;color:var(--muted);max-width:38ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-weight:700;font-size:18px;text-decoration:none;padding:16px 26px;border-radius:6px;border:0;cursor:pointer}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn-sun:hover{transform:translate(1px,1px);box-shadow:3px 3px 0 var(--ink)}
+.btn-out{color:var(--sea);box-shadow:inset 0 0 0 2px var(--sea)}
+.rate{display:flex;align-items:center;gap:12px;margin-top:26px;font-weight:600}
+.rate .st{display:flex;gap:2px;color:var(--citrus)}
+.rate .st svg{width:20px;height:20px}
+
+/* sunset poster */
+.poster{position:relative;aspect-ratio:4/5;border-radius:220px 220px 10px 10px;overflow:hidden;border:4px solid var(--ink);box-shadow:12px 12px 0 var(--teal);
+  background:linear-gradient(180deg,#fff3c4 0%,#ffe08a 38%,#ffc531 55%,var(--teal) 55.3%,var(--sea) 100%)}
+.poster .rays{position:absolute;left:50%;top:55%;width:200%;aspect-ratio:1;transform:translate(-50%,-50%);
+  background:repeating-conic-gradient(from 0deg,rgba(255,159,28,.28) 0 6deg,transparent 6deg 15deg);
+  -webkit-mask:linear-gradient(#000 0 50%,transparent 50%);mask:linear-gradient(#000 0 50%,transparent 50%)}
+.poster .sun{position:absolute;left:50%;top:55%;width:52%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle at 50% 40%,#fff5cf,var(--sun) 55%,var(--citrus));
+  -webkit-mask:linear-gradient(#000 0 50%,transparent 50%);mask:linear-gradient(#000 0 50%,transparent 50%)}
+.poster .waves{position:absolute;left:0;right:0;bottom:0;top:55%}
+.poster .waves i{display:block;height:3px;background:rgba(255,232,163,.75);margin:18px auto 0;border-radius:3px}
+.poster .waves i:nth-child(1){width:46%;margin-top:14px}
+.poster .waves i:nth-child(2){width:34%}
+.poster .waves i:nth-child(3){width:22%}
+.poster .waves i:nth-child(4){width:12%}
+.poster .tag{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:var(--sand);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:10px 20px;text-align:center;white-space:nowrap}
+.poster .tag b{font-family:Limelight,serif;font-weight:400;font-size:30px;line-height:1;margin-right:6px}
+.poster .tag span{font-weight:600;font-size:15px}
+
+/* deco divider */
+.deco-rule{height:22px;background:
+  linear-gradient(var(--ink),var(--ink)) 0 4px/100% 3px no-repeat,
+  linear-gradient(var(--ink),var(--ink)) 0 15px/100% 3px no-repeat}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr}
+.half{padding:80px 56px}
+.half-plumb{background:var(--sea);color:#e7f6f4}
+.half-solar{background:var(--sun);color:var(--ink);position:relative;overflow:hidden}
+.half-solar::before{content:"";position:absolute;right:-140px;top:-140px;width:380px;aspect-ratio:1;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.35) 0 8deg,transparent 8deg 20deg)}
+.half h2{font-family:Limelight,serif;font-weight:400;font-size:clamp(36px,4.2vw,54px);line-height:1.05;position:relative}
+.half-plumb h2{color:var(--sun)}
+.half p.intro{margin-top:14px;font-size:18px;max-width:40ch;position:relative}
+.half-plumb p.intro{color:#c6e6e2}
+.svc{list-style:none;margin-top:30px;position:relative}
+.svc li{padding:18px 0;border-top:2px solid rgba(255,255,255,.18)}
+.half-solar .svc li{border-top-color:rgba(20,48,47,.25)}
+.svc h3{font-size:21px;font-weight:700;line-height:1.3}
+.svc p{font-size:16px;margin-top:4px;opacity:.85}
+
+/* emergency strip */
+.urgent{background:var(--ink);color:#fff;padding:28px 0}
+.urgent .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px}
+.urgent p{font-size:20px;font-weight:600;max-width:52ch}
+.urgent a{font-family:Limelight,serif;color:var(--sun);font-size:34px;text-decoration:none;white-space:nowrap}
+
+/* reviews */
+.reviews{padding:96px 0;background:var(--foam)}
+.reviews h2,.est h2,.area h2{font-family:Limelight,serif;font-weight:400;font-size:clamp(34px,4.4vw,54px);line-height:1.05;color:var(--sea)}
+.rhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.rhead .big{display:flex;align-items:baseline;gap:10px}
+.rhead .big b{font-family:Limelight,serif;font-weight:400;font-size:64px;color:var(--citrus);line-height:1}
+.rhead .big span{font-weight:600;color:var(--muted)}
+.rlist{margin-top:44px;display:grid;gap:0}
+.rlist blockquote{display:grid;grid-template-columns:90px 1fr auto;gap:24px;align-items:center;padding:28px 0;border-top:3px double var(--teal)}
+.rlist blockquote:last-child{border-bottom:3px double var(--teal)}
+.rlist .num{font-family:Limelight,serif;font-size:48px;color:var(--sun);-webkit-text-stroke:1.5px var(--ink);line-height:1}
+.rlist p{font-size:25px;font-weight:500;line-height:1.35}
+.rlist cite{font-style:normal;color:var(--muted);font-size:15px;white-space:nowrap}
+
+/* area */
+.area{padding:88px 0}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.area p{margin-top:16px;color:var(--muted);font-size:18px;max-width:44ch}
+.towns{display:flex;flex-wrap:wrap;gap:12px}
+.towns span{font-family:Limelight,serif;font-size:26px;padding:12px 22px;border:3px solid var(--ink);border-radius:999px;background:#fff}
+.towns span:nth-child(1){background:var(--sun)}
+.towns span:nth-child(2){background:var(--teal);color:#fff}
+.addr{margin-top:22px;font-weight:600}
+
+/* estimate */
+.est{background:linear-gradient(180deg,var(--sea),var(--abyss));color:#e7f6f4;padding:96px 0 110px}
+.est h2{color:var(--sun)}
+.est-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.est p{margin-top:16px;font-size:18px;color:#c6e6e2;max-width:38ch}
+.est .phone{display:block;margin-top:24px;font-family:Limelight,serif;font-size:42px;color:#fff;text-decoration:none;line-height:1.1}
+form{background:var(--sand);color:var(--ink);border:4px solid var(--ink);box-shadow:10px 10px 0 var(--sun);border-radius:10px;padding:32px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,textarea{font:inherit;font-size:17px;padding:14px 16px;border:2px solid #c9d9d6;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--teal)}
+textarea{min-height:120px;resize:vertical}
+.thanks{display:none;background:var(--sun-soft);border-radius:6px;padding:14px 16px;font-weight:700}
+
+footer{background:var(--abyss);color:#a9cfcb;padding:36px 0 120px;font-size:15px;border-top:3px solid var(--sun)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer b{font-family:Limelight,serif;font-weight:400;color:#fff;font-size:22px}
+
+.sticky{display:none}
+
+@media (max-width:960px){
+  .hero,.area-grid,.est-grid{grid-template-columns:1fr;gap:40px}
+  .poster{max-width:420px;width:100%;justify-self:center}
+  .split{grid-template-columns:1fr}
+  .half{padding:64px 32px}
+  .rlist blockquote{grid-template-columns:60px 1fr;gap:16px}
+  .rlist cite{grid-column:2}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .logo small{display:none}
+  .logo b{font-size:18px}
+  .logo .disc{width:34px;height:34px}
+  .top-call{padding:9px 12px;font-size:15px}
+  .hero{padding:12px 0 56px}
+  .hero h1{font-size:44px}
+  .hero .lede{font-size:18px;margin-top:16px}
+  .ctas{margin-top:22px}
+  .ctas .btn{width:100%}
+  .poster{border-radius:160px 160px 10px 10px;box-shadow:8px 8px 0 var(--teal);max-width:330px}
+  .poster .tag b{font-size:24px}
+  .half{padding:56px 18px}
+  .reviews,.area,.est{padding:64px 0}
+  .rlist .num{font-size:36px}
+  .rlist p{font-size:21px}
+  .urgent a{font-size:28px}
+  .towns span{font-size:20px;padding:10px 16px}
+  .est .phone{font-size:34px}
+  form{padding:22px 18px;box-shadow:6px 6px 0 var(--sun)}
+  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;align-items:center;gap:10px;background:var(--sun);color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;padding:16px;border-radius:8px;border:3px solid var(--ink);box-shadow:0 10px 28px rgba(3,56,56,.35)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol></defs></svg>
+
+<div class="preview-bar">This is a free preview made by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a> for Florida Plumbing &amp; Solar LLC. Nothing here is live until you say so.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top"><span class="disc" aria-hidden="true"></span><span><b>Florida Plumbing &amp; Solar</b><small>Vero Beach · Treasure Coast</small></span></a>
+    <a class="top-call" href="tel:+17729075001">(772) 907-5001</a>
+  </header>
+
+  <section class="hero" id="top">
+    <div>
+      <h1>Vero Beach plumbers who also speak solar.</h1>
+      <p class="lede">Service calls, remodels and new construction for homes and businesses up and down the Treasure Coast, with plumbing and solar planned together on new builds.</p>
+      <div class="ctas">
+        <a class="btn btn-sun" href="tel:+17729075001"><svg width="20" height="20"><use href="#ph"/></svg>Call (772) 907-5001</a>
+        <a class="btn btn-out" href="#estimate">Get an estimate</a>
+      </div>
+      <div class="rate"><span class="st"><svg><use href="#s"/></svg><svg><use href="#s"/></svg><svg><use href="#s"/></svg><svg><use href="#s"/></svg><svg><use href="#s"/></svg></span>5.0 from 40 Google reviews</div>
+    </div>
+    <div class="poster" aria-hidden="true">
+      <div class="rays"></div>
+      <div class="sun"></div>
+      <div class="waves"><i></i><i></i><i></i><i></i></div>
+      <div class="tag"><b>5.0</b><span>40 Google reviews</span></div>
+    </div>
+  </section>
+</div>
+
+<div class="deco-rule" aria-hidden="true"></div>
+
+<section class="split">
+  <div class="half half-plumb">
+    <h2>The plumbing side</h2>
+    <p class="intro">Commercial and residential, from a fast fix to a full remodel.</p>
+    <ul class="svc">
+      <li><h3>Emergency plumbing repairs</h3><p>Fast response for urgent problems, to keep damage and downtime down.</p></li>
+      <li><h3>Service calls</h3><p>Repairs for homes and businesses across the area.</p></li>
+      <li><h3>Drain cleaning and maintenance</h3><p>Keep drains flowing before they back up.</p></li>
+      <li><h3>Remodels</h3><p>Commercial and residential plumbing remodels, upgrading existing systems or putting in new ones.</p></li>
+    </ul>
+  </div>
+  <div class="half half-solar">
+    <h2>The solar side</h2>
+    <p class="intro">Building something new? Florida Plumbing &amp; Solar brings both trades to the job.</p>
+    <ul class="svc">
+      <li><h3>New construction, plumbing and solar</h3><p>Homes, commercial buildings and multi-unit developments, with plumbing and solar planned from the start.</p></li>
+      <li><h3>Solutions fit to the build</h3><p>Plumbing and solar set up for your project, not pulled off a shelf.</p></li>
+      <li><h3>One local crew</h3><p>Based in Vero Beach, working throughout the Treasure Coast.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="urgent">
+  <div class="wrap">
+    <p>Water where it shouldn't be? For emergency service, call directly.</p>
+    <a href="tel:+17729075001">(772) 907-5001</a>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="rhead">
+      <h2>Straight from the Treasure Coast.</h2>
+      <div class="big"><b>5.0</b><span>stars on Google · 40 reviews</span></div>
+    </div>
+    <div class="rlist">
+      <blockquote><span class="num">1</span><p>“Great couple of guys fixed my issue in like 15 minutes.”</p><cite>Google review</cite></blockquote>
+      <blockquote><span class="num">2</span><p>“They did a fabulous job and left the place cleaner than before they came!”</p><cite>Google review</cite></blockquote>
+      <blockquote><span class="num">3</span><p>“I needed emergency plumbing repairs and they were quick to respond.”</p><cite>Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap area-grid">
+    <div>
+      <h2>Home port: Vero Beach.</h2>
+      <p>Florida Plumbing &amp; Solar is based in Vero Beach and serves homes and businesses throughout the Treasure Coast, including Fort Pierce.</p>
+      <p class="addr">815 33rd Court SW, Vero Beach, FL 32968</p>
+    </div>
+    <div class="towns"><span>Vero Beach</span><span>Fort Pierce</span><span>Treasure Coast</span></div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Tell us what's going on.</h2>
+      <p>A leak, a slow drain, a remodel or a new build: send a few details and Florida Plumbing &amp; Solar will get back to you with an estimate.</p>
+      <a class="phone" href="tel:+17729075001">(772) 907-5001</a>
+    </div>
+    <form onsubmit="event.preventDefault(); this.querySelector('.thanks').style.display='block'; this.querySelector('button').style.display='none';">
+      <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+      <label>What's going on?<textarea name="details" placeholder="Repair, drain, remodel, new construction..."></textarea></label>
+      <button class="btn btn-sun" type="submit">Request my estimate</button>
+      <div class="thanks">Thanks! On your live site, this goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Florida Plumbing &amp; Solar LLC</b><br>815 33rd Court SW, Vero Beach, FL 32968</div>
+    <div><a href="tel:+17729075001">(772) 907-5001</a></div>
+    <div>Preview by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a></div>
+  </div>
+</footer>
+
+<a class="sticky" href="tel:+17729075001"><svg width="20" height="20"><use href="#ph"/></svg>Call Florida Plumbing &amp; Solar</a>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

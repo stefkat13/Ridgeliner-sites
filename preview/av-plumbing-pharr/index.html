@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A.V. Plumbing, LLC · Pharr, Rio Grande Valley</title>
+<meta name="description" content="A.V. Plumbing: commercial, industrial and residential plumbing across the Rio Grande Valley from Pharr, Texas. Call (956) 618-3015.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a1a21; --bg2:#0f2530; --panel:#132e3a; --line:rgba(160,214,222,.16); --line2:rgba(160,214,222,.3);
+  --text:#e8f0f0; --soft:#a9c0c4; --teal:#5fb4c4; --amber:#ffd27c; --amber-d:#f0b94c;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.preview{background:var(--amber);color:#1a1405;font-size:14px;line-height:1.45;padding:9px 16px;text-align:center}
+.preview a{font-weight:600}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+h1,h2,h3{font-family:"Michroma",sans-serif;font-weight:400;letter-spacing:-.01em}
+.grid-bg{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-position:-1px -1px}
+
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .av{font-family:"Michroma",sans-serif;font-size:19px;border:1.5px solid var(--amber);color:var(--amber);padding:6px 8px 5px;line-height:1}
+.logo span{font-size:15px;color:var(--soft)}
+.hcall{text-decoration:none;font-weight:600;color:var(--bg);background:var(--amber);padding:10px 16px;white-space:nowrap}
+.hcall:hover{background:var(--amber-d)}
+
+.hero{position:relative;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:44px;align-items:stretch;padding-top:60px;padding-bottom:60px}
+.hero h1{font-size:clamp(30px,4.5vw,54px);line-height:1.14;margin:0 0 24px}
+.hero p.lede{color:var(--soft);font-size:clamp(18px,1.6vw,20px);max-width:32em;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;font-size:18px;padding:16px 22px}
+.btn.call{background:var(--amber);color:#16120a}
+.btn.call:hover{background:var(--amber-d)}
+.btn.line{border:1.5px solid var(--line2);color:var(--text)}
+.btn.line:hover{border-color:var(--teal)}
+.readout{display:flex;flex-wrap:wrap;gap:0;margin-top:38px;border:1px solid var(--line2);max-width:560px}
+.readout div{flex:1 1 150px;padding:14px 16px;border-right:1px solid var(--line2)}
+.readout div:last-child{border-right:0}
+.readout b{display:block;font-family:"Michroma",sans-serif;font-weight:400;font-size:22px;color:var(--amber);line-height:1.3}
+.readout small{font-size:14px;color:var(--soft)}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.panels figure{margin:0;position:relative;overflow:hidden;border:1px solid var(--line2)}
+.panels figure:nth-child(2){margin-top:48px}
+.panels img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.panels figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;font-size:13px;background:linear-gradient(transparent,rgba(5,15,20,.92));color:#d7e6e8}
+.credit{grid-column:1/-1;font-size:14px;color:var(--soft);margin:2px 0 0}
+
+section.block{padding:80px 0;border-bottom:1px solid var(--line)}
+.sechead{display:grid;grid-template-columns:5fr 7fr;gap:44px;margin-bottom:36px;align-items:end}
+.sechead h2{font-size:clamp(24px,3.2vw,38px);line-height:1.2;margin:0}
+.sechead p{margin:0;color:var(--soft)}
+
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line2)}
+.quotes figure{margin:0;padding:30px 32px 26px 0}
+.quotes figure+figure{padding-left:32px;border-left:1px solid var(--line2)}
+.quotes blockquote{margin:0 0 16px;font-size:clamp(20px,2.2vw,26px);line-height:1.4;font-weight:500}
+.quotes figcaption{color:var(--soft);font-size:15px}
+.quotes .mark{color:var(--amber);font-family:Georgia,serif;font-size:64px;line-height:1;display:block;margin-bottom:8px}
+
+.spec{width:100%;border-collapse:collapse}
+.spec td{padding:18px 16px 18px 0;border-top:1px solid var(--line2);vertical-align:top}
+.spec td:first-child{width:34%;font-family:"Michroma",sans-serif;font-size:17px;color:var(--text);line-height:1.4}
+.spec td:last-child{color:var(--soft)}
+.spec .code{display:block;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal);margin-bottom:4px}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.tables h3{font-size:16px;color:var(--amber);margin:0 0 14px}
+
+.route{background:var(--bg2)}
+.stops{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1.6fr 1fr;position:relative}
+.stops:before{content:"";position:absolute;left:9px;right:9px;top:9px;height:2px;background:repeating-linear-gradient(90deg,var(--amber) 0 3px,var(--teal) 3px 16px)}
+.stops li{position:relative;padding-top:34px}
+.stops li:last-child{text-align:right}
+.stops i{position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--bg2);border:2px solid var(--teal)}
+.stops li:last-child i{left:auto;right:0}
+.stops .hq i{width:30px;height:30px;top:-5px;left:30%;background:var(--amber);border-color:var(--amber);box-shadow:0 0 0 8px rgba(255,210,124,.15)}
+.stops .hq{padding-left:30%}
+.stops b{display:block;font-family:"Michroma",sans-serif;font-weight:400;font-size:clamp(16px,1.8vw,20px)}
+.stops span{color:var(--soft);font-size:15px}
+.clients{margin-top:46px;border-top:1px solid var(--line2);padding-top:26px}
+.clients p{color:var(--soft);margin:0 0 14px;font-size:16px}
+.clients ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px}
+.clients li{font-family:"Michroma",sans-serif;font-size:clamp(15px,1.6vw,19px);color:var(--text)}
+
+.lead{display:grid;grid-template-columns:5fr 7fr;gap:44px;align-items:start}
+.lead .name{font-family:"Michroma",sans-serif;font-size:clamp(24px,3vw,34px);line-height:1.25;margin:0 0 8px}
+.lead .role{color:var(--teal);margin:0 0 16px}
+.lead p{color:var(--soft)}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line2)}
+.creds div{padding:18px;border-bottom:1px solid var(--line2)}
+.creds div:nth-child(odd){border-right:1px solid var(--line2)}
+.creds div:nth-last-child(-n+2){border-bottom:0}
+.creds b{display:block;font-family:"Michroma",sans-serif;font-weight:400;color:var(--amber);font-size:18px;margin-bottom:4px}
+.creds span{color:var(--soft);font-size:15px}
+
+.estimate .wrap{display:grid;grid-template-columns:5fr 6fr;gap:48px}
+.estimate h2{font-size:clamp(26px,3.4vw,40px);line-height:1.2;margin:0 0 16px}
+.estimate .phone{display:inline-block;font-family:"Michroma",sans-serif;font-size:clamp(24px,3vw,34px);color:var(--amber);text-decoration:none;margin:4px 0 14px}
+.estimate address{font-style:normal;color:var(--soft)}
+form{background:var(--panel);border:1px solid var(--line2);padding:28px}
+label{display:block;font-weight:500;margin:0 0 6px;font-size:16px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;background:#0b1f28;color:var(--text);border:1px solid var(--line2);border-radius:0;margin-bottom:18px}
+input:focus,textarea:focus{outline:none;border-color:var(--amber)}
+textarea{min-height:120px;resize:vertical}
+form button{width:100%;font:inherit;font-weight:600;font-size:18px;background:var(--amber);color:#16120a;border:0;padding:15px;cursor:pointer}
+form button:hover{background:var(--amber-d)}
+.note{margin:12px 0 0;color:var(--amber);min-height:1em;font-weight:500}
+
+footer{padding:30px 0 36px;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--amber)}
+.sticky{display:none}
+
+@media (max-width:900px){
+  .hero .wrap,.sechead,.tables,.lead,.estimate .wrap{grid-template-columns:1fr;gap:28px}
+  .panels img{min-height:300px}
+  .quotes{grid-template-columns:1fr}
+  .quotes figure,.quotes figure+figure{padding:24px 0;border-left:0}
+  .quotes figure+figure{border-top:1px solid var(--line2)}
+}
+@media (max-width:600px){
+  body{padding-bottom:78px}
+  .hcall{display:none}
+  .logo span{font-size:14px}
+  .hero .wrap{padding-top:34px;padding-bottom:44px}
+  .hero h1{font-size:27px;line-height:1.22}
+  .readout b{font-size:20px}
+  .panels figure:nth-child(2){margin-top:28px}
+  .panels img{min-height:240px}
+  section.block{padding:58px 0}
+  .spec td:first-child{width:42%;font-size:15px}
+  .stops{grid-template-columns:1fr;gap:26px;padding-left:40px}
+  .stops:before{left:9px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--amber) 0 3px,var(--teal) 3px 16px)}
+  .stops li,.stops li:last-child,.stops .hq{text-align:left;padding:0}
+  .stops i,.stops li:last-child i{left:-40px;right:auto;top:2px}
+  .stops .hq i{left:-45px;top:-2px}
+  .creds{grid-template-columns:1fr}
+  .creds div:nth-child(odd){border-right:0}
+  .creds div:nth-last-child(2){border-bottom:1px solid var(--line2)}
+  form{padding:20px}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(8,20,26,.96);border-top:1px solid var(--line2)}
+  .sticky a{display:block;text-align:center;background:var(--amber);color:#16120a;font-weight:600;font-size:18px;padding:14px;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by Ridgeliner Sites for A.V. Plumbing, LLC. Nothing here is live until you say so. <a href="https://ridgelinersites.com/">Ridgeliner Sites</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="A.V. Plumbing home"><span class="av">A.V.</span><span>Plumbing, LLC · Pharr, TX</span></a>
+    <a class="hcall" href="tel:+19566183015">Call (956) 618-3015</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero grid-bg">
+  <div class="wrap">
+    <div>
+      <h1>Ground-up pipelines, grease traps and water heaters, run out of Pharr since 2000.</h1>
+      <p class="lede">Commercial, industrial and residential plumbing for the whole Rio Grande Valley, from Alton to South Padre Island. Storefront build-outs one day, your kitchen sink the next.</p>
+      <div class="ctas">
+        <a class="btn call" href="tel:+19566183015"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (956) 618-3015</a>
+        <a class="btn line" href="#estimate">Request a bid or estimate</a>
+      </div>
+      <div class="readout">
+        <div><b>4.8 ★</b><small>Google rating</small></div>
+        <div><b>134</b><small>Google reviews</small></div>
+        <div><b class="mono" style="font-family:'IBM Plex Mono',monospace;font-weight:500">RMP 38710</b><small>Responsible Master Plumber</small></div>
+      </div>
+    </div>
+    <div class="panels">
+      <figure><img src="trench-line.jpg" alt="New pipe laid in an open trench" ><figcaption>Line in the trench</figcaption></figure>
+      <figure><img src="rough-in.jpg" alt="Plumbing rough-in stubs before the slab" ><figcaption>Rough-in, ground up</figcaption></figure>
+      <p class="credit">Job-site photos from A.V. Plumbing's website.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="qh">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 id="qh">Work you know, in their words</h2>
+      <p>4.8 stars from 134 Google reviews. Two of them:</p>
+    </div>
+    <div class="quotes">
+      <figure><span class="mark" aria-hidden="true">“</span><blockquote>They came in, found the problem quickly, &amp; solved it like it was nothing.</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><span class="mark" aria-hidden="true">“</span><blockquote>A.V.Plumbing replaced my water heater efficiently and professionally.</blockquote><figcaption>Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block grid-bg" id="services" aria-labelledby="sh">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 id="sh">What the crew handles</h2>
+      <p>The technical know-how and special equipment for plant work, and the same care for a homeowner with a slow drain.</p>
+    </div>
+    <div class="tables">
+      <div>
+        <h3>Commercial and industrial</h3>
+        <table class="spec">
+          <tr><td>Ground-up pipelines</td><td>New lines established from the ground up with your company.</td></tr>
+          <tr><td>Industrial plant service</td><td>Reliable, cost-effective solutions with the equipment the job needs.</td></tr>
+          <tr><td>Grease traps</td><td>Vacuum, pump and haul from grease traps, sand pits, catch basins and car wash sumps.</td></tr>
+          <tr><td>Commercial repairs</td><td>Skilled commercial plumbers for every kind of business problem.</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>Homes</h3>
+        <table class="spec">
+          <tr><td>Water heaters</td><td>Repair and replacement, done cleanly.</td></tr>
+          <tr><td>Sewer and drain cleaning</td><td>Clogged drains cleared and sewer lines repaired.</td></tr>
+          <tr><td>Septic tanks</td><td>Service, repair, pumping and replacement, plus drain fields.</td></tr>
+          <tr><td>Installs and repairs</td><td>Fixtures and equipment from all major brands.</td></tr>
+          <tr><td>Emergency service</td><td>Call when it can't wait.</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block route" aria-labelledby="rh">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 id="rh">Valley wide, Alton to the Island</h2>
+      <p>Home base is Pharr. The service line runs the length of the Rio Grande Valley and everything in between.</p>
+    </div>
+    <ol class="stops" aria-label="Service area from Alton through Pharr to South Padre Island">
+      <li><i></i><b>Alton</b><span>West end of the line</span></li>
+      <li class="hq"><i></i><b>Pharr</b><span>Office · 208 E. Minnesota Rd</span></li>
+      <li><i></i><b>South Padre Island</b><span>East end of the line</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="lh">
+  <div class="wrap lead">
+    <div>
+      <h2 id="lh" class="name">Andy Villarreal</h2>
+      <p class="role">CEO, A.V. Plumbing</p>
+      <p>Andy brings over 40 years of plumbing experience to every job. The company has offered the same service and fair prices since 2000, and it all starts when you call the office.</p>
+    </div>
+    <div class="creds">
+      <div><b>RMP 38710</b><span>Responsible Master Plumber license</span></div>
+      <div><b>Since 2000</b><span>Serving Valley customers</span></div>
+      <div><b>40+ years</b><span>Andy's plumbing experience</span></div>
+      <div><b>Valley wide</b><span>Alton to South Padre Island</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block estimate grid-bg" id="estimate" aria-labelledby="eh">
+  <div class="wrap">
+    <div>
+      <h2 id="eh">Send the job over</h2>
+      <p style="color:var(--soft)">A leak at home or a bid for a build-out, tell us what's going on and we'll call you back.</p>
+      <a class="phone" href="tel:+19566183015">(956) 618-3015</a>
+      <address>208 E. Minnesota Rd, Ste. D<br>Pharr, TX 78577<br><a href="mailto:av@avplumbingllc.com" style="color:var(--amber)">av@avplumbingllc.com</a></address>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.note').textContent='Thanks! On your live site, this goes straight to your inbox.';">
+      <label for="n">Your name</label>
+      <input id="n" name="name" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="phone" type="tel" autocomplete="tel" required>
+      <label for="w">What's going on?</label>
+      <textarea id="w" name="details" placeholder="Home or business? Water heater, drain, grease trap, new construction..."></textarea>
+      <button type="submit">Request my estimate</button>
+      <p class="note" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>A.V. Plumbing, LLC · RMP #38710 · Pharr, TX · <a href="tel:+19566183015">(956) 618-3015</a></span><span>Preview by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a></span></div></footer>
+<div class="sticky"><a href="tel:+19566183015">Call (956) 618-3015</a></div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>All Texas Plumbing · Mission, TX</title>
+<meta name="description" content="All Texas Plumbing: family owned plumbers in Mission, Texas, serving the whole Rio Grande Valley. Call (956) 271-0624.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fbf3e2; --sand:#f3e3c3; --ink:#14233f; --navy:#13254a;
+  --ruby:#d8432f; --ruby-d:#b3321f; --gold:#f2b535; --leaf:#2f5d34; --leaf-d:#1f4224;
+  --muted:#4d5670;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 "Work Sans",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.preview{background:var(--ink);color:#f7ead0;font-size:14px;line-height:1.45;padding:9px 16px;text-align:center}
+.preview a{color:var(--gold);font-weight:600}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.display{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;letter-spacing:.005em;line-height:1.02}
+
+/* header */
+header{padding:18px 0 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark svg{flex:none}
+.mark b{font-family:"Bowlby One",sans-serif;font-weight:400;font-size:20px;line-height:1;color:var(--navy)}
+.mark small{display:block;font-size:13px;color:var(--muted);font-weight:500;margin-top:3px}
+.hcall{font-weight:700;text-decoration:none;color:var(--navy);border:2px solid var(--navy);padding:9px 14px;border-radius:999px;white-space:nowrap;font-size:16px}
+.hcall:hover{background:var(--navy);color:var(--cream)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:34px 0 0}
+.sun{position:absolute;right:-120px;top:-40px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle at 40% 38%,#ffd27a 0,#f6a24a 42%,#e8673c 74%,#d8432f 100%);opacity:.9}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(40px,8.4vw,86px);margin:0 0 20px;max-width:12.5em;color:var(--navy)}
+.hero p.lede{font-size:clamp(18px,2.1vw,21px);max-width:34em;margin:0 0 26px;color:#26314d}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:18px;padding:15px 22px;border-radius:999px}
+.btn.call{background:var(--ruby);color:#fff;box-shadow:0 6px 0 var(--ruby-d)}
+.btn.call:hover{transform:translateY(1px);box-shadow:0 5px 0 var(--ruby-d)}
+.btn.ghost{color:var(--navy);text-decoration:underline;text-underline-offset:4px;padding-left:6px}
+.rating{display:flex;align-items:center;gap:10px;margin:28px 0 0;font-weight:600}
+.stars{color:var(--ruby);letter-spacing:2px;font-size:20px}
+.rating span.n{font-family:"Bowlby One",sans-serif;font-weight:400;font-size:26px;color:var(--navy)}
+.grove{display:block;width:100%;height:auto;margin-top:30px}
+
+/* quotes */
+.voices{background:var(--leaf-d);color:#f8eed8;padding:56px 0 60px}
+.voices h2{font-size:clamp(28px,4.4vw,44px);margin:0 0 6px;color:var(--gold)}
+.voices .sub{margin:0 0 30px;color:#d9d0b8}
+.qrow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid rgba(242,181,53,.45)}
+.qrow figure{margin:0;padding:24px 24px 6px 0}
+.qrow figure+figure{padding-left:24px;border-left:2px solid rgba(242,181,53,.25)}
+.qrow blockquote{margin:0 0 12px;font-size:21px;line-height:1.4;font-weight:500}
+.qrow figcaption{font-size:15px;color:#cfc4a6}
+
+/* services */
+.services{padding:70px 0 40px}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.services h2,.photos h2,.about h2,.estimate h2{font-size:clamp(30px,4.6vw,50px);margin:0 0 16px;color:var(--navy)}
+.services .intro{color:#36405c;max-width:26em}
+.ledger{list-style:none;margin:0;padding:0;border-top:3px solid var(--navy)}
+.ledger li{display:grid;grid-template-columns:46px 1fr;gap:6px 14px;padding:16px 0;border-bottom:1px solid #d9c9a6}
+.ledger .num{font-family:"Bowlby One",sans-serif;font-size:20px;color:var(--ruby);line-height:1.3}
+.ledger b{display:block;font-size:19px;color:var(--navy)}
+.ledger span{color:#3d4763}
+
+/* photos */
+.photos{padding:40px 0 70px}
+.photos .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.photos .head p{margin:0;color:var(--muted);max-width:30em}
+.shots{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.shots figure{margin:0;background:var(--sand);border-radius:6px;overflow:hidden}
+.shots img{width:100%;height:100%;object-fit:cover}
+.shots .tall{grid-row:span 2}
+.shots .tall img{height:100%;min-height:520px}
+.shots .sq img{aspect-ratio:4/3}
+.shots .wide{grid-column:span 2}
+.shots .wide img{aspect-ratio:16/7}
+.shots figcaption{padding:9px 12px;font-size:15px;color:#3d4763;background:var(--sand)}
+.credit{font-size:14px;color:var(--muted);margin-top:12px}
+
+/* about */
+.about{background:var(--sand);padding:70px 0}
+.about .big{font-family:"Bowlby One",sans-serif;font-size:clamp(26px,3.8vw,40px);line-height:1.15;color:var(--leaf-d);margin:0 0 10px}
+.about .src{color:var(--muted);font-size:15px;margin:0 0 30px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:3px solid var(--navy);padding-top:24px}
+.facts b{display:block;font-size:19px;color:var(--navy);margin-bottom:4px}
+.facts p{margin:0;color:#36405c}
+
+/* estimate */
+.estimate{padding:70px 0 90px;position:relative;overflow:hidden}
+.estimate .split{grid-template-columns:5fr 6fr}
+.estimate .phone{font-family:"Bowlby One",sans-serif;font-size:clamp(30px,4.6vw,46px);color:var(--ruby);text-decoration:none;display:inline-block;margin:6px 0 10px}
+.estimate .area{color:#36405c}
+form{background:#fff;border:3px solid var(--navy);border-radius:10px;padding:26px;box-shadow:10px 10px 0 var(--gold)}
+label{display:block;font-weight:600;margin:0 0 6px;color:var(--navy)}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid #c9bd9f;border-radius:6px;background:#fffdf7;color:var(--ink);margin-bottom:16px}
+input:focus,textarea:focus{outline:none;border-color:var(--ruby)}
+textarea{min-height:120px;resize:vertical}
+form button{font:inherit;font-weight:700;font-size:18px;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:14px 24px;cursor:pointer;width:100%}
+form button:hover{background:var(--leaf-d)}
+.note{margin:12px 0 0;font-weight:600;color:var(--leaf);min-height:1em}
+
+footer{background:var(--navy);color:#e9dfc6;padding:30px 0 34px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--gold)}
+.sticky{display:none}
+
+@media (max-width:860px){
+  .split,.estimate .split{grid-template-columns:1fr;gap:26px}
+  .qrow{grid-template-columns:1fr}
+  .qrow figure,.qrow figure+figure{padding:20px 0 8px;border-left:0;border-bottom:1px solid rgba(242,181,53,.25)}
+  .facts{grid-template-columns:1fr;gap:18px}
+  .shots{grid-template-columns:1fr 1fr}
+  .shots .tall{grid-row:auto;grid-column:span 2}
+  .shots .tall img{min-height:0;aspect-ratio:4/5}
+}
+@media (max-width:600px){
+  body{padding-bottom:78px}
+  .sun{width:340px;height:340px;right:-150px;top:-70px}
+  .hero{padding-top:24px}
+  .hero h1{font-size:40px}
+  .mark b{font-size:17px}
+  .hcall{display:none}
+  .btn{font-size:17px}
+  .shots{grid-template-columns:1fr}
+  .shots .tall,.shots .wide{grid-column:auto}
+  .shots .wide img{aspect-ratio:4/3}
+  form{padding:20px;box-shadow:6px 6px 0 var(--gold)}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(20,35,63,.96)}
+  .sticky a{display:block;text-align:center;background:var(--ruby);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:14px;border-radius:999px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by Ridgeliner Sites for All Texas Plumbing. Nothing here is live until you say so. <a href="https://ridgelinersites.com/">Ridgeliner Sites</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="All Texas Plumbing home">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="#13254a"/><circle cx="21" cy="21" r="15.5" fill="none" stroke="#f2b535" stroke-width="2"/><path d="M21 9.5l3.1 7.6 8.2.5-6.3 5.2 2 8-7-4.4-7 4.4 2-8-6.3-5.2 8.2-.5z" fill="#f2b535"/></svg>
+      <span><b>All Texas Plumbing</b><small>Mission, Texas</small></span>
+    </a>
+    <a class="hcall" href="tel:+19562710624">(956) 271-0624</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1 class="display">Straight answers and steady hands for Mission homes since 1990.</h1>
+    <p class="lede">A family owned plumbing company in Mission, working the whole Valley: water heaters, leaks, clogs, re-pipes and full kitchen or bath remodels. You'll know what went wrong before anyone picks up a wrench.</p>
+    <div class="ctas">
+      <a class="btn call" href="tel:+19562710624"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (956) 271-0624</a>
+      <a class="btn ghost" href="#estimate">Ask for an estimate</a>
+    </div>
+    <div class="rating"><span class="n">4.7</span><span class="stars" aria-hidden="true">★★★★★</span><span>45 Google reviews</span></div>
+  </div>
+  <svg class="grove" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 150V96c60-6 120-6 180 0s120 6 180 0 120-6 180 0 120 6 180 0 120-6 180 0 120 6 180 0 120-6 180 0 120 6 180 0v54z" fill="#2f5d34"/>
+    <g fill="#1f4224">
+      <circle cx="70" cy="92" r="30"/><circle cx="190" cy="96" r="34"/><circle cx="310" cy="90" r="28"/><circle cx="430" cy="95" r="33"/><circle cx="550" cy="91" r="29"/><circle cx="670" cy="96" r="34"/><circle cx="790" cy="90" r="28"/><circle cx="910" cy="95" r="33"/><circle cx="1030" cy="91" r="30"/><circle cx="1150" cy="96" r="34"/><circle cx="1270" cy="90" r="28"/><circle cx="1390" cy="95" r="32"/>
+    </g>
+    <g fill="#f2a23a">
+      <circle cx="58" cy="84" r="4"/><circle cx="84" cy="100" r="4"/><circle cx="178" cy="90" r="4"/><circle cx="206" cy="104" r="4"/><circle cx="300" cy="86" r="4"/><circle cx="420" cy="88" r="4"/><circle cx="446" cy="102" r="4"/><circle cx="540" cy="98" r="4"/><circle cx="660" cy="88" r="4"/><circle cx="686" cy="104" r="4"/><circle cx="800" cy="98" r="4"/><circle cx="898" cy="88" r="4"/><circle cx="924" cy="102" r="4"/><circle cx="1020" cy="84" r="4"/><circle cx="1140" cy="90" r="4"/><circle cx="1166" cy="104" r="4"/><circle cx="1260" cy="86" r="4"/><circle cx="1380" cy="88" r="4"/><circle cx="1404" cy="102" r="4"/>
+    </g>
+    <g fill="#14233f">
+      <path d="M1236 150V40h4v110z"/><path d="M1238 42c-22-8-40-2-52 10 16-6 34-6 52-10zm0 0c18-12 40-12 54-2-18-2-36-2-54 2zm0 0c-10-16-28-24-46-20 18 4 32 10 46 20zm0 0c8-18 28-26 46-22-18 6-34 12-46 22z"/>
+      <path d="M1316 150V20h4v130z"/><path d="M1318 22c-24-8-42 0-54 12 18-7 36-7 54-12zm0 0c20-12 42-10 56 2-19-3-38-3-56-2zm0 0c-12-16-30-22-48-17 18 3 34 9 48 17zm0 0c10-18 30-24 48-18-19 5-36 10-48 18z"/>
+    </g>
+  </svg>
+</section>
+
+<section class="voices" aria-labelledby="vh">
+  <div class="wrap">
+    <h2 id="vh" class="display">What the Valley says</h2>
+    <p class="sub">4.7 stars across 45 reviews on Google. A few in their own words:</p>
+    <div class="qrow">
+      <figure><blockquote>"Explained what the problem was so we knew what happened."</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>"Great work done a water heater replacement."</blockquote><figcaption>Google review</figcaption></figure>
+      <figure><blockquote>"You can't beat the price either with his warranty."</blockquote><figcaption>Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap split">
+    <div>
+      <h2 class="display">Every pipe in the house, and the building next door</h2>
+      <p class="intro">Licensed plumbers and certified apprentices handle homes and commercial buildings alike, from a dripping faucet to re-piping the whole water system.</p>
+    </div>
+    <ol class="ledger">
+      <li><span class="num">01</span><div><b>Water heaters</b><span>Repair and installation, including tankless electric units.</span></div></li>
+      <li><span class="num">02</span><div><b>Leaks and clogs</b><span>Troubleshooting sinks, toilets, faucets, tubs and sewer pipes.</span></div></li>
+      <li><span class="num">03</span><div><b>Water piping and re-pipes</b><span>Repairs, new lines, or the entire water system in a house or commercial building.</span></div></li>
+      <li><span class="num">04</span><div><b>Fixtures</b><span>Faucets, sinks, toilets, tub and shower valves, shower bases.</span></div></li>
+      <li><span class="num">05</span><div><b>Kitchen and bathroom renovation</b><span>Plumbing for the remodel, start to finish.</span></div></li>
+      <li><span class="num">06</span><div><b>Water treatment</b><span>Reverse osmosis systems and water softeners, new or replaced.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="photos" aria-labelledby="ph">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="ph" class="display">Recent work</h2>
+      <p>Real jobs, not catalog pictures. Commercial heaters, an eyewash station and a pinhole leak, tracked down.</p>
+    </div>
+    <div class="shots">
+      <figure class="tall"><img src="commercial-water-heater.jpg" alt="Commercial water heater installation with yellow bollards"><figcaption>Commercial water heater</figcaption></figure>
+      <figure class="sq"><img src="tankless-electric.jpg" alt="Tankless electric water heater mounted on a wall with copper lines"><figcaption>Tankless electric water heater</figcaption></figure>
+      <figure class="sq"><img src="commercial-eyewash.jpg" alt="Yellow commercial eyewash station plumbed to the wall"><figcaption>Commercial eyewash</figcaption></figure>
+      <figure class="sq wide"><img src="pinhole-leak.jpg" alt="Copper pipe with a pinhole leak"><figcaption>Water leak, pinhole</figcaption></figure>
+    </div>
+    <p class="credit">Photos from All Texas Plumbing's website gallery.</p>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="ah">
+  <div class="wrap">
+    <h2 id="ah" class="display" style="font-size:clamp(22px,3vw,28px);color:var(--ruby)">Family owned in Mission</h2>
+    <p class="big">"All Texas Plumbing believes that honesty is the mother of long relationships."</p>
+    <p class="src">From the About page on their current website</p>
+    <div class="facts">
+      <div><b>Licensed plumbers</b><p>License 18817, with licensed technicians and certified apprentices on the crew.</p></div>
+      <div><b>Checked for your peace of mind</b><p>Technicians are drug screened and criminal background checked.</p></div>
+      <div><b>Rooted in Mission</b><p>Family owned and operated since 1990, and a member of the Greater Mission Chamber of Commerce.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="estimate" id="estimate">
+  <div class="wrap split">
+    <div>
+      <h2 class="display">Tell us what's leaking</h2>
+      <p>Call or send a note. Emergency calls are welcome.</p>
+      <a class="phone" href="tel:+19562710624">(956) 271-0624</a>
+      <p class="area">Based in Mission, TX 78572, serving the whole Rio Grande Valley.</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.note').textContent='Thanks! On your live site, this goes straight to your inbox.';">
+      <label for="n">Your name</label>
+      <input id="n" name="name" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="phone" type="tel" autocomplete="tel" required>
+      <label for="w">What's going on?</label>
+      <textarea id="w" name="details" placeholder="Water heater out, slab leak, slow drain..."></textarea>
+      <button type="submit">Request my estimate</button>
+      <p class="note" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>All Texas Plumbing · Mission, TX 78572 · <a href="tel:+19562710624">(956) 271-0624</a></span><span>Preview by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a></span></div></footer>
+<div class="sticky"><a href="tel:+19562710624">Call (956) 271-0624</a></div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

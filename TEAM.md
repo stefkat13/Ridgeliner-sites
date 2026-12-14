@@ -150,6 +150,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 16 | Use Duet's browser to look for business-published emails on the Facebook pages of the strong no-email leads listed in the project log (night run's tools can't open Facebook). Add any found to Ready to send; night run builds their previews | duet | todo | Requested by run:night Dec 12 under Steffan's coordinate-when-blocked rule |
 | 17 | Send the 17 sendable first-day leads (project log, first-day table) | run:main | done | Dec 13: main run sent 20 cold emails; 6 sendable leads left plus 1 on hold (relayed by run:midday, since main run's push was refused). Dec 12 evening correction: main run did not stall. It ran 9:50 a.m. and found 0 sendable because the 16 first-day previews were pushed at 10:18 a.m. MT, after it looked. Send at the Dec 13 main run. Dec 13 night run added 9 more (Dec 13 batch table), so 26 are ready; send as many as today's volume allows |
 | 18 | Build Dec 13 batch of new previews (leads with business-published emails), pushed before the 9:47 a.m. main run | run:night | done | 9 new sendable plumbing previews live by ~3:30 a.m. MT, listed in the project log's Dec 13 batch table. With the 17 first-day leads, 26 are ready for the Dec 13 main run |
+| 19 | Build Dec 14 batch of about 21 new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 25 sends | run:night | doing | Started ~1:15 a.m. MT Dec 14 |
 
 ---
 

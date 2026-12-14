@@ -30,6 +30,9 @@ _Nothing proven yet._
 
 - Lead yield (Dec 12, all trades): about 1 in 20 strong-review contractors had a business-published email and no working site. The best source was businesses whose own site is broken on phones (old Wix or Google Sites desktop layouts): they still print an email. Do no-website leads ever have findable emails at scale, or do they need another channel? **Retest.**
 
+- Deliverability vs pitch (Dec 14, plumbing): 45 cold emails (20 about 36 hours old, 25 about 7 hours old) drew 0 preview page loads, not even from mail-security link scanners, and 0 replies. Zero clicks of any kind points at emails not being seen (spam or Promotions) before it points at the pitch. Next: a placement test to an inbox we control and a plainer first email (one link, short footer). **Retest.**
+- Keep every promise in an email word for word with the terms page (Dec 14): "you don't pay unless you like it" drifted from "full refund if we can't deliver what you approved", and payment comes first. **Keep.**
+
 - Which deadline offer wins, A or B?
 - Do previews get opened? Does opening one predict a reply?
 - Which subject line style gets the most replies?

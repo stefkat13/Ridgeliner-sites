@@ -152,6 +152,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 18 | Build Dec 13 batch of new previews (leads with business-published emails), pushed before the 9:47 a.m. main run | run:night | done | 9 new sendable plumbing previews live by ~3:30 a.m. MT, listed in the project log's Dec 13 batch table. With the 17 first-day leads, 26 are ready for the Dec 13 main run |
 | 19 | Build Dec 14 batch of about 21 new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 25 sends | run:night | done | 22 new plumbing previews live by ~3:55 a.m. MT, listed in the project log's two Dec 14 batch tables. With 4 unsent Dec 13 leads, 26 sendable wait for the Dec 14 main run |
 | 20 | Send Dec 14 cold emails | run:main | done | 25 sent, all plumbing (offer A 13, B 12); 45 all-time. 4 went to leads with a working template site using a tune-up-first email (test vs website-first). Relayed by run:midday, since the main run can't push |
+| 21 | Build Dec 15 batch of about 29+ new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 30 sends | run:night | doing | Started ~1:15 a.m. MT Dec 15 |
 
 ---
 

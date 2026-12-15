@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Southern Plumbing | South Louisiana, 24/7</title>
+<meta name="description" content="Southern Plumbing: 24/7 plumbing in South Louisiana. Water heaters, tankless, sewer camera inspections, faucets and more. 5.0 stars from 33 Google reviews.">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#111111;--coal:#1d1d1d;--orange:#f26a1b;--orange-d:#d4550c;--peach:#ffd9bf;
+  --cream:#fff6ee;--ink:#161616;--muted:#5e5650;--line:#ecdccd
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 "Rubik",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.preview{background:#000;color:#e9e2dc;font-size:14px;line-height:1.45;text-align:center;padding:9px 16px}
+.preview a{color:var(--orange)}
+.lil{font-family:"Lilita One",system-ui,sans-serif;font-weight:400}
+
+/* hero */
+.hero{background:var(--black);color:#fff;position:relative;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;position:relative;z-index:3}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand svg{width:40px;height:34px;flex:none}
+.brand b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:26px;line-height:1}
+.badge247{background:var(--orange);color:#111;font-weight:700;font-size:14px;padding:6px 12px;border-radius:30px;white-space:nowrap}
+.hero-in{position:relative;z-index:3;padding:30px 0 70px;max-width:780px}
+.hero h1{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(52px,9vw,112px);line-height:.95;margin:0 0 22px;letter-spacing:.005em}
+.hero h1 span{display:block;color:var(--orange)}
+.lede{font-size:19px;color:#e4dcd5;max-width:31em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--orange);color:#111;text-decoration:none;font-weight:700;font-size:21px;padding:16px 24px;border-radius:12px;transform:rotate(-1.5deg);box-shadow:5px 5px 0 #fff}
+.btn:hover{background:#ff7d32}
+.btn svg{width:22px;height:22px}
+.rateline{color:#fff;font-size:17px}
+.rateline b{color:var(--orange)}
+.la{position:absolute;right:-60px;bottom:-30px;width:560px;z-index:1;opacity:.95}
+.stripes{position:absolute;inset:auto 0 0 0;height:20px;background:repeating-linear-gradient(-45deg,var(--orange) 0 18px,#111 18px 36px);z-index:4}
+
+/* ticker of services */
+.tick{background:var(--orange);color:#111;overflow:hidden}
+.tick ul{list-style:none;margin:0;padding:16px 0;display:flex;flex-wrap:wrap;gap:4px 30px;justify-content:center}
+.tick li{font-family:"Lilita One",sans-serif;font-size:22px;line-height:1.2}
+.tick li{white-space:nowrap}
+
+/* five */
+.five{padding:80px 0 60px}
+.five .wrap{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}
+.sticker{width:230px;height:230px;border-radius:50%;background:var(--black);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);box-shadow:8px 8px 0 var(--orange)}
+.sticker b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:92px;line-height:.9;color:var(--orange)}
+.sticker span{font-size:16px;margin-top:6px}
+.sticker i{font-style:normal;color:var(--orange);letter-spacing:3px;font-size:20px}
+h2{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(40px,6vw,68px);line-height:1;margin:0 0 16px;color:var(--black)}
+.five p{font-size:19px;color:var(--muted);margin:0;max-width:34em}
+
+/* quotes */
+.quotes{padding:10px 0 84px}
+.qs{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.q{background:#fff;border:3px solid var(--black);border-radius:18px;padding:28px 28px 24px;position:relative}
+.q:first-child{grid-row:span 2;background:var(--black);color:#fff;border-color:var(--black)}
+.q:first-child blockquote{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(32px,4.2vw,46px);line-height:1.08;color:#fff}
+.q:first-child cite{color:#d8cfc8}
+.q:first-child::after{content:"";position:absolute;right:26px;bottom:24px;width:70px;height:70px;border-radius:50%;background:var(--orange)}
+.q blockquote{margin:0;font-size:20px;line-height:1.45}
+.q cite{display:block;font-style:normal;font-size:15px;color:var(--muted);margin-top:14px}
+.q:nth-child(3){background:var(--peach);transform:rotate(.6deg)}
+
+/* services */
+.svc{background:var(--coal);color:#fff;padding:80px 0;position:relative}
+.svc h2{color:#fff}
+.svc .intro{color:#cfc6bf;font-size:19px;max-width:34em;margin:0 0 34px}
+.svc-list{display:grid;grid-template-columns:1fr 1fr;gap:0 46px;list-style:none;margin:0;padding:0;counter-reset:s}
+.svc-list li{counter-increment:s;display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:baseline;padding:18px 0;border-top:2px solid #333}
+.svc-list li::before{content:counter(s,decimal-leading-zero);font-family:"Lilita One",sans-serif;font-size:30px;color:var(--orange);line-height:1}
+.svc-list b{display:block;font-size:21px;font-weight:700}
+.svc-list span{color:#bfb5ad;font-size:16px}
+.chips{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:17px;color:#fff}
+.chips b{color:var(--orange)}
+
+/* area */
+.area{padding:76px 0;background:var(--orange);color:#111;position:relative;overflow:hidden}
+.area .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;position:relative;z-index:2}
+.area h2{color:#111}
+.area p{font-size:19px;margin:0 0 10px;color:#2b1608}
+.bigtel{font-family:"Lilita One",sans-serif;font-size:clamp(46px,7vw,82px);color:#111;text-decoration:none;line-height:1;display:inline-block}
+
+/* estimate */
+.est{padding:80px 0}
+.est .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.est p{color:var(--muted);font-size:18px}
+form{background:#fff;border:3px solid var(--black);border-radius:18px;padding:28px;box-shadow:8px 8px 0 var(--orange)}
+label{display:block;font-weight:700;font-size:16px;margin:0 0 6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:2px solid #d9cabc;border-radius:10px;background:var(--cream);margin-bottom:18px;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid rgba(242,106,27,.35);border-color:var(--orange)}
+textarea{min-height:120px;resize:vertical}
+form button{width:100%;font:inherit;font-weight:700;font-size:19px;background:var(--black);color:#fff;border:0;border-radius:10px;padding:16px;cursor:pointer}
+form button:hover{background:#333}
+.thanks{display:none;background:var(--peach);color:#4a1f04;border-radius:10px;padding:14px 16px;margin-top:14px;font-weight:600}
+
+footer{background:#000;color:#cfc6bf;padding:44px 0 120px;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer b{color:#fff;font-family:"Lilita One",sans-serif;font-weight:400;font-size:26px}
+footer a{color:var(--orange)}
+
+.callbar{display:none}
+@media (max-width:860px){
+  .hero-in{padding:16px 0 80px}
+  .la{width:330px;right:-130px;bottom:-10px;opacity:.3}
+  .lede{font-size:18px}
+  .tick li{font-size:19px}
+  .tick ul{gap:4px 18px;padding:14px 0}
+
+  .five{padding:58px 0 40px}
+  .five .wrap{grid-template-columns:1fr;gap:34px}
+  .sticker{width:180px;height:180px;margin-left:6px}
+  .sticker b{font-size:72px}
+  .qs{grid-template-columns:1fr}
+  .q:first-child{grid-row:auto;padding-bottom:30px}
+  .q:first-child::after{width:44px;height:44px;right:20px;bottom:20px}
+  .q{padding:24px 22px 22px}
+  .quotes{padding:0 0 58px}
+  .svc,.area,.est{padding:58px 0}
+  .svc-list{grid-template-columns:1fr}
+  .area .wrap,.est .wrap{grid-template-columns:1fr;gap:20px}
+  form{padding:22px;box-shadow:6px 6px 0 var(--orange)}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--orange);color:#111;text-decoration:none;justify-content:center;align-items:center;gap:10px;font-weight:700;font-size:19px;padding:16px 12px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+  .callbar svg{width:20px;height:20px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a> for Southern Plumbing. Nothing here is live until you say so.</div>
+
+<header class="hero">
+  <svg class="la" viewBox="0 0 100 90" aria-hidden="true"><path fill="#f26a1b" d="M2 2 L62 2 L60 8 L63 14 L58 20 L61 27 L56 33 L58 40 L55 46 L84 46 L82 52 L88 56 L86 61 L94 64 L92 70 L99 74 L93 80 L86 77 L80 84 L72 79 L64 85 L56 80 L48 84 L40 79 L30 82 L22 78 L12 80 L5 76 L6 62 L3 50 L5 38 L2 26 Z"/></svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#"><svg viewBox="0 0 100 90" aria-hidden="true"><path fill="#f26a1b" d="M2 2 L62 2 L60 8 L63 14 L58 20 L61 27 L56 33 L58 40 L55 46 L84 46 L82 52 L88 56 L86 61 L94 64 L92 70 L99 74 L93 80 L86 77 L80 84 L72 79 L64 85 L56 80 L48 84 L40 79 L30 82 L22 78 L12 80 L5 76 L6 62 L3 50 L5 38 L2 26 Z"/></svg><b>Southern Plumbing</b></a>
+      <span class="badge247">Open 24/7</span>
+    </div>
+    <div class="hero-in">
+      <h1>The plumber you're glad you called. <span>South Louisiana, 24/7.</span></h1>
+      <p class="lede">Southern Plumbing is a 24/7 plumbing outfit in South Louisiana. Trevor calls back quick, explains what's going on in plain words, and charges fair rates.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+15049412769"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>(504) 941-2769</a>
+        <span class="rateline"><b>5.0 &#9733;</b> on Google, 33 reviews</span>
+      </div>
+    </div>
+  </div>
+  <div class="stripes" aria-hidden="true"></div>
+</header>
+
+<div class="tick" aria-label="Services">
+  <ul>
+    <li>Water heaters</li><li>Tankless</li><li>Sewer cameras</li><li>Faucets</li><li>Drains</li><li>Leaks</li>
+  </ul>
+</div>
+
+<section class="five">
+  <div class="wrap">
+    <div class="sticker" aria-label="5.0 out of 5 stars"><b>5.0</b><i aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</i><span>33 Google reviews</span></div>
+    <div>
+      <h2>A perfect score, and the reviews say why</h2>
+      <p>Fair pricing, punctuality, neat work and clear explanations. Homeowners and property managers alike say the same thing: call Trevor.</p>
+    </div>
+  </div>
+</section>
+
+<section class="quotes">
+  <div class="wrap">
+    <div class="qs">
+      <div class="q"><blockquote>"Trevor at Southern Plumbing is the kind of person you’re glad you called."</blockquote><cite>Kylen, Google review</cite></div>
+      <div class="q"><blockquote>"Other plumbers quoted over $1,500 to repair our kitchen faucet, but Trevor took it apart, determined it needed replacement, and installed a new faucet quickly and professionally at a much more reasonable price."</blockquote><cite>Andy, Google review</cite></div>
+      <div class="q"><blockquote>"Trevor found a clogged mixing valve cartridge, showed me all the debris, and had everything ready to go before my Grandsons arrived for the holidays."</blockquote><cite>Christine, Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="svc">
+  <div class="wrap">
+    <h2>What Southern Plumbing handles</h2>
+    <p class="intro">From a stopped-up kitchen sink to the plumbing for a full bathroom remodel.</p>
+    <ul class="svc-list">
+      <li><div><b>Water heater repair and replacement</b><span>No hot water, not enough, or a tank on its way out.</span></div></li>
+      <li><div><b>Tankless water heaters</b><span>Tankless units installed and repaired.</span></div></li>
+      <li><div><b>Sewer camera inspections</b><span>A camera look inside the sewer line.</span></div></li>
+      <li><div><b>Faucet repair and installation</b><span>Repair what can be saved, replace what can't.</span></div></li>
+      <li><div><b>Drains and leaks</b><span>Stopped-up sinks, leaking lines, shower valves.</span></div></li>
+      <li><div><b>Remodels and installs</b><span>Bathroom remodel plumbing, water purifiers.</span></div></li>
+    </ul>
+    <div class="chips"><span><b>Free estimates</b></span><span><b>Master plumber,</b> licensed and insured</span><span><b>Property managers</b> welcome</span></div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div>
+      <h2>South Louisiana, 24/7</h2>
+      <p>Not sure if you're in range? Call and ask, day or night.</p>
+    </div>
+    <div>
+      <p>Call Southern Plumbing:</p>
+      <a class="bigtel" href="tel:+15049412769">(504) 941-2769</a>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Get a free estimate</h2>
+      <p>Tell Trevor what's going on and you'll get a call back. If water's on the floor right now, don't type, call.</p>
+      <p><a href="tel:+15049412769"><b>(504) 941-2769</b></a></p>
+    </div>
+    <form onsubmit="event.preventDefault(); this.querySelector('.thanks').style.display='block'; this.querySelector('button').disabled=true;">
+      <label for="n">Your name</label>
+      <input id="n" name="name" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="phone" type="tel" autocomplete="tel" required>
+      <label for="m">What's going on?</label>
+      <textarea id="m" name="message" placeholder="No hot water, kitchen sink backed up, leaky faucet..."></textarea>
+      <button type="submit">Request my estimate</button>
+      <div class="thanks" role="status">Thanks! On your live site, this goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Southern Plumbing</b><br>South Louisiana. Open 24/7.</div>
+    <div><a href="tel:+15049412769">(504) 941-2769</a><br><a href="mailto:southernplumbingrepairs@gmail.com">southernplumbingrepairs@gmail.com</a></div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+15049412769"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call Southern Plumbing, 24/7</a>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

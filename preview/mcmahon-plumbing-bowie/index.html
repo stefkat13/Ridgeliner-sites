@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>McMahon Plumbing | Bowie, TX | Residential, Commercial &amp; New Construction</title>
+<meta name="description" content="McMahon Plumbing, LLC in Bowie, Texas. Licensed and insured (M-42053), over 25 years in plumbing, 4.9 stars from 139 Google reviews. Service, repairs, remodels and new construction. Call 940-366-7046.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@500;700;800&family=Geologica:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --char:#1d1b18; --char2:#2a2723; --wheat:#ecdcb8; --wheat2:#d9c393; --rust:#c2512a; --rust2:#9b3d1d; --sky:#f7f1e3; --ink:#1d1b18; --muted:#6b6458; --line:#3b3730;
+  --display:"Hepta Slab","Bitter","Rockwell",Georgia,serif;
+  --body:"Geologica","DM Sans","Fira Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--sky);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.preview{background:var(--rust2);color:#fbeee3;font-size:14px;line-height:1.45;padding:10px 20px;text-align:center}
+.preview a{color:#fff;font-weight:600}
+
+/* hero: dark with plains horizon */
+.hero{background:var(--char);color:var(--wheat);position:relative;overflow:hidden;
+  background-image:linear-gradient(rgba(236,220,184,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(236,220,184,.05) 1px,transparent 1px);background-size:32px 32px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 0}
+.logo{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.01em;color:var(--wheat);text-decoration:none;line-height:1.05}
+.logo span{display:block;font-family:var(--body);font-weight:400;font-size:13px;color:var(--wheat2)}
+.nav a.tel{color:var(--char);background:var(--wheat);text-decoration:none;font-weight:600;padding:9px 15px;border-radius:4px;white-space:nowrap;font-size:15px}
+.hero-in{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;padding:40px 0 30px;align-items:center}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(36px,5.6vw,66px);line-height:1.04;margin:0 0 22px;color:#fff6e4}
+.hero p{font-size:18px;color:#d8cdb5;margin:0 0 28px;max-width:32em}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rust);color:#fff;text-decoration:none;font-weight:600;font-size:19px;padding:16px 24px;border-radius:4px}
+.btn svg{width:21px;height:21px}
+.pay{margin-top:18px;font-size:15px;color:var(--wheat2)}
+.stamp{justify-self:center;width:250px;height:250px;border:3px solid var(--rust);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);outline:1px solid var(--rust);outline-offset:-12px;color:var(--wheat)}
+.stamp b{font-family:var(--display);font-size:64px;line-height:1;color:#fff6e4}
+.stamp .st{color:var(--rust);letter-spacing:3px;font-size:18px}
+.stamp small{font-size:14px;color:var(--wheat2);margin-top:4px;max-width:150px;line-height:1.35}
+.horizon{display:block;width:100%;height:auto;margin-top:10px}
+
+/* spec sheet */
+.spec{padding:64px 0}
+.spec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.spec h2,.phases h2,.word h2,.est h2{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0;color:var(--char)}
+.spec-head p{margin:0;color:var(--muted)}
+.sheet{border:2px solid var(--char);background:#fffaf0}
+.row{display:grid;grid-template-columns:220px 1fr;border-top:1px solid #d8ccb2}
+.row:first-child{border-top:0}
+.row dt{padding:16px 20px;font-family:var(--display);font-weight:700;font-size:18px;background:var(--wheat);color:var(--char);border-right:1px solid #d8ccb2}
+.row dd{margin:0;padding:16px 20px}
+.row dd ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px}
+.row dd li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--rust);margin-right:9px;vertical-align:middle}
+
+/* phases */
+.phases{background:var(--wheat);padding:64px 0}
+.phases p.intro{max-width:36em;margin:14px 0 36px;color:#4a4339}
+.track{display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:27px;height:6px;background:var(--char);border-radius:3px}
+.ph{position:relative;padding-right:24px}
+.ph .dot{width:60px;height:60px;border-radius:50%;background:var(--rust);border:6px solid var(--wheat);display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--display);font-weight:800;font-size:22px;position:relative}
+.ph h3{font-family:var(--display);font-weight:700;font-size:23px;margin:16px 0 6px}
+.ph p{margin:0;color:#4a4339;font-size:16px}
+
+/* background story */
+.story{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;padding:70px 0}
+.story .badge{background:var(--char);color:var(--wheat);padding:30px;border-radius:4px}
+.story .badge b{font-family:var(--display);font-size:84px;line-height:.9;color:#fff6e4;display:block}
+.story .badge span{font-size:17px}
+.story .badge hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.story .badge .lic{font-family:var(--display);font-size:22px;color:var(--rust)}
+.story h2{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0 0 18px}
+.story p{margin:0 0 16px}
+
+/* reviews */
+.word{background:var(--char);color:var(--wheat);padding:70px 0}
+.word h2{color:#fff6e4;margin-bottom:30px}
+.revs{display:grid;grid-template-columns:1.3fr 1fr;gap:0 48px}
+.revs figure{margin:0 0 30px;padding-left:22px;border-left:4px solid var(--rust)}
+.revs blockquote{margin:0;font-size:18px;color:#efe5cf}
+.revs .lead blockquote{font-family:var(--display);font-weight:500;font-size:clamp(22px,2.8vw,30px);line-height:1.3;color:#fff6e4}
+.revs figcaption{margin-top:10px;font-weight:600;color:var(--wheat2);font-size:15px}
+.tv{margin-top:10px;padding-top:24px;border-top:1px solid var(--line);color:var(--wheat2);font-size:16px}
+
+/* estimate */
+.est{padding:70px 0 80px}
+.est-in{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+.est p{color:#4a4339}
+.est .bigtel{font-family:var(--display);font-weight:800;font-size:34px;color:var(--rust2);text-decoration:none}
+form{border:2px solid var(--char);padding:28px;background:#fffaf0}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #b9ad94;border-radius:2px;background:#fff;color:var(--ink);margin-bottom:16px}
+input:focus,textarea:focus{outline:2px solid var(--rust);outline-offset:0;border-color:var(--rust)}
+textarea{min-height:110px;resize:vertical}
+form button{font:inherit;font-weight:600;font-size:18px;background:var(--char);color:var(--wheat);border:0;padding:14px 22px;cursor:pointer;border-radius:2px;width:100%}
+form button:disabled{opacity:.6;cursor:default}
+.thanks{display:none;margin-top:14px;font-weight:600;color:var(--rust2)}
+
+footer{background:#141210;color:#c9bfab;padding:44px 0 56px;font-size:15px}
+footer .f{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px}
+footer b{font-family:var(--display);font-size:24px;color:var(--wheat);display:block;margin-bottom:6px}
+footer a{color:#fff}
+.callbar{display:none}
+
+@media (max-width:860px){
+  .hero-in,.spec-head,.story,.revs,.est-in,footer .f{grid-template-columns:1fr}
+  .stamp{width:210px;height:210px}
+  .stamp b{font-size:54px}
+  .row{grid-template-columns:1fr}
+  .row dt{border-right:0;border-bottom:1px solid #d8ccb2;padding:12px 16px}
+  .row dd{padding:14px 16px}
+  .track{grid-template-columns:1fr;gap:26px}
+  .track::before{left:27px;right:auto;top:0;bottom:0;width:6px;height:auto}
+  .ph{display:grid;grid-template-columns:60px 1fr;gap:0 18px;padding-right:0}
+  .ph .dot{grid-row:span 2}
+  .ph h3{margin:6px 0 4px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:center;gap:10px;background:var(--rust);color:#fff;font-weight:600;font-size:18px;text-decoration:none;padding:16px}
+  .callbar svg{width:20px;height:20px}
+  footer{padding-bottom:110px}
+}
+@media (max-width:420px){
+  .wrap{padding:0 18px}
+  .logo{font-size:21px}
+  .nav a.tel{font-size:14px;padding:8px 12px}
+  .hero-in{padding-top:22px}
+  .hero p{font-size:17px}
+  form{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a> for McMahon Plumbing. Nothing here is live until you say so.</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="nav">
+      <a class="logo" href="#">McMahon Plumbing<span>Bowie, Texas</span></a>
+      <a class="tel" href="tel:+19403667046">940-366-7046</a>
+    </div>
+    <div class="hero-in">
+      <div>
+        <h1>A Bowie plumber who has worked both sides of the inspection.</h1>
+        <p>Over 25 years in the trade, from new construction to plumbing inspector and back to the field. Residential and commercial, service and repairs, remodels and new builds.</p>
+        <a class="btn" href="tel:+19403667046"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call 940-366-7046</a>
+        <div class="pay">Credit and debit cards accepted. Financing options available.</div>
+      </div>
+      <div class="stamp" role="img" aria-label="4.9 stars from 139 Google reviews">
+        <b>4.9</b><span class="st">★★★★★</span><small>139 Google reviews</small>
+      </div>
+    </div>
+  </div>
+  <svg class="horizon" viewBox="0 0 1440 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 110 L180 98 L360 104 L560 92 L760 102 L980 94 L1200 104 L1440 96 V140 H0Z" fill="#2a2723"/>
+    <path d="M0 122 L240 116 L520 124 L820 114 L1100 122 L1440 116 V140 H0Z" fill="#c2512a"/>
+    <g stroke="#ecdcb8" stroke-width="3" fill="none" opacity=".85">
+      <path d="M1130 100 L1142 30 L1154 100"/><path d="M1136 66 L1148 66"/>
+      <circle cx="1142" cy="28" r="2.5" fill="#ecdcb8"/>
+      <path d="M1142 28 L1120 10 M1142 28 L1164 10 M1142 28 L1120 46 M1142 28 L1164 46"/>
+      <path d="M1142 28 L1170 22 L1170 34Z" fill="#ecdcb8"/>
+    </g>
+  </svg>
+</section>
+
+<section class="spec">
+  <div class="wrap">
+    <div class="spec-head">
+      <h2>What we do</h2>
+      <p>Residential, commercial and new construction work, plus service repairs and remodels. Gas, water and sewer work, from service calls to a full re-pipe.</p>
+    </div>
+    <dl class="sheet">
+      <div class="row"><dt>Service &amp; repairs</dt><dd><ul><li>Drain clearing</li><li>Leak detection &amp; repair</li><li>Camera line inspections</li><li>Fixture &amp; appliance installations</li></ul></dd></div>
+      <div class="row"><dt>Water heaters</dt><dd><ul><li>Tank &amp; tankless</li><li>Maintenance</li><li>Repairs</li><li>Installations</li></ul></dd></div>
+      <div class="row"><dt>Gas</dt><dd><ul><li>Natural gas installations &amp; repairs</li><li>L.P. gas installations &amp; repairs</li></ul></dd></div>
+      <div class="row"><dt>Re-pipe</dt><dd><ul><li>Gas</li><li>Water</li><li>Sewer</li></ul></dd></div>
+      <div class="row"><dt>Remodels</dt><dd><ul><li>Residential</li><li>Commercial</li></ul></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="phases">
+  <div class="wrap">
+    <h2>New construction, all phases</h2>
+    <p class="intro">Building in Montague County? McMahon Plumbing started out in new construction and handles every phase of the plumbing on a new build.</p>
+    <div class="track">
+      <div class="ph"><div class="dot">1</div><h3>Rough-In</h3><p>Lines laid out and set before the slab and walls close up.</p></div>
+      <div class="ph"><div class="dot">2</div><h3>Top-Out</h3><p>Above-ground piping run through the framing.</p></div>
+      <div class="ph"><div class="dot">3</div><h3>Trim-Out</h3><p>The finish: fixtures set and the system ready to use.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap story">
+  <div class="badge">
+    <b>25+</b><span>years in the plumbing industry</span>
+    <hr>
+    <div class="lic">License M-42053</div>
+    <span>Licensed &amp; insured. Locally owned &amp; operated.</span>
+  </div>
+  <div>
+    <h2>They've seen plumbing from the inspector's side of the clipboard.</h2>
+    <p>McMahon Plumbing's experience began in the field on new construction, then moved to a position as a Plumbing Inspector, and then an Inspection Services Coordinator for a city in the DFW metroplex.</p>
+    <p>That path built a working knowledge of construction as a whole: how the mechanics fit together, and what it takes to get the best outcome for the customer. Today it comes down to three things: their best work, excellent customer service, and fair prices.</p>
+  </div>
+</section>
+
+<section class="word">
+  <div class="wrap">
+    <h2>Word around Bowie</h2>
+    <div class="revs">
+      <figure class="lead">
+        <blockquote>“Quintin was friendly and great to explain what was needed and how it would solve or reduce the issues I was having. He didn’t push any unnecessary services.”</blockquote>
+        <figcaption>Valerie, Google review</figcaption>
+      </figure>
+      <div>
+        <figure>
+          <blockquote>“They let you know what the costs will be and are undoubtedly honest.”</blockquote>
+          <figcaption>Ladonna A.</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Daniel walked us through everything and may I say he is a perfectionist…”</blockquote>
+          <figcaption>Christine B.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="tv">KAUZ Channel 6 featured McMahon Plumbing during its Hometown Pride Tour.</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-in">
+    <div>
+      <h2>Tell us about the job.</h2>
+      <p>A repair at the house, a remodel, or plumbing for a new build: send the details and McMahon Plumbing will follow up. Credit and debit cards accepted, and financing options are available.</p>
+      <a class="bigtel" href="tel:+19403667046">940-366-7046</a>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('button').disabled=true;this.querySelector('.thanks').style.display='block';">
+      <label for="n">Your name</label>
+      <input id="n" name="name" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="phone" type="tel" autocomplete="tel" required>
+      <label for="m">What's going on?</label>
+      <textarea id="m" name="message" placeholder="Water heater out, slow drain, new build in Bowie..."></textarea>
+      <button type="submit">Send my request</button>
+      <div class="thanks" role="status">Thanks! On your live site, this goes straight to your inbox.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap f">
+    <div><b>McMahon Plumbing, LLC</b>169 Brazos St<br>Bowie, TX 76230</div>
+    <div><a href="tel:+19403667046">940-366-7046</a><br><a href="mailto:plumbing_texas@yahoo.com">plumbing_texas@yahoo.com</a></div>
+    <div>Licensed &amp; insured, M-42053<br>4.9 stars, 139 Google reviews</div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+19403667046"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call McMahon Plumbing</a>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

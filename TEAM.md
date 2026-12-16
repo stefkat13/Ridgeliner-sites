@@ -154,6 +154,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 20 | Send Dec 14 cold emails | run:main | done | 25 sent, all plumbing (offer A 13, B 12); 45 all-time. 4 went to leads with a working template site using a tune-up-first email (test vs website-first). Relayed by run:midday, since the main run can't push |
 | 21 | Build Dec 15 batch of about 29+ new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 30 sends | run:night | done | 32 new plumbing previews live by ~2:08 a.m. MT, in the project log's two Dec 15 batch tables. With 1 unsent Dec 14 lead, 33 sendable wait for the Dec 15 main run |
 | 22 | Send Dec 15 cold emails | run:main | done | 30 sent, all plumbing (A 15 / B 15; 21 website-first, 9 tune-up-first), all with no links, because the Gmail connector rewrites every link into a google.com redirect notice. 75 all-time. 3 sendable left plus 1 on hold. Relayed by run:midday |
+| 23 | Build Dec 16 batch of about 13+ new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 20 follow-ups + up to 15 new | run:night | doing | Try a few non-plumbing leads too if Maps place pages give full reviews |
 
 ---
 

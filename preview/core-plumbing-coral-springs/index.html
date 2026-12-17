@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Core Plumbing | Coral Springs Plumber, South Florida</title>
+<meta name="description" content="Core Plumbing in Coral Springs, FL. Licensed CFC1433423. Rated 5.0 on Google from 109 reviews. Call (954) 395-9783.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@600;800;900&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17254a;--navy-2:#223567;--aqua:#1e9bd7;--aqua-l:#d8eef8;--orange:#ec7a28;--orange-d:#c95f14;
+  --paper:#fcf8f2;--sand:#f3ebdf;--ink:#17254a;--muted:#5a6580;--line:#e3dacb;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Hind,"Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3,.dg{font-family:"Darker Grotesque",system-ui,sans-serif;font-weight:900;line-height:.9;letter-spacing:-.015em;margin:0}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.preview{background:var(--navy);color:#cdd6ea;font-size:13.5px;line-height:1.45;text-align:center;padding:8px 16px}
+.preview b{color:#fff;font-weight:600}
+.preview a{color:#9fd6f2}
+
+header.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:40px;height:40px;flex:none}
+.logo span{font-family:"Darker Grotesque",sans-serif;font-weight:900;font-size:30px;line-height:.8;letter-spacing:.01em}
+.logo small{display:block;font-weight:800;font-size:15px;color:var(--orange);letter-spacing:.22em;margin-top:3px}
+.tcall{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:10px 14px;border-radius:999px;font-size:16px;white-space:nowrap}
+.tcall svg{width:16px;height:16px}
+
+.hero{position:relative;padding:18px 0 54px;overflow:hidden}
+.hero h1{font-size:clamp(62px,13vw,148px);max-width:9.5ch;position:relative;z-index:1}
+.hero .lede{font-size:19px;max-width:34ch;color:#38456a;margin:22px 0 26px;position:relative;z-index:1}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:19px;padding:15px 24px;border-radius:999px}
+.btn svg{width:20px;height:20px}
+.btn.alt{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.drop{position:absolute;right:-90px;top:-30px;width:420px;height:420px;color:var(--aqua);opacity:.16;z-index:0}
+.rate{display:flex;align-items:flex-end;gap:16px;margin-top:40px;position:relative;z-index:1}
+.rate .n{font-family:"Darker Grotesque",sans-serif;font-weight:900;font-size:110px;line-height:.7;color:var(--orange)}
+.rate .s{color:var(--orange);font-size:20px;letter-spacing:3px;line-height:1}
+.rate p{margin:4px 0 0;line-height:1.3;color:var(--muted);font-size:16px}
+.rate p b{color:var(--navy)}
+
+.wave{display:block;width:100%;height:46px;color:var(--navy)}
+.voices{background:var(--navy);color:#e8edf8;padding:30px 0 64px}
+.voices h2{font-size:clamp(42px,7vw,72px);color:#fff;max-width:14ch}
+.voices .sub{color:#a9b6d4;margin:12px 0 0;max-width:46ch}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:34px -20px 0;padding:0 20px 10px;scrollbar-width:thin;scroll-padding-inline:20px}
+.strip figure{scroll-snap-align:start;flex:0 0 82%;max-width:380px;margin:0;padding:24px 0 0;border-top:4px solid var(--aqua)}
+.strip figure:nth-child(2){border-color:var(--orange)}
+.strip figure:nth-child(3){border-color:#fff}
+.strip blockquote{margin:0;font-size:19px;line-height:1.5;color:#fff}
+.strip figcaption{margin-top:16px;color:#a9b6d4;font-size:15px}
+.strip figcaption b{color:#fff;font-weight:600}
+
+.svc{padding:68px 0 40px}
+.svc h2{font-size:clamp(46px,8vw,84px);max-width:11ch}
+.svc .intro{color:var(--muted);max-width:44ch;margin:16px 0 30px}
+.rows{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
+.rows li{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0 18px;border-bottom:1px solid var(--line)}
+.rows b{font-family:"Darker Grotesque",sans-serif;font-weight:800;font-size:30px;line-height:1}
+.rows span{color:var(--muted);font-size:16px}
+
+.why{background:var(--sand);padding:56px 0}
+.why .wrap{display:grid;gap:30px}
+.why h2{font-size:clamp(40px,6vw,64px);max-width:13ch}
+.facts{display:grid;gap:22px}
+.facts div{padding-left:18px;border-left:4px solid var(--aqua)}
+.facts div:nth-child(2){border-color:var(--orange)}
+.facts div:nth-child(3){border-color:var(--navy)}
+.facts b{display:block;font-size:19px}
+.facts p{margin:4px 0 0;color:var(--muted);font-size:16px}
+
+.area{padding:64px 0}
+.area .lbl{font-size:18px;color:var(--muted);margin:0 0 10px}
+.counties{font-family:"Darker Grotesque",sans-serif;font-weight:900;font-size:clamp(58px,12vw,130px);line-height:.85;letter-spacing:-.02em}
+.counties span{display:block}
+.counties span:nth-child(2){color:var(--aqua)}
+.counties span:nth-child(3){color:var(--orange)}
+.area p.note{max-width:46ch;color:var(--muted);margin:22px 0 0}
+
+.est{background:var(--navy);color:#e8edf8;padding:60px 0 70px}
+.est .wrap{display:grid;gap:36px}
+.est h2{font-size:clamp(46px,8vw,80px);color:#fff;max-width:10ch}
+.est .side p{color:#a9b6d4;max-width:38ch}
+.est .side .btn{background:var(--orange);margin-top:8px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;color:#cdd6ea;display:grid;gap:6px}
+input,textarea{font:inherit;font-weight:400;font-size:17px;color:var(--navy);background:#fff;border:0;border-radius:12px;padding:13px 14px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--aqua)}
+button{font:inherit;font-weight:600;font-size:19px;background:var(--aqua);color:#fff;border:0;border-radius:999px;padding:15px 22px;cursor:pointer}
+button:hover{background:#1689c0}
+.fnote{font-size:14px;color:#8f9cbc;margin:0}
+
+footer{padding:34px 0 40px;font-size:15px;color:var(--muted)}
+footer .wrap{display:grid;gap:10px}
+footer b{color:var(--navy);font-family:"Darker Grotesque",sans-serif;font-weight:900;font-size:26px;line-height:1}
+footer a{text-decoration:none}
+
+@media (min-width:820px){
+  .wrap{padding:0 32px}
+  .hero{padding:40px 0 80px}
+  .drop{right:-40px;top:-20px;width:620px;height:620px}
+  .rate{position:absolute;right:32px;bottom:80px;margin:0;flex-direction:column;align-items:flex-end;text-align:right}
+  .rate .n{font-size:180px}
+  .strip{overflow:visible;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin:44px 0 0;padding:0}
+  .strip figure{max-width:none}
+  .svc .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:60px}
+  .rows li{grid-template-columns:1fr 1.1fr;align-items:baseline;gap:20px}
+  .why .wrap{grid-template-columns:1fr 1.4fr;align-items:start}
+  .facts{grid-template-columns:1fr 1fr 1fr}
+  .est .wrap{grid-template-columns:1fr 1.1fr;gap:60px}
+  footer .wrap{grid-template-columns:1.2fr 1fr 1fr 1fr;align-items:end}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a> for <b>Core Plumbing</b>. Not live, not public. Like it? Reply to our email.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="15" fill="none" stroke="#ec7a28" stroke-width="5" stroke-dasharray="6 3.4"/><path d="M20 8c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" fill="#1e9bd7"/></svg>
+      <span>CORE<small>PLUMBING</small></span>
+    </a>
+    <a class="tcall" href="tel:+19543959783"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(954) 395-9783</a>
+  </header>
+</div>
+
+<section class="hero">
+  <svg class="drop" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="110" r="78" fill="none" stroke="currentColor" stroke-width="18" stroke-dasharray="26 12"/><path d="M100 30c26 36 42 58 42 80a42 42 0 0 1-84 0c0-22 16-44 42-80z" fill="currentColor"/></svg>
+  <div class="wrap">
+    <h1>Inspection-ready plumbing from Coral Springs.</h1>
+    <p class="lede">Water heaters, leak detection, filtration, remodels and repairs across Broward, Palm Beach and Miami-Dade. Licensed and insured, with upfront flat-rate pricing.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:+19543959783"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (954) 395-9783</a>
+      <a class="btn alt" href="#estimate">Get an estimate</a>
+    </div>
+    <div class="rate">
+      <div class="n">5.0</div>
+      <div>
+        <div class="s" aria-label="5 out of 5 stars">★★★★★</div>
+        <p><b>Rated 5.0 on Google</b><br>from 109 reviews.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V24C180 0 360 0 540 20s360 26 540 6 270-22 360-8v24z" fill="currentColor"/></svg>
+<section class="voices">
+  <div class="wrap">
+    <h2>What the neighbors say after the water's back on.</h2>
+    <p class="sub">Three recent reviews from Core Plumbing's Google listing, word for word.</p>
+    <div class="strip">
+      <figure>
+        <blockquote class="vq">Ilya came out the very next day to take care of my water heater and did a great job. He was professional, reliable, and communicated clearly throughout the entire process.</blockquote>
+        <figcaption><b>Olga G.</b> · water heater · 2 weeks ago</figcaption>
+      </figure>
+      <figure>
+        <blockquote class="vq">From start to finish, the technician was punctual, transparent, and explained everything they were doing. The work was done cleanly and efficiently, and everything is running smoothly now.</blockquote>
+        <figcaption><b>Cat D.</b> · shut-off valves · a month ago</figcaption>
+      </figure>
+      <figure>
+        <blockquote class="vq">Core plumbing did a great job restoring hot water line in my apartment. They worked carefully, with minimal invasion and left work area nice and clean.</blockquote>
+        <figcaption><b>Michael E.</b> · hot water line · a month ago</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="svc">
+  <div class="wrap">
+    <div>
+      <h2>Small fixes to full systems.</h2>
+      <p class="intro">For homeowners and contractors alike, from a single leaking valve to remodels and new-construction plumbing.</p>
+    </div>
+    <ul class="rows">
+      <li><b>Water heaters</b><span>Tank and tankless, installs, repairs and replacements</span></li>
+      <li><b>Leak detection</b><span>Under slabs, inside walls and the hard-to-reach spots</span></li>
+      <li><b>Drain cleaning</b><span>Clogs, slow drains and backups</span></li>
+      <li><b>Sewer service</b><span>Inspection, repair, installation and replacement</span></li>
+      <li><b>Water filtration</b><span>Whole-house systems and reverse osmosis at the tap</span></li>
+      <li><b>Toilets &amp; disposals</b><span>New installs, upgrades and repairs</span></li>
+      <li><b>Remodels &amp; new construction</b><span>Permitted, code-compliant rough-in and finish</span></li>
+      <li><b>Real estate inspections</b><span>A plumbing inspection before you buy or sell</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>No surprises on the bill, or at inspection.</h2>
+    <div class="facts">
+      <div><b>Licensed &amp; insured</b><p>Florida certified contractor CFC1433423.</p></div>
+      <div><b>Upfront, flat-rate pricing</b><p>You know the number before the work starts.</p></div>
+      <div><b>Book online or by phone</b><p>Schedule a visit, or start with an estimate over the phone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <p class="lbl">Based in Coral Springs, working across</p>
+    <div class="counties"><span>Broward</span><span>Palm Beach</span><span>Miami-Dade</span></div>
+    <p class="note">Serving homeowners and contractors across South Florida, from a single shut-off valve to a full bathroom remodel.</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <div class="side">
+      <h2>Tell us what's leaking.</h2>
+      <p>Send a quick note and Core Plumbing will get back to you with next steps. In a hurry? Calling is faster.</p>
+      <a class="btn" href="tel:+19543959783">Call (954) 395-9783</a>
+    </div>
+    <form id="estForm">
+      <label>Your name<input name="n" autocomplete="name" required></label>
+      <label>Phone<input name="p" type="tel" autocomplete="tel" required></label>
+      <label>What's going on?<textarea name="m" placeholder="e.g. water heater leaking from the bottom, home in Coral Springs" required></textarea></label>
+      <button type="submit">Send estimate request</button>
+      <p class="fnote">Opens your email app with the details filled in, addressed to info@coreplumbing.net.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Core Plumbing</b>
+    <a href="tel:+19543959783">(954) 395-9783</a>
+    <a href="mailto:info@coreplumbing.net">info@coreplumbing.net</a>
+    <span>Preview by <a href="https://ridgelinersites.com/">Ridgeliner Sites</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('estForm').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;
+  location.href='mailto:info@coreplumbing.net?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

@@ -158,6 +158,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 24 | Send Dec 16 follow-ups and cold emails | run:main | done | 35 sent: 20 follow-up 1 (Dec 13 leads, no link) + 15 new no-link, all plumbing (A 7 / B 8; 5 website-first, 10 tune-up-first). 90 first-touch all-time + 20 follow-ups. Ready to send empty; night run needs ~15 new by 9:47 a.m. Dec 17. Relayed by run:midday. Midday found 1 bounce and 1 opt-out from this batch (see handoff) |
 | 25 | Build Dec 17 batch of about 15 new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 25 follow-ups + up to 15 new | run:night | done | 16 new plumbing previews live by ~2:37 a.m. MT, in the project log's Dec 17 batch table (4 clearly weak sites first, 12 weaker pitch). Non-plumbing still blocked (no review counts in Maps' limited view) |
 | 26 | Send Dec 17 follow-ups and cold emails | run:main | done | 40 sent: 25 follow-up 1 (Dec 14 leads, no link) + 15 new no-link, all plumbing (A 8 / B 7; 4 website-first, 11 tune-up-first). Every email now asks a yes/no question ("Want us to send the link? Just reply yes") and says what the preview shows. 105 first-touch all-time + 45 follow-ups. 1 bounce (2 all-time, 1.9%). Relayed by run:midday |
+| 27 | Build Dec 18 batch of about 15 new previews (leads with business-published emails), pushed well before the 9:47 a.m. main run, which plans 30 follow-ups + up to 15 new | run:night | doing | Started ~1:15 a.m. MT |
 
 ---
 

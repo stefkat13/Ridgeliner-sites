@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DB Plumbing | Ormond Beach &amp; Volusia County Plumber</title>
+<meta name="description" content="DB Plumbing, Ormond Beach, FL. Water heaters, sinks, toilets, water softeners and irrigation across Volusia, Flagler and St. Johns counties. Rated 5.0 on Google from 20 reviews. Call (386) 589-4079.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Karla:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sea:#0d4c58;--deep:#083640;--foam:#8fd8c9;--foam-l:#d6f2ea;--sand:#f8eedb;--shell:#fffaf1;
+  --coral:#e9623f;--coral-d:#c94a29;--ink:#14343b;--muted:#5b6b6c;--sun:#ffc861;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:Karla,system-ui,sans-serif;font-size:17.5px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.cal{font-family:Calistoga,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.pv{background:var(--deep);color:#cfe5e1;font-size:13.5px;line-height:1.45;text-align:center;padding:8px 16px}
+.pv b{color:#fff;font-weight:700}
+.pv span{color:var(--foam)}
+
+/* header */
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:6px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark .badge{width:44px;height:44px;border-radius:50%;background:var(--sea);color:var(--sand);display:grid;place-items:center;font-family:Calistoga,serif;font-size:18px;flex:none}
+.mark b{font-family:Calistoga,serif;font-weight:400;font-size:22px;line-height:1;color:var(--sea)}
+.mark small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.bar-tel{white-space:nowrap;text-decoration:none;font-weight:800;font-size:15px;color:var(--sea);border:2px solid var(--sea);padding:7px 12px;border-radius:999px}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:40px 0 0;overflow:hidden}
+.sunball{position:absolute;left:50%;top:26px;width:440px;height:440px;margin-left:-220px;border-radius:50%;background:radial-gradient(circle,#ffe3a8 0,#fbd998 40%,rgba(248,238,219,0) 70%);opacity:.75;pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(40px,7vw,80px);color:var(--sea);max-width:15ch;margin:0 auto}
+.hero .lede{font-size:18.5px;max-width:44ch;margin:20px auto 26px;color:#2f4a4f}
+.call{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:800;font-size:20px;padding:16px 26px;border-radius:999px;box-shadow:0 6px 0 var(--coral-d)}
+.call:hover{background:var(--coral-d)}
+.call svg{width:22px;height:22px}
+.rate{margin:22px auto 0;display:inline-flex;align-items:center;gap:10px;font-weight:700}
+.rate .num{font-family:Calistoga,serif;font-size:30px;color:var(--sea);line-height:1}
+.rate .st{color:#f0a20a;letter-spacing:2px}
+.rate span.c{color:var(--muted);font-weight:500}
+.waves{display:block;width:100%;height:120px;margin-top:30px}
+
+/* slogan band */
+.slogan{background:var(--sea);color:#fff;padding:6px 0 54px;text-align:center}
+.slogan p{margin:0 auto;max-width:22ch;font-family:Calistoga,serif;font-size:clamp(30px,4.8vw,50px);line-height:1.15;color:var(--foam-l)}
+.slogan small{display:block;margin-top:14px;font-size:15.5px;color:var(--foam)}
+
+/* services */
+.svc{padding:66px 0 40px}
+.svc .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px 60px;align-items:start}
+.svc h2{font-size:clamp(36px,5vw,54px);color:var(--sea)}
+.svc .intro{color:var(--muted);margin:16px 0 0;max-width:36ch}
+.list{list-style:none;margin:0;padding:0;counter-reset:s}
+.list li{counter-increment:s;display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:baseline;padding:14px 0;border-bottom:2px dotted #c9d9d0;font-size:18.5px;font-weight:500}
+.list li::before{content:counter(s,decimal-leading-zero);font-family:Calistoga,serif;font-size:22px;color:var(--coral)}
+.list li span{display:block;font-size:15px;color:var(--muted);font-weight:400}
+.ask{margin-top:20px;font-size:16px;color:var(--muted)}
+
+/* area */
+.area{background:var(--foam-l);padding:58px 0 60px;position:relative;overflow:hidden}
+.area .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px 50px;align-items:center}
+.area h2{font-size:clamp(30px,4vw,42px);color:var(--sea)}
+.area p{margin:14px 0 0;color:#335257;max-width:38ch}
+.counties{list-style:none;margin:0;padding:0}
+.counties li{font-family:Calistoga,serif;font-size:clamp(40px,6vw,64px);line-height:1.08;color:var(--sea)}
+.counties li:nth-child(2){color:var(--coral);padding-left:.8em}
+.counties li:nth-child(3){padding-left:1.6em;color:#2a7d78}
+.counties li small{font-family:Karla,sans-serif;font-size:15px;color:var(--muted);font-weight:500;margin-left:6px}
+
+/* reviews */
+.revs{padding:70px 0 50px}
+.revs h2{font-size:clamp(34px,5vw,54px);color:var(--sea);max-width:17ch}
+.revs .sub{color:var(--muted);margin:10px 0 36px}
+.bub{position:relative;max-width:640px;margin:0 0 40px;padding:24px 26px;border-radius:26px}
+.bub p{margin:0;font-size:19px;line-height:1.5}
+.bub::after{content:"";position:absolute;bottom:-16px;width:0;height:0;border:16px solid transparent;border-bottom:0}
+.bub.a{background:#fff;border-bottom-left-radius:6px}
+.bub.a::after{left:28px;border-top-color:#fff}
+.bub.b{background:var(--sea);color:#fff;margin-left:auto;border-bottom-right-radius:6px}
+.bub.b::after{right:28px;border-top-color:var(--sea)}
+.bub.c{background:var(--foam);border-bottom-left-radius:6px;margin-left:6%}
+.bub.c::after{left:28px;border-top-color:var(--foam)}
+.bub + cite,.who{display:block;font-style:normal;font-weight:800;margin:-20px 0 34px 8px}
+.who span{font-weight:400;color:var(--muted)}
+.who.r{text-align:right;margin-right:8px}
+.who.c{margin-left:calc(6% + 8px)}
+
+/* estimate */
+.est{background:var(--deep);color:#fff;padding:64px 0 72px;position:relative}
+.est .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:34px 54px;align-items:start}
+.est h2{font-size:clamp(36px,5vw,56px);color:var(--sun)}
+.est .side p{color:#cfe5e1;margin:16px 0 24px;max-width:38ch}
+.est .mail{font-size:15px;color:var(--foam)}
+form{background:var(--shell);color:var(--ink);border-radius:22px;padding:28px 24px}
+form label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+form input,form textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid #b9cfc9;border-radius:12px;background:#fff;color:var(--ink);margin-bottom:16px}
+form input:focus,form textarea:focus{outline:none;border-color:var(--sea)}
+form textarea{min-height:110px;resize:vertical}
+form button{font:inherit;font-weight:800;font-size:18px;background:var(--sea);color:#fff;border:0;border-radius:999px;padding:14px 26px;cursor:pointer;width:100%}
+form button:hover{background:var(--deep)}
+.note{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+
+footer{background:#052a32;color:#b7d3cf;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+footer b{font-family:Calistoga,serif;font-weight:400;color:var(--foam);font-size:22px}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  .wrap{padding:0 18px}
+  .mark .badge{width:38px;height:38px;font-size:15px}
+  .mark b{font-size:19px}
+  .bar-tel{font-size:14px;padding:6px 10px}
+  .hero{padding-top:30px}
+  .hero h1{font-size:40px}
+  .hero .lede{font-size:17px;margin:14px auto 22px}
+  .call{font-size:19px;padding:15px 22px}
+  .waves{height:80px;margin-top:22px}
+  .svc{padding:52px 0 30px}
+  .svc .cols,.area .wrap,.est .grid{grid-template-columns:1fr}
+  .list li{font-size:17.5px;grid-template-columns:40px 1fr}
+  .bub{padding:20px 20px}
+  .bub p{font-size:17.5px}
+  .bub.c{margin-left:0}.who.c{margin-left:8px}
+  .bub.b{margin-left:4%}
+  form{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for DB Plumbing. <span>Not live, not public. Like it? Reply to our email.</span></div>
+
+<header class="bar"><div class="wrap">
+  <a class="mark" href="#top"><span class="badge" aria-hidden="true">DB</span><span><b>DB Plumbing</b><small>Ormond Beach, Florida</small></span></a>
+  <a class="bar-tel" href="tel:+13865894079">(386) 589-4079</a>
+</div></header>
+
+<section class="hero" id="top">
+  <div class="sunball" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>The Ormond Beach plumber people recommend by name.</h1>
+    <p class="lede">That name is David. Water heaters, sinks, toilets, softeners and irrigation for homes across Volusia, Flagler and St. Johns counties.</p>
+    <a class="call" href="tel:+13865894079"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (386) 589-4079</a>
+    <div><div class="rate"><span class="num">5.0</span><span class="st">★★★★★</span><span class="c">20 Google reviews</span></div></div>
+  </div>
+  <svg class="waves" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 50 C100 20 200 20 300 50 S500 80 600 50 S800 20 900 50 S1100 80 1200 50 V120 H0Z" fill="#8fd8c9"/>
+    <path d="M0 74 C120 50 240 50 360 74 S600 98 720 74 S960 50 1080 74 S1180 90 1200 84 V120 H0Z" fill="#2a7d78"/>
+    <path d="M0 96 C150 80 300 80 450 96 S750 112 900 96 S1100 84 1200 92 V120 H0Z" fill="#0d4c58"/>
+  </svg>
+</section>
+
+<section class="slogan"><div class="wrap">
+  <p>“If water flows to it or through it, we can do it!”</p>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap cols">
+  <div>
+    <h2>What David handles</h2>
+    <p class="intro">General plumbing for the house, the kitchen, the bath and the yard. Don’t see your job here? Ask. DB Plumbing is always willing to help.</p>
+  </div>
+  <div>
+    <ol class="list">
+      <li><div>Water heaters<span>installation &amp; service</span></div></li>
+      <li><div>Kitchen sinks &amp; faucets<span>plus garbage disposals and dishwashers</span></div></li>
+      <li><div>Bathroom sinks, faucets &amp; toilets<span>installation &amp; repair</span></div></li>
+      <li><div>Tub &amp; shower valves<span>installation &amp; repair</span></div></li>
+      <li><div>Water filtration &amp; softeners<span>installation</span></div></li>
+      <li><div>Outdoor hose bibs<span>replacement</span></div></li>
+      <li><div>Sprinkler &amp; drip irrigation<span>systems</span></div></li>
+      <li><div>General plumbing<span>the everyday fixes</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap">
+  <div>
+    <h2>Based in Ormond Beach, working up and down the coast</h2>
+    <p>DB Plumbing takes jobs across Volusia, Flagler and St. Johns counties, and more. Not sure if you’re in range? Call and ask.</p>
+  </div>
+  <ul class="counties">
+    <li>Volusia</li><li>Flagler</li><li>St. Johns<small>&amp; more</small></li>
+  </ul>
+</div></section>
+
+<section class="revs" id="reviews"><div class="wrap">
+  <h2>A 5.0 rating, and the reviews keep naming David</h2>
+  <p class="sub">5.0 on Google from 20 reviews. A few, word for word:</p>
+  <blockquote class="bub a"><p>Excellent communication, fast, friendly, professional service. David came recommended by local plumbing supply company. Pricing was very fair. Would definitely use him again.</p></blockquote>
+  <cite class="who">Mike M. <span>· Google review</span></cite>
+  <blockquote class="bub b"><p>David is a hard worker. He is knowledgeable and very good at explaining things. He came the next day to replace my water heater.</p></blockquote>
+  <cite class="who r">Melissa B. <span>· Google review</span></cite>
+  <blockquote class="bub c"><p>David was very professional, responsive, and maintained excellent communication throughout the entire project.</p></blockquote>
+  <cite class="who c">Ricardo R. <span>· Google review</span></cite>
+</div></section>
+
+<section class="est" id="estimate"><div class="wrap grid">
+  <div class="side">
+    <h2>Tell David what you need.</h2>
+    <p>Water heater acting up, a new sink going in, a softener to install? Send a quick note and he’ll get back to you, or just call.</p>
+    <a class="call" href="tel:+13865894079">Call (386) 589-4079</a>
+    <p class="mail"><br><a href="mailto:dbplumbingpro@gmail.com">dbplumbingpro@gmail.com</a></p>
+  </div>
+  <form id="est">
+    <label for="n">Your name</label><input id="n" name="n" required autocomplete="name">
+    <label for="p">Phone</label><input id="p" name="p" type="tel" required autocomplete="tel">
+    <label for="m">What’s the job?</label><textarea id="m" name="m" placeholder="New water heater, leaky faucet, irrigation…"></textarea>
+    <button type="submit">Send to DB Plumbing</button>
+    <p class="note">Opens your email app with the message addressed to DB Plumbing.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>DB Plumbing</b><br>Ormond Beach, FL · Volusia, Flagler &amp; St. Johns counties</div>
+  <div><a href="tel:+13865894079">(386) 589-4079</a><br><a href="mailto:dbplumbingpro@gmail.com">dbplumbingpro@gmail.com</a><br>Preview by Ridgeliner Sites</div>
+</div></footer>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:dbplumbingpro@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

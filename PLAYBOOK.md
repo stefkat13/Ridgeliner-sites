@@ -35,7 +35,7 @@ _Nothing proven yet._
 - Address in words (Dec 18, all audiences): the Gmail connector rewrites URLs and bare domains but leaves an address spelled out in words alone ("example (dot) com/page"), checked on a self-send and a real sent follow-up. Use it in cold email until a sending path that keeps real links exists, and verify on a self-send first. Result so far (Dec 19, plumbing): 93 emails carrying the address in words (43 about 27 hours old, 50 about 3 hours old) drew 0 preview page loads (still 0 at the end of Dec 19, with the Dec 18 sends about 31 hours old), so typing an address out is not something cold prospects do, or the emails aren't being read. Keep it (costs nothing), but don't expect views from it; the reply ask carries the weight. **Retest** with a real-link sending path.
 - Keep every promise in an email word for word with the terms page (Dec 14): "you don't pay unless you like it" drifted from "full refund if we can't deliver what you approved", and payment comes first. **Keep.**
 
-- Which deadline offer wins, A or B?
+- Deadline offer test (Dec 13–20, plumbing, cold email): (A) 3 free months of care plan vs (B) $100 off, alternated lead by lead, 75 first-touch each plus follow-ups. Result so far: 0 positive replies and 0 preview views for either, so the test cannot pick a winner; an offer test only means something once emails get read and answered. Next time, fix deliverability and the reply rate first, then test offers. **Retest** (decide at ~100 each; if still 0 vs 0, drop the A/B and keep the simpler $100-off line).
 - Do previews get opened? Does opening one predict a reply?
 - Which subject line style gets the most replies?
 - Is roofing the right trade, or does HVAC respond better?

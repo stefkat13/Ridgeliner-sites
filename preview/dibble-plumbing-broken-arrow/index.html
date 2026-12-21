@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dibble Plumbing · Broken Arrow, OK</title>
+<meta name="description" content="Dibble Plumbing: 24/7 plumbing for Broken Arrow and the Tulsa metro. Slab leaks, re-pipes, water heaters, drains and gas lines. 4.9 on Google from 177 reviews. Call (918) 770-2615.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1a4f; --blue:#1544b8; --royal:#1d55d6; --sky:#4cb3ff; --ice:#eef3fd; --paper:#ffffff; --ink:#0d1530; --muted:#4a5577; --line:#d5def3;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px;overflow-x:hidden;padding-bottom:76px}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:"Host Grotesk",sans-serif;letter-spacing:-.02em;line-height:1.02}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.pv{background:#fff7d6;color:#4a3b00;font-size:13px;text-align:center;padding:7px 14px;line-height:1.35;border-bottom:1px solid #eadb9c}
+
+/* top bar */
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{font-family:"Host Grotesk";font-weight:800;font-size:21px;letter-spacing:-.01em;line-height:1}
+.logo small{display:block;font-size:12px;color:#b9c8f0;font-weight:500;margin-top:2px}
+.top .tel{font-family:"Host Grotesk";font-weight:700;font-size:15px;text-decoration:none;color:var(--sky);white-space:nowrap}
+
+/* hero */
+.hero{position:relative;background:var(--blue);color:#fff;overflow:hidden}
+.hero .drops{position:absolute;inset:0;opacity:.16;pointer-events:none}
+.hero .wrap{position:relative;padding-top:22px;padding-bottom:32px}
+.clock{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.clock .big{font-family:"Host Grotesk";font-weight:800;font-size:74px;line-height:.85;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px #fff}
+.clock .lbl{font-size:15px;line-height:1.3;color:#dbe6ff;max-width:150px}
+.hero h1{font-size:35px;font-weight:800;max-width:15ch}
+.hero p.lede{margin-top:12px;font-size:16px;color:#e3ebff;max-width:36ch}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Host Grotesk";font-weight:700;font-size:18px;text-decoration:none;border-radius:6px;padding:15px 20px;border:0;cursor:pointer}
+.btn.call{background:#fff;color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.rate{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.25)}
+.rate .num{font-family:"Host Grotesk";font-weight:800;font-size:40px;line-height:1}
+.rate .stars{color:#ffd34d;font-size:18px;letter-spacing:2px;line-height:1}
+.rate small{display:block;color:#cfdcff;font-size:14px;margin-top:4px}
+
+/* crew band */
+.crew{background:var(--navy);color:#fff}
+.crew .wrap{padding-top:34px;padding-bottom:34px}
+.crew h2{font-size:30px;font-weight:700;max-width:20ch}
+.crew p{color:#c4d1f3;margin-top:12px;max-width:52ch}
+
+/* pull quotes */
+.quotes{padding:52px 0 20px}
+.q{position:relative;padding:0 0 30px 0;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:0}
+.q .mark{font-family:"Host Grotesk";font-weight:800;color:var(--royal);font-size:64px;line-height:.6;display:block;height:30px}
+.q blockquote{font-family:"Host Grotesk";font-weight:500;font-size:22px;line-height:1.3;letter-spacing:-.01em}
+.q cite{display:block;margin-top:12px;font-style:normal;color:var(--muted);font-size:14px}
+.q cite b{color:var(--ink)}
+
+/* services */
+.svc{background:var(--ice);padding:48px 0}
+.svc h2{font-size:34px;font-weight:800}
+.svc .sub{color:var(--muted);margin-top:8px;max-width:44ch}
+.svc ul{list-style:none;margin-top:26px;columns:2;column-gap:28px}
+.svc li{break-inside:avoid;padding:11px 0;border-top:2px solid var(--blue);font-weight:600;font-size:15px;line-height:1.3}
+.svc .ask{margin-top:22px;font-size:15px;color:var(--muted)}
+
+/* why */
+.why{padding:48px 0}
+.why h2{font-size:34px;font-weight:800;max-width:16ch}
+.why ol{list-style:none;margin-top:22px;counter-reset:w}
+.why li{counter-increment:w;display:grid;grid-template-columns:44px 1fr;gap:6px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line);font-family:"Host Grotesk";font-weight:700;font-size:21px;letter-spacing:-.01em}
+.why li::before{content:"0" counter(w);font-size:14px;color:var(--royal);font-weight:700}
+
+/* area */
+.area{background:var(--navy);color:#fff;padding:44px 0;position:relative;overflow:hidden}
+.area h2{font-size:30px;font-weight:800}
+.area p{color:#c4d1f3;margin-top:10px;max-width:46ch}
+.area .pin{display:inline-block;margin-top:20px;font-family:"Host Grotesk";font-weight:700;font-size:20px;color:var(--sky)}
+
+/* estimate */
+.est{padding:52px 0}
+.est .grid{display:grid;gap:30px}
+.est h2{font-size:34px;font-weight:800}
+.est .lead{color:var(--muted);margin-top:10px}
+.est .direct{margin-top:18px;display:grid;gap:6px;font-weight:600}
+.est .direct a{text-decoration:none;color:var(--blue);word-break:break-word}
+form{display:grid;gap:8px}
+label{font-weight:600;font-size:14px;margin-top:6px}
+input,textarea{font:inherit;font-size:16px;padding:13px 14px;border:2px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--royal)}
+textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--blue);color:#fff;margin-top:10px;width:100%}
+.note{font-size:13px;color:var(--muted)}
+
+footer{background:#060f30;color:#b9c6ea;padding:34px 0 30px;font-size:15px}
+footer .wrap{display:grid;gap:16px}
+footer b{color:#fff;font-family:"Host Grotesk";font-size:18px}
+footer a{color:#fff;text-decoration:none;word-break:break-word}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--navy);padding:10px 14px;box-shadow:0 -6px 18px rgba(0,0,0,.18)}
+.sticky a{display:flex;justify-content:center;align-items:center;gap:10px;background:var(--sky);color:var(--navy);font-family:"Host Grotesk";font-weight:800;font-size:18px;text-decoration:none;border-radius:6px;padding:13px}
+
+@media (min-width:760px){
+  .hero .wrap{padding-top:56px;padding-bottom:60px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+  .clock{grid-column:2;grid-row:1;flex-direction:column;align-items:flex-start;margin:0}
+  .clock .big{font-size:180px}
+  .hero .txt{grid-column:1;grid-row:1}
+  .hero h1{font-size:64px}
+  .quotes .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+  .q{border-bottom:0;margin:0}
+  .svc ul{columns:3}
+  .why .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:40px}
+  .est .grid{grid-template-columns:1fr 1fr;gap:56px}
+  footer .wrap{grid-template-columns:1fr 1fr 1fr}
+  .sticky{display:none}
+  body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by Ridgeliner Sites for Dibble Plumbing. Not live, not public.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#">
+    <svg width="30" height="38" viewBox="0 0 30 38" aria-hidden="true"><path d="M15 1C15 1 2 16 2 24.5A13 13 0 0 0 28 24.5C28 16 15 1 15 1Z" fill="#1d55d6" stroke="#fff" stroke-width="2"/><path d="M9 25a6 6 0 0 0 6 6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+    <span><b>Dibble Plumbing</b><small>Broken Arrow, OK</small></span>
+  </a>
+  <a class="tel" href="tel:+19187702615">(918) 770-2615</a>
+</div></header>
+
+<section class="hero">
+  <svg class="drops" width="100%" height="100%" aria-hidden="true"><defs><pattern id="d" width="64" height="72" patternUnits="userSpaceOnUse"><path d="M16 8c0 0-7 9-7 14a7 7 0 0 0 14 0c0-5-7-14-7-14z" fill="#fff"/><path d="M48 44c0 0-5 6-5 9.5a5 5 0 0 0 10 0c0-3.5-5-9.5-5-9.5z" fill="#fff"/></pattern></defs><rect width="100%" height="100%" fill="url(#d)"/></svg>
+  <div class="wrap">
+    <div class="clock"><span class="big">24/7</span><span class="lbl">Call anytime, day or night. Open 24 hours.</span></div>
+    <div class="txt">
+      <h1>Stubborn leak, old house, slab job? Nick and Gage stay with it until it’s fixed.</h1>
+      <p class="lede">Slab leaks, re-pipes, water heaters and old houses with more than one problem, across Broken Arrow and the Tulsa metro.</p>
+      <div class="ctas">
+        <a class="btn call" href="tel:+19187702615">Call (918) 770-2615</a>
+        <a class="btn ghost" href="#estimate">Free estimate</a>
+      </div>
+      <div class="rate">
+        <span class="num">4.9</span>
+        <span><span class="stars">★★★★★</span><small>177 Google reviews</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="crew"><div class="wrap">
+  <h2>Quality, value, trust. Solutions, not bandages.</h2>
+  <p>Customers keep naming the same two people: Nick and Gage. They dig in, work the problem through, then fill back in and clean up before they leave.</p>
+</div></section>
+
+<section class="quotes"><div class="wrap">
+  <figure class="q"><span class="mark">“</span>
+    <blockquote>They were methodical and persistent in identifying and repairing leaks with minimal disruption of the house, and did an excellent job filling back in and cleaning up after the job.</blockquote>
+    <cite><b>Matthew</b> · Google review, slab and leak repair</cite></figure>
+  <figure class="q"><span class="mark">“</span>
+    <blockquote>Very knowledgeable, professional, and dam good at problem solving because my house gave them problems that’s for sure.</blockquote>
+    <cite><b>Cj</b> · Google review</cite></figure>
+  <figure class="q"><span class="mark">“</span>
+    <blockquote>Nick and Gage were very responsive and very respectful of my home. I would definitely recommend Dibble Plumbing to my friends and neighbors.</blockquote>
+    <cite><b>Ruth</b> · Google review</cite></figure>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <h2>From a dripping faucet to a full re-pipe</h2>
+  <p class="sub">Residential and commercial plumbing. The work Dibble Plumbing does:</p>
+  <ul>
+    <li>Plumbing repair</li>
+    <li>Plumbing installation</li>
+    <li>Slab leak detection &amp; work</li>
+    <li>Re-pipes</li>
+    <li>Hot water heaters</li>
+    <li>Drain cleaning &amp; jetting</li>
+    <li>Sewer line repair</li>
+    <li>Septic</li>
+    <li>Gas leaks</li>
+    <li>Gas line installation</li>
+    <li>Camera work</li>
+    <li>Line locating</li>
+    <li>French drain installation</li>
+    <li>Plumbing inspections</li>
+    <li>Bathroom remodels</li>
+    <li>Shower renovations</li>
+  </ul>
+  <p class="ask">Don’t see it here? Ask. Their words: “there is no plumbing job we cannot handle.”</p>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <h2>What sets them apart</h2>
+  <ol>
+    <li>Locally owned &amp; operated</li>
+    <li>Honest upfront pricing</li>
+    <li>Solutions, not bandages</li>
+    <li>24/7 emergency service</li>
+    <li>Licensed, bonded &amp; insured techs</li>
+  </ol>
+</div></section>
+
+<section class="area"><div class="wrap">
+  <h2>Broken Arrow &amp; the Tulsa metro</h2>
+  <p>Homes, rentals and commercial buildings. If you need a plumber more often than not you have an emergency on your hands, so you can call anytime, 24/7.</p>
+  <a class="pin" href="tel:+19187702615">(918) 770-2615 →</a>
+</div></section>
+
+<section class="est" id="estimate"><div class="wrap grid">
+  <div>
+    <h2>Get a free estimate</h2>
+    <p class="lead">Tell them what’s going on. Emergency? Call instead, any hour.</p>
+    <div class="direct">
+      <a href="tel:+19187702615">(918) 770-2615</a>
+      <a href="mailto:dibbleplumbing@yahoo.com">dibbleplumbing@yahoo.com</a>
+    </div>
+  </div>
+  <form id="est">
+    <label for="n">Your name</label><input id="n" name="n" required autocomplete="name">
+    <label for="p">Phone</label><input id="p" name="p" type="tel" required autocomplete="tel">
+    <label for="m">What’s going on?</label><textarea id="m" name="m" placeholder="Water heater leaking, slow drain, high water bill…"></textarea>
+    <button class="btn" type="submit">Send to Dibble Plumbing</button>
+    <p class="note">Opens your email app with the message addressed to Dibble Plumbing.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Dibble Plumbing</b><br>Broken Arrow, OK · open 24 hours</div>
+  <div><a href="tel:+19187702615">(918) 770-2615</a><br><a href="mailto:dibbleplumbing@yahoo.com">dibbleplumbing@yahoo.com</a></div>
+  <div>Preview by Ridgeliner Sites</div>
+</div></footer>
+
+<div class="sticky"><a href="tel:+19187702615">Call 24/7 · (918) 770-2615</a></div>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:dibbleplumbing@yahoo.com?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

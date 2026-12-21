@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Plumbtastic Solutions | Zach &amp; Laura, Family Plumbers in Yukon, OK</title>
+<meta name="description" content="Plumbtastic Solutions LLC: a family owned plumbing company serving Yukon, Oklahoma City and Edmond. 5.0 on Google from 202 reviews. Call (405) 471-5545.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@400;500;600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d62a2f;--red-d:#a81d22;--blue:#1b6fb8;--blue-l:#3d9ee0;--sky:#e8f3fc;--rose:#fdeeee;--ink:#25272b;--grey:#5f6168;--line:#e3e1dc;--bg:#fffdf9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden;padding-bottom:76px}
+h1,h2,h3,.pk{font-family:"Parkinsans",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.pv{background:var(--ink);color:#e7e5e0;font-size:13px;line-height:1.45;text-align:center;padding:8px 16px}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:42px;height:42px;flex:none}
+.brand b{font-family:"Parkinsans";font-weight:800;font-size:21px;letter-spacing:-.02em;line-height:1}
+.brand small{display:block;font-family:"Parkinsans";font-weight:600;font-size:10.5px;letter-spacing:.22em;color:var(--blue);margin-top:3px}
+.tcall{font-family:"Parkinsans";font-weight:700;text-decoration:none;color:var(--red);font-size:15px;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;padding:18px 0 46px;overflow:hidden}
+.ring{position:absolute;right:-150px;top:-40px;width:420px;height:420px;border-radius:50%;border:34px solid var(--red);border-left-color:var(--blue);border-bottom-color:var(--blue);transform:rotate(-20deg);opacity:.12;pointer-events:none}
+.hero h1{font-size:clamp(38px,10.4vw,78px);font-weight:800;max-width:13ch;position:relative}
+.hero .lede{font-size:18px;max-width:40ch;margin:18px 0 24px;color:#3b3d42;position:relative}
+.btns{display:flex;flex-wrap:wrap;gap:12px;position:relative}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:"Parkinsans";font-weight:700;font-size:19px;text-decoration:none;padding:15px 24px;border-radius:999px;background:var(--red);color:#fff;box-shadow:0 6px 0 var(--red-d)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--red-d)}
+.btn svg{width:20px;height:20px}
+.btn.ghost{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2.5px var(--blue)}
+.rate{display:flex;align-items:center;gap:14px;margin-top:30px;position:relative}
+.rate .num{font-family:"Parkinsans";font-weight:800;font-size:46px;line-height:1;color:var(--blue)}
+.rate .st{color:#f2a614;font-size:20px;letter-spacing:3px;line-height:1}
+.rate p{margin:4px 0 0;font-size:14.5px;color:var(--grey);line-height:1.35}
+
+/* hot/cold strip */
+.hc{display:grid;grid-template-columns:1fr 1fr}
+.hc div{padding:22px 20px;color:#fff}
+.hc .h{background:var(--red)}
+.hc .c{background:var(--blue)}
+.hc b{font-family:"Parkinsans";font-weight:800;font-size:22px;display:block;line-height:1.1}
+.hc span{font-size:14.5px;opacity:.92;display:block;margin-top:4px}
+
+/* duo */
+.duo{padding:58px 0 50px}
+.duo h2,.svc h2,.revs h2,.area h2,.est h2{font-size:clamp(30px,7vw,50px);font-weight:800}
+.duo .grid{display:grid;gap:30px;margin-top:22px}
+.duo p{margin:0 0 14px;max-width:56ch}
+.facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.facts li{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.facts li b{font-family:"Parkinsans";font-weight:700;min-width:0}
+.facts li span{color:var(--grey);font-size:15.5px}
+.dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--red);transform:translateY(1px)}
+.facts li:nth-child(even) .dot{background:var(--blue)}
+.motto{margin-top:26px;font-family:"Parkinsans";font-weight:700;font-size:22px;line-height:1.25;color:var(--blue);max-width:22ch}
+.motto small{display:block;font-family:"Nunito Sans";font-weight:400;font-size:14px;color:var(--grey);margin-top:6px}
+
+/* services */
+.svc{background:var(--sky);padding:56px 0 54px;position:relative}
+.svc .intro{color:#3b3d42;max-width:52ch;margin:12px 0 30px}
+.groups{display:grid;gap:0}
+.grp{display:grid;grid-template-columns:62px 1fr;gap:14px;padding:20px 0;border-top:2px solid rgba(27,111,184,.25)}
+.grp:last-child{border-bottom:2px solid rgba(27,111,184,.25)}
+.grp .ic{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--blue)}
+.grp:nth-child(odd) .ic{color:var(--red)}
+.grp .ic svg{width:30px;height:30px}
+.grp h3{font-size:22px;font-weight:700;margin:4px 0 6px}
+.grp p{margin:0;color:#3b3d42;font-size:16px}
+
+/* reviews */
+.revs{padding:60px 0 52px}
+.revs .sub{color:var(--grey);margin:10px 0 30px}
+.q{margin:0 0 30px;padding:0 0 0 22px;border-left:5px solid var(--red);position:relative}
+.q:nth-of-type(2){border-left-color:var(--blue)}
+.q p{margin:0;font-size:18px;line-height:1.55}
+.q.big p{font-family:"Parkinsans";font-weight:500;font-size:clamp(21px,5.2vw,28px);line-height:1.32;letter-spacing:-.01em}
+.q cite{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:15px}
+.q cite span{font-weight:400;color:var(--grey)}
+
+/* area */
+.area{background:var(--ink);color:#f3f1ec;padding:56px 0 54px;overflow:hidden;position:relative}
+.area p{color:#c9c7c1;max-width:48ch;margin:12px 0 26px}
+.towns{display:flex;flex-wrap:wrap;gap:10px}
+.towns span{font-family:"Parkinsans";font-weight:600;font-size:18px;padding:9px 18px;border-radius:999px;border:2px solid #4a4d55}
+.towns span.home{background:var(--red);border-color:var(--red)}
+.area .hrs{margin-top:26px;font-size:15.5px;color:#c9c7c1}
+
+/* estimate */
+.est{padding:58px 0 60px}
+.est .cols{display:grid;gap:30px}
+.est p{max-width:46ch}
+.est .mail{font-weight:700;color:var(--blue);word-break:break-all}
+form{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:22px 20px;box-shadow:8px 8px 0 var(--blue)}
+label{display:block;font-family:"Parkinsans";font-weight:600;font-size:15px;margin:0 0 6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid #cfcdc7;border-radius:12px;margin-bottom:16px;background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--blue)}
+textarea{min-height:120px;resize:vertical}
+form button{width:100%;font-family:"Parkinsans";font-weight:700;font-size:18px;border:0;border-radius:999px;padding:15px;background:var(--blue);color:#fff;cursor:pointer}
+.note{font-size:13.5px;color:var(--grey);margin:12px 0 0;text-align:center}
+
+footer{border-top:6px solid var(--red);padding:30px 0 34px;font-size:15px;color:var(--grey)}
+footer .wrap{display:grid;gap:16px}
+footer b{color:var(--ink);font-family:"Parkinsans";font-size:18px}
+footer a{color:var(--ink);font-weight:700;text-decoration:none}
+
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-family:"Parkinsans";font-weight:700;font-size:18px;padding:14px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.sticky svg{width:20px;height:20px}
+
+@media (min-width:820px){
+  body{padding-bottom:0}
+  .sticky{left:auto;right:24px;bottom:24px;padding:14px 24px}
+  .hero{padding:40px 0 80px}
+  .ring{right:-60px;top:-30px;width:560px;height:560px;border-width:46px}
+  .hc div{padding:30px 40px}
+  .duo .grid{grid-template-columns:1.1fr 1fr;gap:60px}
+  .groups{grid-template-columns:1fr 1fr;column-gap:50px}
+  .grp:nth-last-child(2){border-bottom:2px solid rgba(27,111,184,.25)}
+  .rg{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 50px}
+  .est .cols{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by Ridgeliner Sites for Plumbtastic Solutions LLC. Not live, not public.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4a20 20 0 0 1 20 20" fill="none" stroke="#d62a2f" stroke-width="6" stroke-linecap="round"/><path d="M44 24A20 20 0 1 1 24 4" fill="none" stroke="#1b6fb8" stroke-width="6" stroke-linecap="round"/><path d="M15 21h14a5 5 0 0 1 5 5v6h-6v-5H15z" fill="#1b6fb8"/><rect x="19" y="15" width="10" height="5" rx="2" fill="#5f6168"/></svg>
+    <span><b>Plumbtastic</b><small>SOLUTIONS LLC</small></span>
+  </a>
+  <a class="tcall" href="tel:+14054715545">(405) 471-5545</a>
+</header>
+
+<section class="hero"><div class="wrap">
+  <div class="ring" aria-hidden="true"></div>
+  <h1>Zach &amp; Laura treat your Yukon home like their own.</h1>
+  <p class="lede">A family owned plumbing company. Leaks, drains, sewer lines and water heaters, done by the two people neighbors keep recommending to each other.</p>
+  <div class="btns">
+    <a class="btn" href="tel:+14054715545"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (405) 471-5545</a>
+    <a class="btn ghost" href="#estimate">Ask for a quote</a>
+  </div>
+  <div class="rate">
+    <div class="num">5.0</div>
+    <div><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>202 Google reviews</p></div>
+  </div>
+</div></section>
+
+<div class="hc">
+  <div class="h"><b>Hot water out?</b><span>Tank and tankless heaters, repaired or replaced</span></div>
+  <div class="c"><b>Water where it shouldn't be?</b><span>Leak, slab leak and water line repair</span></div>
+</div>
+
+<section class="duo"><div class="wrap grid">
+  <div>
+    <h2>A small family company, the way people like it</h2>
+    <p style="margin-top:16px">Plumbtastic Solutions is family owned and operated. When you call, you're dealing with Zach and Laura, and the reviews say the same things again and again: they call back fast, they show up when they said they would, and they explain what's wrong before they fix it.</p>
+    <p>They put on shoe covers before they come inside. They clean up before they leave.</p>
+    <div class="motto">“Before it gets drastic, think Plumbtastic!”<small>Their words, not ours.</small></div>
+  </div>
+  <ul class="facts">
+    <li><i class="dot"></i><div><b>20+ years of experience</b><br><span>Residential and commercial plumbing</span></div></li>
+    <li><i class="dot"></i><div><b>Emergency services available</b><br><span>Call and ask what they can do today</span></div></li>
+    <li><i class="dot"></i><div><b>Insured and bonded</b><br><span>OK-Lic# 067080</span></div></li>
+    <li><i class="dot"></i><div><b>Book online or by phone</b><br><span>Monday to Friday, 8:30 AM to 4:30 PM</span></div></li>
+  </ul>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <h2>What they fix</h2>
+  <p class="intro">From one leaky faucet to reworking the plumbing in a 1948 house. Not sure what you need? Describe it on the phone and they'll tell you.</p>
+  <div class="groups">
+    <div class="grp"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><div><h3>Leaks</h3><p>Leak detection, slab leak repair and replacement, water line repair and replacement, whole-house water repipes.</p></div></div>
+    <div class="grp"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10a4 4 0 0 1 4 4v9"/><path d="M4 12h6a3 3 0 0 1 3 3v5"/><circle cx="18" cy="5" r="1.5"/></svg></div><div><h3>Drains &amp; sewer</h3><p>Drain cleaning, hydro jet drain service, camera inspections, sewer line repair and replacement.</p></div></div>
+    <div class="grp"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="3" width="12" height="17" rx="3"/><path d="M9 21v1M15 21v1M12 9c1.5 1.5 1.5 3 0 4.5S10.5 16 12 17"/></svg></div><div><h3>Water heaters</h3><p>Water heater repair and replacement, plus tankless water heaters.</p></div></div>
+    <div class="grp"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 20h12M9 20V9a3 3 0 0 1 6 0v1"/><path d="M15 10h3v3"/></svg></div><div><h3>Kitchens &amp; bathrooms</h3><p>Faucets, toilet repair and replacement, kitchen and bathroom plumbing, plumbing for remodels.</p></div></div>
+    <div class="grp"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 3 6 13h5l-1 8 7-10h-5z"/></svg></div><div><h3>Gas lines</h3><p>Gas leak detection and gas line repair.</p></div></div>
+  </div>
+</div></section>
+
+<section class="revs" id="reviews"><div class="wrap">
+  <h2>202 reviews, all saying something like this</h2>
+  <p class="sub">5.0 stars on Google. A few of them, word for word.</p>
+  <div class="rg">
+    <blockquote class="q big"><p>Before they entered our home they put on footies and Laura’s exact statement was, “we want to treat your home as if it was our own” and they did that exactly, which is a top level of customer service that I completely appreciated as a homeowner and it’s those kind of things that make them stand out from many!!</p><cite>Natalie <span>· Google review</span></cite></blockquote>
+    <div>
+      <blockquote class="q"><p>Very knowledgeable personnel, had the proper tools to identify and fix the damaged segment of the sewer line. Excellent communication, which allow us to better schedule our activities away from home.</p><cite>Pedro <span>· Google review</span></cite></blockquote>
+      <blockquote class="q"><p>I left a message and they called back immediately. We made an appointment and they came out when scheduled and did an excellent job installing the new faucet at a reasonable price.</p><cite>Deryl <span>· Google review</span></cite></blockquote>
+    </div>
+  </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap">
+  <h2>Yukon, OKC and around</h2>
+  <p>Serving Yukon, Oklahoma City and the surrounding areas.</p>
+  <div class="towns"><span class="home">Yukon</span><span>Oklahoma City</span><span>Edmond</span><span>Surrounding areas</span></div>
+  <p class="hrs">Office hours: Monday to Friday, 8:30 AM to 4:30 PM. Emergency services available.</p>
+</div></section>
+
+<section class="est" id="estimate"><div class="wrap cols">
+  <div>
+    <h2>Tell them what's going on</h2>
+    <p>Pricing depends on the job, so the quickest way to a real number is a call. Or send the details here and they will get back to you.</p>
+    <a class="btn" href="tel:+14054715545" style="margin:6px 0 18px">Call (405) 471-5545</a>
+    <p>Email: <a class="mail" href="mailto:info@plumbtasticsolutions.com">info@plumbtasticsolutions.com</a></p>
+  </div>
+  <form id="est">
+    <label for="n">Your name</label><input id="n" name="n" required autocomplete="name">
+    <label for="p">Phone</label><input id="p" name="p" type="tel" required autocomplete="tel">
+    <label for="m">What's going on?</label><textarea id="m" name="m" placeholder="No hot water, slow drain, leak under the sink…"></textarea>
+    <button type="submit">Send to Plumbtastic</button>
+    <p class="note">Opens your email app with the message addressed to Plumbtastic Solutions.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>Plumbtastic Solutions LLC</b><br>Family owned plumbing in Yukon, Oklahoma</div>
+  <div><a href="tel:+14054715545">(405) 471-5545</a><br><a href="mailto:info@plumbtasticsolutions.com">info@plumbtasticsolutions.com</a><br>Preview by Ridgeliner Sites</div>
+</div></footer>
+
+<a class="sticky" href="tel:+14054715545"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Zach &amp; Laura</a>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:info@plumbtasticsolutions.com?subject='+encodeURIComponent('Service request from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

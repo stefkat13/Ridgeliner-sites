@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Faith Mountain Plumbing Service | Hendersonville, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Castoro:ital@0;1&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f2e8;--ink:#1c2a21;--green:#3d7040;--green2:#2c5331;--blue:#1769aa;--sky:#d9e8f2;--rule:#cfc6b1;--mut:#4f5a50}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Libre Franklin",system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Castoro,Georgia,serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.pv{background:var(--green2);color:#fff;font-size:14px;text-align:center;padding:8px 14px;line-height:1.4}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.mast{border-bottom:1px solid var(--rule);padding:14px 0 12px}
+.mast .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mast .nm{display:flex;align-items:center;gap:10px;font-family:Castoro;font-size:20px;line-height:1.1}
+.mast .nm svg{width:46px;height:30px;flex:none}
+.mast a.t{font-weight:700;color:var(--blue);text-decoration:none;white-space:nowrap;font-size:16px}
+.hero{padding:30px 0 0;position:relative}
+.dateline{font-size:15px;color:var(--mut);border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hero h1{font-size:clamp(42px,11.5vw,92px);margin:22px 0 16px;letter-spacing:-.5px}
+.hero h1 em{font-style:italic}
+.hero .dek{font-size:19px;max-width:40ch;color:#33402f}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 18px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 22px;border-radius:2px;border:0;cursor:pointer;font-family:inherit}
+.btn.line{background:transparent;color:var(--green2);border:2px solid var(--green2)}
+.btn svg{width:20px;height:20px}
+.rating{font-size:16px;color:var(--mut)}
+.rating b{color:var(--ink)}
+.mtn{display:block;width:100%;height:auto;margin-top:26px}
+/* motto band */
+.motto{background:var(--green2);color:#fff;padding:44px 0;text-align:center}
+.motto p.s{font-family:Castoro;font-size:clamp(30px,8vw,60px);line-height:1.1}
+.motto p.c{margin-top:10px;color:#cfe2cf;font-size:16px}
+/* two-column editorial */
+.feature{padding:56px 0}
+.feature .cols{display:grid;gap:30px}
+.feature h2{font-size:clamp(34px,8.5vw,58px)}
+.feature .drop::first-letter{font-family:Castoro;float:left;font-size:72px;line-height:.85;padding:6px 10px 0 0;color:var(--green)}
+.feature p+p{margin-top:14px}
+.svc{list-style:none;border-top:1px solid var(--ink)}
+.svc li{padding:14px 0;border-bottom:1px solid var(--rule);display:flex;gap:14px;align-items:baseline}
+.svc li span.n{font-family:Castoro;font-style:italic;color:var(--blue);font-size:22px;min-width:28px}
+.svc li b{font-weight:700}
+.aside{background:var(--sky);padding:20px;margin-top:22px;border-left:4px solid var(--blue)}
+.aside p{font-size:16px}
+/* quotes */
+.voices{padding:10px 0 56px}
+.voices h2{font-size:clamp(34px,8.5vw,58px);border-top:3px double var(--ink);padding-top:22px}
+.voices .sub{color:var(--mut);margin:8px 0 28px}
+.vq{display:grid;gap:30px}
+.vq figure{border-top:1px solid var(--rule);padding-top:18px}
+.vq blockquote{font-family:Castoro;font-style:italic;font-size:clamp(22px,5.6vw,28px);line-height:1.3}
+.vq figcaption{margin-top:10px;font-size:15px;color:var(--mut);font-weight:700}
+.vq figure.lead blockquote{font-size:clamp(26px,7vw,40px);font-style:normal}
+/* area map band */
+.area{background:var(--ink);color:#eef1ea;padding:54px 0;position:relative;overflow:hidden}
+.area h2{font-size:clamp(32px,8vw,54px);color:#fff}
+.area .sub{color:#c3ccbe;margin:10px 0 26px;max-width:48ch}
+.regions{display:grid;gap:26px}
+.region h3{font-size:24px;color:#a9d3a9;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:6px;margin-bottom:12px}
+.towns{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:18px}
+.towns span{display:inline-flex;align-items:center;gap:8px}
+.towns span::before{content:"";width:8px;height:8px;border-radius:50%;background:#6fb3e3}
+.towns span.home::before{background:#f0c14b;width:11px;height:11px}
+.contour{position:absolute;right:-60px;top:-40px;width:340px;opacity:.12}
+/* form */
+.est{padding:58px 0}
+.est .grid{display:grid;gap:30px}
+.est h2{font-size:clamp(34px,8.5vw,58px)}
+.est .sub{margin:12px 0 16px;color:var(--mut)}
+.est .direct a{display:block;font-weight:700;font-size:19px;color:var(--blue);text-decoration:none;word-break:break-all;margin-top:6px}
+form{border:1px solid var(--ink);padding:22px;background:#fffdf7}
+label{display:block;font-weight:700;font-size:16px;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #9a9480;border-radius:2px;margin-bottom:16px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid #9cc9e8;border-color:var(--blue)}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%;justify-content:center}
+footer{border-top:3px double var(--ink);padding:34px 0 110px;font-size:16px}
+footer .serif{font-size:26px;margin-bottom:6px}
+footer .by{margin-top:14px;font-size:14px;color:var(--mut)}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+.callbar a{flex:1;text-align:center;padding:16px 8px;font-weight:700;text-decoration:none;font-size:18px}
+.callbar .c1{background:var(--blue);color:#fff}
+.callbar .c2{background:var(--green2);color:#fff;flex:.7}
+@media(min-width:860px){
+ .feature .cols{grid-template-columns:1fr 1fr;gap:56px}
+ .vq{grid-template-columns:1.3fr 1fr 1fr}
+ .regions{grid-template-columns:1.4fr 1fr}
+ .est .grid{grid-template-columns:1fr 1fr}
+ .callbar{display:none}
+ footer{padding-bottom:40px}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for Faith Mountain Plumbing Service. Not live, not public.</div>
+
+<div class="mast"><div class="wrap">
+ <div class="nm"><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M0 28c6-8 12-14 18-14s9 4 13 4 8-6 15-4v14z" fill="#3d7040"/><path d="M23 2c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11z" fill="#1769aa"/></svg>Faith Mountain Plumbing Service</div>
+ <a class="t" href="tel:+18288082252">(828) 808-2252</a>
+</div></div>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="dateline"><span>Hendersonville, North Carolina</span><span>Open 24 hours</span></div>
+  <h1>Plumbing for the mountains and the Upstate, <em>any hour you need it.</em></h1>
+  <p class="dek">From a simple faucet installation to a complete sewer line replacement, for homes and businesses, out of 2840 Chimney Rock Road.</p>
+  <div class="cta">
+   <a class="btn" href="tel:+18288082252"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call (828) 808-2252</a>
+   <a class="btn line" href="#estimate">Request a quote</a>
+  </div>
+  <p class="rating"><b>4.9 on Google from 182 reviews</b></p>
+ </div>
+ <svg class="mtn" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 220V120C90 90 160 60 260 74s170-50 270-40 150 60 250 50 170-70 260-60 120 40 160 50v146z" fill="#9cc0a0"/>
+  <path d="M0 220V160c120-30 200-70 320-60s180 50 300 30 210-90 330-80 180 50 250 60v110z" fill="#3d7040"/>
+  <path d="M0 220v-30c160-20 300-50 460-36s260 30 420 10 240-10 320 0v56z" fill="#2c5331"/>
+ </svg>
+</header>
+
+<section class="motto">
+ <div class="wrap">
+  <p class="s">Quality + Integrity = Good Business</p>
+  <p class="c">The Faith Mountain motto</p>
+ </div>
+</section>
+
+<section class="feature">
+ <div class="wrap cols">
+  <div>
+   <h2>Residential and commercial, explained before it's started.</h2>
+   <p class="drop" style="margin-top:18px">Faith Mountain offers a free consultation that walks you through your available options so you can choose the scope of work that's right for your home or business, and the crew stays in constant communication with you until the job is done.</p>
+   <p>Need it now? Service is available 24/7, and emergency calls are welcome.</p>
+   <div class="aside"><p><b>Free estimates</b> when you know what you'd like done. If it needs diagnosing first, call to talk through your needs and pricing.</p></div>
+  </div>
+  <div>
+   <ul class="svc">
+    <li><span class="n">i.</span><div><b>Faucets and fixtures</b>, installed and replaced</div></li>
+    <li><span class="n">ii.</span><div><b>Sewer lines</b>, up to complete replacement</div></li>
+    <li><span class="n">iii.</span><div><b>Water heaters</b>, assessed and replaced</div></li>
+    <li><span class="n">iv.</span><div><b>Gas inspections</b> and the repairs that follow</div></li>
+    <li><span class="n">v.</span><div><b>Bathrooms</b>, vanity and shower trim-out</div></li>
+    <li><span class="n">vi.</span><div><b>Interior and exterior</b> plumbing, including work for listings under contract</div></li>
+    <li><span class="n">vii.</span><div><b>Water pressure</b> checks and diagnostics</div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="voices">
+ <div class="wrap">
+  <h2>From the people they've worked for</h2>
+  <p class="sub">4.9 on Google from 182 reviews. Quoted word for word.</p>
+  <div class="vq">
+   <figure class="lead"><blockquote>“Great work and I’m very pleased with the results. I have finally found an honest plumber.”</blockquote><figcaption>Scott, Google review</figcaption></figure>
+   <figure><blockquote>“First, I sent in an email request for service/quote on a Sunday, and I immediately received a response. A tech was able to come a day later. Showed up on time. Very courteous.”</blockquote><figcaption>Laurie, Google review</figcaption></figure>
+   <figure><blockquote>“10 Stars to Benjamin for responding quickly, and showing up to our home within 30 min of my call to resolve an issue!”</blockquote><figcaption>Eric, Google review</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="area">
+ <svg class="contour" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><path d="M100 20c50 0 80 30 80 80s-40 80-80 80-80-30-80-80 30-80 80-80z"/><path d="M100 45c35 0 55 22 55 55s-25 55-55 55-55-22-55-55 20-55 55-55z"/><path d="M100 70c18 0 30 12 30 30s-12 30-30 30-30-12-30-30 12-30 30-30z"/></svg>
+ <div class="wrap">
+  <h2>Where they work</h2>
+  <p class="sub">Western North Carolina and Upstate South Carolina, and many more towns than fit on this list.</p>
+  <div class="regions">
+   <div class="region"><h3>Western North Carolina</h3><div class="towns"><span class="home">Hendersonville</span><span>Brevard</span><span>Fletcher</span><span>Asheville</span><span>Waynesville</span><span>Mill Spring</span><span>Rutherfordton</span><span>Tryon</span></div></div>
+   <div class="region"><h3>Upstate South Carolina</h3><div class="towns"><span>Greenville</span><span>Spartanburg</span><span>Surrounding counties</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="est" id="estimate">
+ <div class="wrap grid">
+  <div>
+   <h2>Ask for a quote</h2>
+   <p class="sub">Tell us what's going on. Sending this opens an email to Faith Mountain with your details filled in. For an emergency, call.</p>
+   <div class="direct"><a href="tel:+18288082252">(828) 808-2252</a><a href="mailto:faithmountainplumbing@yahoo.com">faithmountainplumbing@yahoo.com</a></div>
+  </div>
+  <form onsubmit="return sendIt(event)">
+   <label for="n">Name</label><input id="n" name="n" required autocomplete="name">
+   <label for="p">Phone</label><input id="p" name="p" type="tel" required autocomplete="tel">
+   <label for="m">What's going on?</label><textarea id="m" name="m" required placeholder="No hot water, a new vanity to hook up, a sewer line problem..."></textarea>
+   <button class="btn" type="submit">Send my request</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="serif">Faith Mountain Plumbing Service</div>
+  <p><a href="tel:+18288082252">(828) 808-2252</a> · <a href="mailto:faithmountainplumbing@yahoo.com">faithmountainplumbing@yahoo.com</a></p>
+  <p>2840 Chimney Rock Rd, Hendersonville, NC 28792</p>
+  <p class="by">Preview by Ridgeliner Sites</p>
+ </div>
+</footer>
+
+<div class="callbar"><a class="c1" href="tel:+18288082252">Call now</a><a class="c2" href="#estimate">Get a quote</a></div>
+
+<script>
+function sendIt(e){e.preventDefault();var f=e.target;var body="Name: "+f.n.value+"\nPhone: "+f.p.value+"\n\nWhat's going on:\n"+f.m.value;location.href="mailto:faithmountainplumbing@yahoo.com?subject="+encodeURIComponent("Quote request from "+f.n.value)+"&body="+encodeURIComponent(body);return false}
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

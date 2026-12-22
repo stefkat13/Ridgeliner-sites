@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PlumbWorX · Plumbing in Fayetteville, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sanchez:ital@0;1&family=Petrona:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3ecdf;--paper2:#e9dfcc;--ink:#1f2a24;--green:#23463a;--rust:#a4471f;--rule:#c9bba2;--soft:#4c574f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Petrona,Georgia,serif;font-size:18px;line-height:1.6;padding-bottom:70px}
+a{color:inherit}
+.banner{background:var(--green);color:#f3ecdf;font-family:system-ui,sans-serif;font-size:14px;text-align:center;padding:8px 16px;line-height:1.35}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+h1,h2,h3,.mast,.sanchez{font-family:Sanchez,Georgia,serif;font-weight:400}
+
+.mast{border-bottom:3px double var(--ink);padding:18px 0 10px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.mast .name{font-size:40px;line-height:1;letter-spacing:-.5px}
+.mast .name .x{color:var(--rust)}
+.mast .meta{font-family:Petrona;font-size:15px;color:var(--soft);text-align:right;line-height:1.3}
+.dateline{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);padding:6px 0;border-bottom:1px solid var(--ink);gap:10px}
+
+.hero{padding:26px 0 34px}
+.hero h1{font-size:40px;line-height:1.08;letter-spacing:-.4px}
+.hero .dek{font-style:italic;font-size:20px;color:var(--soft);margin-top:14px;line-height:1.45}
+.byline{margin-top:16px;font-size:15px;color:var(--soft)}
+.hero-actions{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rust);color:#fff;text-decoration:none;font-family:Sanchez;font-size:20px;padding:13px 22px;border-radius:2px;border:0;cursor:pointer}
+.link{font-family:Sanchez;font-size:17px;color:var(--green);text-underline-offset:4px}
+
+.cols{display:grid;gap:30px;border-top:1px solid var(--ink);padding-top:26px}
+.rate{background:var(--green);color:#f3ecdf;padding:22px 20px}
+.rate .n{font-family:Sanchez;font-size:76px;line-height:.9}
+.rate p{font-size:17px;margin-top:8px}
+.rate .st{letter-spacing:3px;color:#e6b48c}
+.article p+p{margin-top:14px}
+.article p:first-child:first-letter{font-family:Sanchez;float:left;font-size:66px;line-height:.85;padding:6px 10px 0 0;color:var(--rust)}
+
+section{padding:46px 0}
+h2{font-size:32px;line-height:1.12;margin-bottom:14px}
+.kicker{font-style:italic;color:var(--rust);font-size:18px;margin-bottom:4px}
+
+.pull{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:26px 0;margin:6px 0}
+.pull blockquote{font-family:Sanchez;font-size:25px;line-height:1.3}
+.pull cite{display:block;margin-top:12px;font-style:normal;font-size:16px;color:var(--soft)}
+.duo{display:grid;gap:26px;margin-top:26px}
+.duo blockquote{font-size:19px;font-style:italic;line-height:1.5;border-left:3px solid var(--rust);padding-left:16px}
+.duo cite{display:block;margin-top:8px;font-style:normal;font-size:15px;color:var(--soft);padding-left:19px}
+
+.index{list-style:none;counter-reset:i;border-top:1px solid var(--ink)}
+.index li{counter-increment:i;display:grid;grid-template-columns:44px 1fr;gap:8px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.index li:before{content:counter(i,decimal-leading-zero);font-family:Sanchez;color:var(--rust);font-size:20px;line-height:1.3}
+.index b{font-family:Sanchez;font-weight:400;font-size:20px;display:block;line-height:1.3}
+.index span{color:var(--soft);font-size:17px}
+
+.area{background:var(--paper2)}
+.area .map{margin-top:16px}
+
+.est{border-top:3px double var(--ink)}
+.est .grid{display:grid;gap:30px}
+label{display:block;font-family:Sanchez;font-size:16px;margin:14px 0 6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1px solid var(--ink);background:#fbf7ef;color:var(--ink);border-radius:0}
+textarea{min-height:110px}
+form .btn{margin-top:18px}
+.contact p{margin-bottom:8px}
+.contact a{word-break:break-word}
+
+footer{background:var(--ink);color:#e9dfcc;padding:30px 0 26px;font-size:16px}
+footer .fn{font-family:Sanchez;font-size:28px;color:#fff}
+footer .fn .x{color:#e6b48c}
+footer .small{font-size:13px;opacity:.75;margin-top:14px}
+
+.callbar{position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--rust);color:#fff;text-decoration:none;font-family:Sanchez;font-size:20px;text-align:center;padding:15px 16px;display:flex;justify-content:center;gap:10px;align-items:center;box-shadow:0 -4px 14px rgba(0,0,0,.2)}
+
+@media(min-width:760px){
+  body{padding-bottom:0}.callbar{display:none}
+  .mast .name{font-size:64px}
+  .hero h1{font-size:64px;max-width:14em}
+  .hero .dek{font-size:23px;max-width:34em}
+  .cols{grid-template-columns:260px 1fr;gap:44px}
+  .article{columns:2;column-gap:36px}
+  .pull blockquote{font-size:34px}
+  .duo{grid-template-columns:1fr 1fr;gap:40px}
+  .index{columns:2;column-gap:40px;border-top:0}
+  .index li{break-inside:avoid}
+  .est .grid{grid-template-columns:1.3fr 1fr;gap:56px}
+  h2{font-size:42px}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for PlumbWorX. Not live, not public.</div>
+
+<div class="wrap">
+  <header class="mast">
+    <div class="name">Plumb<span class="x">WorX</span></div>
+    <div class="meta">Fayetteville, NC<br><a href="tel:+19105421948">(910) 542-1948</a></div>
+  </header>
+  <div class="dateline"><span>Plumbing, explained plainly</span><span>Open 24 hours</span></div>
+
+  <div class="hero">
+    <h1>Straight answers and solid pipe work for Fayetteville homes and rentals.</h1>
+    <p class="dek">Slab leaks, tired water heaters, decades-old pipes. Rob and the PlumbWorX crew find the real cause, tell you what it is, and fix it right.</p>
+    <div class="hero-actions">
+      <a class="btn" href="tel:+19105421948"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (910) 542-1948</a>
+      <a class="link" href="#estimate">Or ask for an estimate</a>
+    </div>
+  </div>
+
+  <div class="cols">
+    <aside class="rate">
+      <div class="n">4.9</div>
+      <div class="st" aria-hidden="true">★★★★★</div>
+      <p>4.9 on Google from 59 reviews. Reviewers keep mentioning fair pricing and how clearly the work gets explained.</p>
+    </aside>
+    <div class="article">
+      <p>Ask PlumbWorX customers what stood out and you hear the same few things. Rob, who leads the company, looks for the root cause instead of patching the symptom. He explains what he found in words that make sense. And the price is the price.</p>
+      <p>Homeowners call about leaks under the slab and water heaters that are past their years. Landlords call when a tenant's shower or sink quits. Remodelers bring PlumbWorX in for drain and sewer blockages, venting, water pressure and system tie-ins.</p>
+      <p>The phone is answered 24 hours a day, including through the holidays, when a small plumbing problem has a way of becoming a big one.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="pull">
+      <blockquote>“Rob was not only the only person who responded, he assessed the issue and recommended I wait until Monday to avoid weekend/after hours charges.”</blockquote>
+      <cite>Daniel, Google review</cite>
+    </div>
+    <div class="duo">
+      <div><blockquote>“Plumbworx came out the day I called. Very professional and knowledgeable. He knew exactly what was causing our previous issues and explained it to me in a way that made sense.”</blockquote><cite>Cindy, Google review</cite></div>
+      <div><blockquote>“Not only does he work fast and fit you into his schedule quickly but he also is a nice guy and has reasonable prices.”</blockquote><cite>Gabby, Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">In this issue</p>
+    <h2>What PlumbWorX fixes</h2>
+    <ol class="index">
+      <li><div><b>Slab leaks</b><span>Finding the leak under the concrete and keeping it from coming back.</span></div></li>
+      <li><div><b>Water heaters</b><span>Replacing old, leaking units and bringing them up to code.</span></div></li>
+      <li><div><b>Repiping</b><span>Swapping out decades-old pipes in older homes.</span></div></li>
+      <li><div><b>Drains &amp; sewer lines</b><span>Blockages, recurring backups and slow showers.</span></div></li>
+      <li><div><b>Showers, sinks &amp; fixtures</b><span>Valve and cartridge failures, fixture replacements.</span></div></li>
+      <li><div><b>Venting &amp; water pressure</b><span>Diagnosing the problems other plumbers missed.</span></div></li>
+      <li><div><b>Rental &amp; contractor work</b><span>Tenant repairs and system tie-ins for remodels.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <p class="kicker">Service area</p>
+    <h2>Fayetteville, North Carolina</h2>
+    <p>PlumbWorX works in and around Fayetteville. Not sure if you're close enough? Call and ask.</p>
+    <svg class="map" width="100%" height="90" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C60 30 110 75 170 50 S280 20 400 45" fill="none" stroke="#23463a" stroke-width="3"/>
+      <path d="M0 75 C80 60 150 85 230 70 S330 55 400 68" fill="none" stroke="#c9bba2" stroke-width="2" stroke-dasharray="6 6"/>
+      <circle cx="200" cy="46" r="9" fill="#a4471f"/><circle cx="200" cy="46" r="3.5" fill="#f3ecdf"/>
+    </svg>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">Letters to the plumber</p>
+      <h2>Tell Rob what's going on</h2>
+      <form id="f">
+        <label for="n">Your name</label><input id="n" autocomplete="name" required>
+        <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+        <label for="m">What's going on?</label><textarea id="m" placeholder="Where's the leak, what's it doing, how long has it been going on..."></textarea>
+        <button class="btn" type="submit">Send estimate request</button>
+      </form>
+    </div>
+    <div class="contact">
+      <h2 style="font-size:26px">Direct line</h2>
+      <p>Phone: <a href="tel:+19105421948">(910) 542-1948</a></p>
+      <p>Email: <a href="mailto:radkins337@yahoo.com">radkins337@yahoo.com</a></p>
+      <p>Open 24 hours.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fn">Plumb<span class="x">WorX</span></div>
+    <p><a href="tel:+19105421948">(910) 542-1948</a> · <a href="mailto:radkins337@yahoo.com">radkins337@yahoo.com</a></p>
+    <p>Fayetteville, NC</p>
+    <p class="small">Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+19105421948"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call PlumbWorX · (910) 542-1948</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:radkins337@yahoo.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

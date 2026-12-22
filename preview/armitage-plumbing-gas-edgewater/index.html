@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Armitage Plumbing and Gas · Edgewater, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Text:wght@500;700;800;900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16181b; --panel:#202328; --line:#3a3f47; --lime:#c8e03a; --lime-d:#9fb51f;
+  --sky:#18a0f0; --paper:#f4f3ea; --muted:#b9bdc4; --text:#eceee8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--text);font-family:Onest,system-ui,sans-serif;font-size:17px;line-height:1.55;padding-bottom:72px}
+a{color:inherit}
+.disp{font-family:"Big Shoulders Text",Impact,sans-serif}
+.banner{background:var(--lime);color:#111;font-size:14px;padding:8px 16px;text-align:center;line-height:1.35}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* Top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 6px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{flex:none}
+.brand b{font-family:"Big Shoulders Text";font-weight:900;font-size:24px;line-height:.95;letter-spacing:.2px}
+.brand b span{display:block;font-weight:600;font-size:15px;color:var(--lime)}
+.top .tcall{display:none}
+
+/* Hero: work order ticket */
+.hero{padding:14px 0 40px}
+.ticket{background:var(--paper);color:#1b1d20;border-radius:6px;position:relative;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ticket:before,.ticket:after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:var(--ink);top:118px}
+.ticket:before{left:-11px}.ticket:after{right:-11px}
+.t-head{display:flex;justify-content:space-between;align-items:flex-start;padding:16px 18px 14px;border-bottom:2px dashed #c9c7b8;gap:10px}
+.t-head .wo{font-family:"Big Shoulders Text";font-weight:800;font-size:22px;line-height:1}
+.t-head .wo small{display:block;font-family:Onest;font-weight:500;font-size:14px;color:#5d6066;margin-top:4px}
+.stamp{border:3px solid var(--sky);color:var(--sky);font-family:"Big Shoulders Text";font-weight:900;font-size:20px;line-height:.95;padding:6px 9px;transform:rotate(-6deg);text-align:center;flex:none}
+.t-body{padding:22px 18px 22px}
+.t-body h1{font-family:"Big Shoulders Text";font-weight:900;font-size:47px;line-height:.92;letter-spacing:-.3px;color:#14161a}
+.t-body p.lede{margin-top:14px;font-size:17px;color:#33363b;max-width:34em}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:20px;border-top:1px solid #d6d4c6}
+.fields div{padding:10px 0;border-bottom:1px solid #d6d4c6;font-size:15px}
+.fields div:nth-child(odd){padding-right:10px}
+.fields dt{font-size:13px;color:#6a6d72}
+.fields dd{font-weight:700;color:#14161a;font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:"Big Shoulders Text";font-weight:800;font-size:24px;text-decoration:none;padding:13px 22px;border-radius:4px;line-height:1}
+.btn-call{background:#14161a;color:var(--lime)}
+.btn-ghost{border:2px solid #14161a;color:#14161a;font-size:20px}
+
+/* rating band */
+.rating{display:flex;align-items:center;gap:16px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rating .big{font-family:"Big Shoulders Text";font-weight:900;font-size:84px;line-height:.8;color:var(--lime)}
+.rating p{font-size:17px}
+.rating p b{color:#fff}
+.stars{color:var(--lime);letter-spacing:2px;font-size:18px}
+
+/* sections */
+section{padding:56px 0}
+h2{font-family:"Big Shoulders Text";font-weight:900;font-size:44px;line-height:.95;margin-bottom:18px;color:#fff}
+.intro{color:var(--muted);max-width:38em}
+
+/* Two-lane services: home / commercial */
+.lanes{display:grid;gap:22px;margin-top:26px}
+.lane{border-left:6px solid var(--lime);padding:4px 0 4px 18px}
+.lane.c{border-color:var(--sky)}
+.lane h3{font-family:"Big Shoulders Text";font-weight:800;font-size:30px;line-height:1;margin-bottom:10px}
+.lane ul{list-style:none}
+.lane li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline}
+.lane li:before{content:"";flex:none;width:9px;height:9px;background:var(--lime);transform:translateY(-1px)}
+.lane.c li:before{background:var(--sky)}
+
+/* Log of calls (reviews) */
+.log{margin-top:22px;display:grid;gap:0;border-top:2px solid var(--lime)}
+.entry{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.entry .when{font-family:"Big Shoulders Text";font-weight:800;font-size:22px;line-height:1;color:var(--lime)}
+.entry .when small{display:block;font-family:Onest;font-weight:400;font-size:13px;color:var(--muted);margin-top:4px}
+.entry blockquote{font-size:19px;line-height:1.45;color:#fff}
+.entry cite{display:block;margin-top:8px;font-style:normal;color:var(--muted);font-size:15px}
+
+/* vet band */
+.vet{background:var(--sky);color:#06121c}
+.vet .wrap{display:grid;gap:18px;align-items:center}
+.vet h2{color:#06121c}
+.vet p{font-size:18px;max-width:36em}
+
+/* Area */
+.area{display:grid;gap:22px}
+.pin{display:flex;gap:16px;align-items:flex-start;background:var(--panel);padding:20px;border-radius:6px}
+.pin p{color:var(--muted)}
+.pin p b{color:#fff;font-size:20px;display:block}
+
+/* Form */
+.est{background:var(--paper);color:#1b1d20}
+.est h2{color:#14161a}
+.est .grid{display:grid;gap:28px}
+form label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+form input,form textarea{width:100%;font:inherit;font-size:17px;padding:12px 13px;border:2px solid #1b1d20;border-radius:4px;background:#fff;color:#111}
+form textarea{min-height:110px;resize:vertical}
+form button{margin-top:18px;border:0;cursor:pointer}
+.direct p{font-size:18px;margin-bottom:10px}
+.direct a{font-weight:700;word-break:break-word}
+
+footer{padding:34px 0 30px;color:var(--muted);font-size:15px}
+footer b{color:#fff;font-family:"Big Shoulders Text";font-size:26px;font-weight:900;display:block;margin-bottom:6px}
+footer .small{margin-top:16px;font-size:13px;color:#8a8f97}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--lime);color:#111;display:flex;align-items:center;justify-content:center;gap:10px;font-family:"Big Shoulders Text";font-weight:900;font-size:24px;padding:14px 16px;text-decoration:none;box-shadow:0 -6px 18px rgba(0,0,0,.35)}
+
+@media (min-width:760px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .top .tcall{display:inline-flex;font-family:"Big Shoulders Text";font-weight:800;font-size:24px;color:var(--lime);text-decoration:none}
+  .t-body{padding:34px 40px}
+  .t-head{padding:18px 40px}
+  .t-body h1{font-size:88px}
+  .ticket:before,.ticket:after{top:72px}
+  .fields{grid-template-columns:repeat(4,1fr)}
+  h2{font-size:60px}
+  .lanes{grid-template-columns:1fr 1fr;gap:40px}
+  .entry{grid-template-columns:140px 1fr}
+  .entry blockquote{font-size:23px}
+  .vet .wrap{grid-template-columns:1fr 1.3fr}
+  .area{grid-template-columns:1fr 1fr}
+  .est .grid{grid-template-columns:1.3fr 1fr;gap:56px}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Armitage Plumbing and Gas. Not live, not public.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#c8e03a"/><path d="M11 29 L20 9 L29 29 M14.5 22 H25.5" stroke="#16181b" stroke-width="4" fill="none" stroke-linejoin="round"/></svg>
+      <b>Armitage<span>Plumbing &amp; Gas</span></b>
+    </a>
+    <a class="tcall" href="tel:+13864235800">(386) 423-5800</a>
+  </header>
+
+  <div class="hero">
+    <div class="ticket">
+      <div class="t-head">
+        <div class="wo">Service call<small>1502 Industrial Dr, Edgewater</small></div>
+        <div class="stamp">OPEN<br>24 HRS</div>
+      </div>
+      <div class="t-body">
+        <h1>No hot water at dawn? Gas line under the slab? Edgewater calls Armitage.</h1>
+        <p class="lede">A veteran-owned plumbing and gas crew on Industrial Drive, picking up the phone around the clock for homes, condos, hotels and job sites.</p>
+        <div class="cta">
+          <a class="btn btn-call" href="tel:+13864235800"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (386) 423-5800</a>
+          <a class="btn btn-ghost" href="#estimate">Request an estimate</a>
+        </div>
+        <dl class="fields">
+          <div><dt>Hours</dt><dd>Open 24 hours</dd></div>
+          <div><dt>Work</dt><dd>Residential &amp; commercial</dd></div>
+          <div><dt>Ownership</dt><dd>Veteran-owned</dd></div>
+          <div><dt>Team experience</dt><dd>Over 47 years</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <div class="rating">
+    <div class="big">4.9</div>
+    <div>
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <p><b>4.9 on Google from 497 reviews.</b> Edgewater neighbors keep writing about the same thing: somebody showed up fast and fixed it.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>One call for all of it.</h2>
+    <p class="intro">From a clogged line on a Friday night to piping a new building from the ground up, the same office handles the house and the hotel.</p>
+    <div class="lanes">
+      <div class="lane">
+        <h3>At home</h3>
+        <ul>
+          <li>24-hour emergency calls</li>
+          <li>Water heaters and no-hot-water repairs</li>
+          <li>Clogs and drains that won't clear</li>
+          <li>Water lines from the street, and fridge lines</li>
+          <li>Gas line repair, even under concrete</li>
+          <li>Faucets, backflow and leak repair</li>
+        </ul>
+      </div>
+      <div class="lane c">
+        <h3>For properties &amp; builds</h3>
+        <ul>
+          <li>Hotels and apartment complexes</li>
+          <li>Condominiums and assisted living facilities</li>
+          <li>Industrial and commercial service</li>
+          <li>Gas and radon piping</li>
+          <li>New ground-up construction</li>
+          <li>Tenant build-outs and renovations</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <h2>From the call log.</h2>
+    <p class="intro">Three Edgewater customers, in their own words on Google.</p>
+    <div class="log">
+      <div class="entry">
+        <div class="when">Sunday<small>morning</small></div>
+        <div><blockquote>“Paniced Sunday AM w no hot water! Called Armitage, a certified SDVOSB, &amp; Tommy was there in 30 minutes.”</blockquote><cite>thomas, Google review</cite></div>
+      </div>
+      <div class="entry">
+        <div class="when">6 pm<small>Thanksgiving eve</small></div>
+        <div><blockquote>“6pm on the eve of thanksgiving Tommy the Plumber had Jovon here within 90 mins. After days of frustration these guys saved us.”</blockquote><cite>Suzi, Google review</cite></div>
+      </div>
+      <div class="entry">
+        <div class="when">Same<small>afternoon</small></div>
+        <div><blockquote>“Had a break in our water line coming in from street. Worked us in that afternoon. Did a great job at a very reasonable price.”</blockquote><cite>Gary, Google review</cite></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vet">
+  <div class="wrap">
+    <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#06121c" stroke-width="5"/><path d="M60 24 L69 49 L96 49 L74 65 L82 92 L60 76 L38 92 L46 65 L24 49 L51 49 Z" fill="#06121c"/></svg>
+    <div>
+      <h2>Veteran-owned, Edgewater-based.</h2>
+      <p>Armitage identifies as veteran-owned on Google. The shop is at 1502 Industrial Drive, Unit A-1, and the phone is answered 24 hours a day. References are available on request.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap area">
+    <div>
+      <h2>Where we work.</h2>
+      <p class="intro">Based in Edgewater, Florida. Call to check whether your address is on the route.</p>
+    </div>
+    <div class="pin">
+      <svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C9 2 2.5 8.3 2.5 16.3 2.5 27 17 42 17 42s14.5-15 14.5-25.7C31.5 8.3 25 2 17 2z" fill="#c8e03a"/><circle cx="17" cy="16" r="5.5" fill="#16181b"/></svg>
+      <p><b>1502 Industrial Dr, Unit A-1</b>Edgewater, FL 32132</p>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap grid">
+    <div>
+      <h2>Tell us what's going on.</h2>
+      <form id="f">
+        <label for="n">Your name</label>
+        <input id="n" name="name" autocomplete="name" required>
+        <label for="p">Phone</label>
+        <input id="p" name="phone" type="tel" autocomplete="tel" required>
+        <label for="m">What's going on?</label>
+        <textarea id="m" name="msg" placeholder="e.g. water heater stopped, gas smell near the meter, clogged main..."></textarea>
+        <button class="btn btn-call" type="submit">Send estimate request</button>
+      </form>
+    </div>
+    <div class="direct">
+      <h2 style="font-size:34px">Or reach the office.</h2>
+      <p>Phone: <a href="tel:+13864235800">(386) 423-5800</a></p>
+      <p>Email: <a href="mailto:armitageoffice@gmail.com">armitageoffice@gmail.com</a></p>
+      <p>Open 24 hours.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Armitage Plumbing and Gas</b>
+    <p><a href="tel:+13864235800">(386) 423-5800</a> · <a href="mailto:armitageoffice@gmail.com">armitageoffice@gmail.com</a></p>
+    <p>1502 Industrial Dr, Unit A-1, Edgewater, FL 32132</p>
+    <p class="small">Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+13864235800"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 24/7 · (386) 423-5800</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value, p=document.getElementById('p').value, m=document.getElementById('m').value;
+  var body='Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m;
+  location.href='mailto:armitageoffice@gmail.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

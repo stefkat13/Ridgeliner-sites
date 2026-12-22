@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your Pro Plumber LLC | Plumbing in Oak Point, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f1;--ink:#10233f;--blue:#2459e0;--mint:#3ecf9a;--mint2:#d6f5e9;--grey:#dfe6ea;--mut:#4a5a70}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);overflow-x:hidden}
+h1,h2,h3,.d{font-family:"Secular One",sans-serif;font-weight:400;line-height:1.05}
+a{color:inherit}
+.pv{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 14px;line-height:1.4}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Secular One";font-size:18px;line-height:1.15;text-decoration:none}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
+.logo i svg{width:22px;height:22px}
+nav .t{font-weight:700;text-decoration:none;color:var(--blue);font-size:16px;white-space:nowrap}
+.hero{padding:16px 0 46px}
+.hero .grid{display:grid;gap:28px}
+.hero h1{font-size:clamp(40px,11vw,76px);letter-spacing:-.5px;margin:8px 0 16px}
+.hero p{font-size:18px;color:var(--mut);max-width:36ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 22px;border-radius:999px;border:0;cursor:pointer;font-family:inherit}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn svg{width:20px;height:20px}
+.score{display:flex;align-items:center;gap:14px;margin-top:24px}
+.score b{font-family:"Secular One";font-size:54px;line-height:1}
+.score span{font-size:16px;color:var(--mut)}
+.score .st{color:#e2a400;font-size:18px;letter-spacing:2px;display:block}
+/* phone mock */
+.phone{background:#fff;border-radius:30px;border:10px solid var(--ink);padding:18px 14px 22px;max-width:380px;width:100%;justify-self:center;box-shadow:0 24px 50px -20px rgba(16,35,63,.45)}
+.phone .hd{text-align:center;font-size:14px;color:var(--mut);margin-bottom:14px;border-bottom:1px solid var(--grey);padding-bottom:10px}
+.phone .hd b{display:block;color:var(--ink);font-size:16px}
+.b{max-width:84%;padding:10px 14px;border-radius:18px;margin:8px 0;font-size:16px;line-height:1.4}
+.b.you{background:var(--blue);color:#fff;margin-left:auto;border-bottom-right-radius:5px}
+.b.him{background:var(--grey);border-bottom-left-radius:5px}
+.b.note{background:none;text-align:center;font-size:13px;color:var(--mut);max-width:100%;margin:2px 0}
+.pipe{display:block;margin:8px 0 8px auto;width:62%;height:auto;border-radius:14px;background:var(--mint2)}
+/* services */
+.svc{background:var(--ink);color:#fff;padding:56px 0}
+.svc h2{font-size:clamp(34px,8.5vw,56px);max-width:16ch}
+.svc .lede{color:#c8d3e6;margin:12px 0 28px;max-width:44ch}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:2px solid rgba(255,255,255,.35);padding:8px 16px;border-radius:999px;font-weight:500;font-size:16px}
+.tags span.k{background:var(--mint);border-color:var(--mint);color:var(--ink);font-weight:700}
+/* reviews as thread */
+.rev{padding:60px 0}
+.rev h2{font-size:clamp(34px,8.5vw,56px)}
+.rev .lede{color:var(--mut);margin:10px 0 30px}
+.thread{display:grid;gap:22px;max-width:760px}
+.msg{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:end}
+.msg:nth-child(2){grid-template-columns:1fr 44px}
+.msg:nth-child(2) .av{order:2}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:"Secular One";font-size:20px;color:#fff;background:var(--blue)}
+.msg:nth-child(2) .av{background:#0e8a5f}
+.msg:nth-child(3) .av{background:#7a4fd6}
+.bub{background:#fff;border-radius:22px;padding:18px 20px;box-shadow:0 2px 0 var(--grey)}
+.msg:nth-child(2) .bub{background:var(--mint2)}
+.bub p{font-size:18px;line-height:1.5}
+.bub small{display:block;margin-top:10px;font-size:15px;color:var(--mut);font-weight:700}
+/* area */
+.area{padding:0 0 60px}
+.area .box{background:#fff;border-radius:28px;padding:28px 22px;display:grid;gap:20px;align-items:center}
+.area h2{font-size:clamp(30px,7.5vw,46px)}
+.area p{color:var(--mut);margin-top:8px}
+.rings{width:100%;max-width:260px;justify-self:center}
+/* form */
+.est{background:var(--mint2);padding:58px 0}
+.est .grid{display:grid;gap:28px}
+.est h2{font-size:clamp(34px,8.5vw,56px)}
+.est .lede{margin:12px 0 16px;color:var(--mut)}
+.est .direct a{display:block;font-weight:700;font-size:19px;color:var(--blue);text-decoration:none;margin-top:6px;word-break:break-all}
+form{background:#fff;border-radius:24px;padding:22px}
+label{display:block;font-weight:700;font-size:16px;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:2px solid #c6d2da;border-radius:14px;margin-bottom:16px;background:#fbfdfc;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid var(--mint);border-color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%}
+footer{background:var(--ink);color:#c8d3e6;padding:40px 0 110px;font-size:16px}
+footer .d{font-size:26px;color:#fff;margin-bottom:8px}
+footer a{color:#fff}
+footer .by{margin-top:16px;font-size:14px;opacity:.75}
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:8px}
+.callbar a{flex:1;text-align:center;padding:15px 8px;font-weight:700;text-decoration:none;font-size:17px;border-radius:999px;box-shadow:0 8px 24px rgba(16,35,63,.35)}
+.callbar .c1{background:var(--blue);color:#fff}
+.callbar .c2{background:#fff;color:var(--ink);flex:.6}
+@media(min-width:860px){
+ .hero .grid{grid-template-columns:1.15fr .85fr;align-items:center}
+ .area .box{grid-template-columns:1.4fr 1fr;padding:40px}
+ .est .grid{grid-template-columns:1fr 1fr}
+ .callbar{display:none}
+ footer{padding-bottom:40px}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for Your Pro Plumber LLC. Not live, not public.</div>
+
+<div class="wrap">
+ <nav><a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#3ecf9a" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h9a4 4 0 0 1 4 4v8"/><path d="M4 14h5a2 2 0 0 1 2 2v4"/></svg></i>Your Pro Plumber LLC</a><a class="t" href="tel:+19729270826">(972) 927-0826</a></nav>
+</div>
+
+<header class="hero">
+ <div class="wrap grid">
+  <div>
+   <h1>Oak Point's plumber picks up his own phone.</h1>
+   <p>Call or text Schuyler directly. You'll hear what's actually wrong, get an upfront price, and see him show up on time.</p>
+   <div class="cta">
+    <a class="btn" href="tel:+19729270826"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call (972) 927-0826</a>
+    <a class="btn alt" href="sms:+19729270826">Send a text</a>
+   </div>
+   <div class="score"><b>5.0</b><span><span class="st" aria-hidden="true">★★★★★</span>5.0 on Google from 168 reviews</span></div>
+  </div>
+  <div class="phone" aria-label="Text a photo of the problem">
+   <div class="hd"><b>Your Pro Plumber</b>(972) 927-0826</div>
+   <div class="b you">Snap a photo of what's going on and text it over.</div>
+   <svg class="pipe" viewBox="0 0 200 110" aria-hidden="true"><rect width="200" height="110" fill="#d6f5e9"/><rect x="0" y="0" width="200" height="70" fill="#c9d6dd"/><path d="M0 70h200" stroke="#9fb0bb" stroke-width="2"/><path d="M60 40h60v14" fill="none" stroke="#10233f" stroke-width="8" stroke-linecap="round"/><rect x="74" y="28" width="22" height="10" rx="3" fill="#2459e0"/><path d="M120 62c-4 8-4 12 0 14 4-2 4-6 0-14z" fill="#2459e0"/><path d="M120 84c-3 6-3 9 0 10 3-1 3-4 0-10z" fill="#2459e0" opacity=".6"/></svg>
+      <div class="b note">Texts go to (972) 927-0826</div>
+  </div>
+ </div>
+</header>
+
+<section class="svc">
+ <div class="wrap">
+  <h2>Installs, repairs and the fixes that can't wait.</h2>
+  <p class="lede">Installation, repair, maintenance and home protection for houses in Oak Point and the surrounding area.</p>
+  <div class="tags">
+   <span class="k">Water heaters, tank and tankless</span>
+   <span>Water filtration systems</span>
+   <span>Drain backups</span>
+   <span class="k">Leak repair</span>
+   <span>Water line from the meter</span>
+   <span>Hose bibs</span>
+   <span>TOTO washlet installs</span>
+   <span>Maintenance</span>
+   <span>Home protection</span>
+  </div>
+ </div>
+</section>
+
+<section class="rev">
+ <div class="wrap">
+  <h2>In their own words</h2>
+  <p class="lede">5.0 on Google from 168 reviews. Three of them, word for word:</p>
+  <div class="thread">
+   <div class="msg"><div class="av">J</div><div class="bub"><p>“Schuyler was the only plumber who asked specific questions and requested a photo of the issue when I called. He provided an estimate by text and scheduled an appointment right away.”</p><small>Judy, Google review</small></div></div>
+   <div class="msg"><div class="av">S</div><div class="bub"><p>“He has always been responsive and up front on what the problems accurately are and an honest price to solve the problems.”</p><small>Scott, Google review</small></div></div>
+   <div class="msg"><div class="av">A</div><div class="bub"><p>“They were quick to get me on the schedule and responded within 24 hours. Fixed my issue in 5 min and I am back in service.”</p><small>Amanda, Google review</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="area">
+ <div class="wrap">
+  <div class="box">
+   <div><h2>Oak Point and the surrounding area</h2><p>Not sure if you're in range? Call or text and ask.</p></div>
+   <svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="#c6d2da" stroke-width="2" stroke-dasharray="4 6"/><circle cx="100" cy="100" r="62" fill="#d6f5e9"/><circle cx="100" cy="100" r="30" fill="#3ecf9a"/><path d="M100 72c-11 0-19 8-19 18 0 14 19 32 19 32s19-18 19-32c0-10-8-18-19-18z" fill="#10233f"/><circle cx="100" cy="90" r="7" fill="#fff"/><text x="100" y="152" text-anchor="middle" font-family="Secular One" font-size="16" fill="#10233f">Oak Point</text></svg>
+  </div>
+ </div>
+</section>
+
+<section class="est" id="estimate">
+ <div class="wrap grid">
+  <div>
+   <h2>Get an estimate</h2>
+   <p class="lede">Tell Schuyler what's going on. This opens an email with your details filled in. A photo helps, so attach one if you can.</p>
+   <div class="direct"><a href="tel:+19729270826">(972) 927-0826</a><a href="mailto:yourproplumber@yahoo.com">yourproplumber@yahoo.com</a></div>
+  </div>
+  <form onsubmit="return sendIt(event)">
+   <label for="n">Name</label><input id="n" name="n" required autocomplete="name">
+   <label for="p">Phone</label><input id="p" name="p" type="tel" required autocomplete="tel">
+   <label for="m">What's going on?</label><textarea id="m" name="m" required placeholder="Water heater leaking, drain backing up, new fixture to install..."></textarea>
+   <button class="btn" type="submit">Send my request</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="d">Your Pro Plumber LLC</div>
+  <p><a href="tel:+19729270826">(972) 927-0826</a> · <a href="mailto:yourproplumber@yahoo.com">yourproplumber@yahoo.com</a></p>
+  <p>Serving Oak Point and the surrounding area</p>
+  <p class="by">Preview by Ridgeliner Sites</p>
+ </div>
+</footer>
+
+<div class="callbar"><a class="c1" href="tel:+19729270826">Call Schuyler</a><a class="c2" href="sms:+19729270826">Text</a></div>
+
+<script>
+function sendIt(e){e.preventDefault();var f=e.target;var body="Name: "+f.n.value+"\nPhone: "+f.p.value+"\n\nWhat's going on:\n"+f.m.value;location.href="mailto:yourproplumber@yahoo.com?subject="+encodeURIComponent("Estimate request from "+f.n.value)+"&body="+encodeURIComponent(body);return false}
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

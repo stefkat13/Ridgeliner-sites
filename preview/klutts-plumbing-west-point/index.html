@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Klutts Plumbing · West Point, MS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Reddit+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0b63ad;--blue-dk:#08467c;--paper:#f6f1e6;--paper2:#ece4d3;--ink:#1c232c;--muted:#4d5560;--rule:#1c232c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Reddit Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);padding-bottom:76px}
+a{color:inherit}
+.banner{background:var(--blue-dk);color:#dbe8f6;font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.banner b{color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.serif{font-family:'Frank Ruhl Libre',Georgia,serif}
+/* masthead */
+.mast{padding:18px 0 0}
+.mast .rule2{border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);height:6px}
+.mast .row{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted);padding:8px 0}
+.mast .name{font-family:'Frank Ruhl Libre';font-weight:900;font-size:46px;line-height:1;text-align:center;padding:14px 0 10px;letter-spacing:-.01em}
+.mast .name span{color:var(--blue)}
+.mast .dateline{text-align:center;font-size:15px;color:var(--muted);border-top:1px solid var(--rule);border-bottom:3px solid var(--rule);padding:6px 0}
+/* lead story */
+.lead{padding-top:28px;padding-bottom:40px;display:grid;gap:26px}
+.lead h1{font-size:42px;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+.lead .deck{font-family:'Frank Ruhl Libre';font-size:21px;line-height:1.4;color:var(--muted);margin-top:14px;font-weight:500}
+.byline{margin-top:16px;font-size:15px;color:var(--muted);border-top:1px solid #c9bfa9;padding-top:10px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 22px;border-radius:3px}
+.btn.alt{background:transparent;color:var(--blue-dk);border:2px solid var(--blue-dk)}
+.sidebar{background:var(--blue);color:#fff;padding:24px;position:relative}
+.sidebar .bignum{font-family:'Frank Ruhl Libre';font-weight:900;font-size:96px;line-height:.85}
+.sidebar .unit{font-family:'Frank Ruhl Libre';font-size:26px;font-weight:700}
+.sidebar p{margin-top:12px;color:#e3eefa}
+.sidebar .score{margin-top:18px;border-top:1px solid rgba(255,255,255,.35);padding-top:14px;font-weight:600}
+/* columns */
+.story{border-top:3px solid var(--rule);padding:36px 0}
+.story h2{font-size:34px;line-height:1.1}
+.cols{margin-top:18px}
+.cols p{margin-bottom:14px}
+.cols p:first-child:first-letter{font-family:'Frank Ruhl Libre';font-weight:900;float:left;font-size:64px;line-height:.85;padding:6px 8px 0 0;color:var(--blue)}
+.svlist{list-style:none;margin-top:6px;border-top:1px solid #c9bfa9}
+.svlist li{padding:12px 0;border-bottom:1px solid #c9bfa9;display:flex;flex-direction:column;gap:0}
+.svlist li b{font-family:'Frank Ruhl Libre';font-size:21px;min-width:0}
+.svlist li span{color:var(--muted);font-size:16px}
+/* pull quotes */
+.pulls{background:var(--paper2);padding:44px 0;border-top:3px solid var(--rule)}
+.pull{padding:22px 0;border-bottom:1px solid #c9bfa9}
+.pull:last-child{border-bottom:0}
+.pull p{font-family:'Frank Ruhl Libre';font-size:25px;line-height:1.32;font-weight:500}
+.pull cite{display:block;margin-top:10px;font-style:normal;color:var(--blue-dk);font-weight:600}
+.pulls h2{font-size:30px}
+/* letters/estimate */
+.letters{padding:40px 0;border-top:3px solid var(--rule)}
+.letters .grid{display:grid;gap:28px}
+.letters h2{font-size:34px;line-height:1.1}
+.letters .contact p{margin-top:10px}
+.letters .contact a{color:var(--blue-dk);font-weight:700}
+form{background:#fffdf8;border:1px solid var(--rule);padding:22px;display:grid;gap:14px;box-shadow:6px 6px 0 var(--paper2)}
+label{font-weight:600;font-size:16px;display:grid;gap:6px}
+input,textarea{font:inherit;font-size:17px;padding:12px;border:0;border-bottom:2px solid var(--ink);background:#f8f4ea;width:100%;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:18px;background:var(--blue);color:#fff;border:0;padding:15px;cursor:pointer;border-radius:3px}
+footer{background:var(--ink);color:#c8ced6;padding:32px 0 40px}
+footer .n{font-family:'Frank Ruhl Libre';font-weight:900;font-size:30px;color:#fff}
+footer a{color:#fff}
+footer .by{margin-top:16px;font-size:13px;color:#8f98a3}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--blue);color:#fff;text-align:center;font-weight:700;font-size:18px;padding:16px;text-decoration:none;box-shadow:0 -4px 14px rgba(0,0,0,.18)}
+@media(min-width:820px){
+ body{padding-bottom:0}.callbar{display:none}
+ .mast .name{font-size:86px}
+ .lead{grid-template-columns:1.6fr 1fr;gap:40px;align-items:start}
+ .lead h1{font-size:60px}
+ .story .grid{display:grid;grid-template-columns:1fr 2fr;gap:40px}
+ .cols{column-count:2;column-gap:36px;margin-top:0}
+ .pullgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+ .pull{border-bottom:0;border-left:1px solid #c9bfa9;padding:6px 0 6px 22px}
+ .letters .grid{grid-template-columns:1fr 1.1fr}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Klutts Plumbing. Not live, not public.</div>
+
+<header class="mast">
+ <div class="wrap">
+  <div class="rule2"></div>
+  <div class="row"><span>West Point, Mississippi</span><a href="tel:+16622757065">(662) 275-7065</a></div>
+  <div class="name">Klutts <span>Plumbing</span></div>
+  <div class="dateline">Homes, businesses &amp; apartment complexes · 4.6 on Google from 72 reviews</div>
+ </div>
+</header>
+
+<main>
+ <div class="wrap lead">
+  <article>
+   <h1>When West Point's water stops, Klutts gets it running again.</h1>
+   <p class="deck">Broken mains, leaks and water heaters, with an office that calls you back and tells you when someone will be there.</p>
+   <div class="cta">
+    <a class="btn" href="tel:+16622757065"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (662) 275-7065</a>
+    <a class="btn alt" href="#estimate">Request an estimate</a>
+   </div>
+   <p class="byline">Klutts Plumbing · West Point, MS · <a href="mailto:justin@kluttsplumbing.com">justin@kluttsplumbing.com</a></p>
+  </article>
+  <aside class="sidebar">
+   <div class="bignum">18</div>
+   <div class="unit">hours, start to finish</div>
+   <p>A water main broke at an apartment complex late one afternoon. Klutts came out right after the call, assessed it, and had it repaired the next morning.</p>
+   <div class="score">4.6 on Google from 72 reviews</div>
+  </aside>
+ </div>
+
+ <section class="story">
+  <div class="wrap grid">
+   <h2>What Klutts Plumbing fixes</h2>
+   <div>
+    <div class="cols">
+     <p>Most calls start the same way: a leak, a water heater acting up, or no water at all. Klutts customers in West Point write about quick responses, crews that are professional but friendly, and prices they call fair and reasonable.</p>
+     <p>Property managers count on them too, from homes to apartment complexes, when a supply line breaks and tenants need water back fast.</p>
+    </div>
+    <ul class="svlist">
+     <li><b>Leak repair</b><span>found, fixed, and often the next day</span></li>
+     <li><b>Water heater repair</b><span>when the hot water quits</span></li>
+     <li><b>Water main &amp; supply breaks</b><span>getting the water back on</span></li>
+     <li><b>Apartment complexes</b><span>quick turnaround for property managers</span></li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section class="pulls">
+  <div class="wrap">
+   <h2>Letters from the customers</h2>
+   <div class="pullgrid">
+    <div class="pull"><p>“Lisa from the office called me on the weekend and let me know when she would have someone at my home, and she was so kind.”</p><cite>Marla · Google review</cite></div>
+    <div class="pull"><p>“He had it repaired the next morning, all within 18 hours.”</p><cite>Gary · Google review</cite></div>
+    <div class="pull"><p>“Klutts Plumbing is always my first call whenever I need a plumber.”</p><cite>Dawn · Google review</cite></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="letters" id="estimate">
+  <div class="wrap grid">
+   <div class="contact">
+    <h2>Write in to the office</h2>
+    <p>Tell Klutts what's going on and they'll get back to you about when someone can come out.</p>
+    <p>Phone: <a href="tel:+16622757065">(662) 275-7065</a></p>
+    <p>Email: <a href="mailto:justin@kluttsplumbing.com">justin@kluttsplumbing.com</a></p>
+    <p>Serving West Point, Mississippi.</p>
+   </div>
+   <form id="est">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+    <label>What's going on?<textarea name="msg" required placeholder="Leak, water heater, no water..."></textarea></label>
+    <button type="submit">Send to Klutts Plumbing</button>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="n">Klutts Plumbing</div>
+  <p>West Point, Mississippi</p>
+  <p><a href="tel:+16622757065">(662) 275-7065</a> · <a href="mailto:justin@kluttsplumbing.com">justin@kluttsplumbing.com</a></p>
+  <p class="by">Preview by Ridgeliner Sites</p>
+ </div>
+</footer>
+<a class="callbar" href="tel:+16622757065">Call Klutts · (662) 275-7065</a>
+<script>
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target.elements;
+var body='Name: '+f['name'].value+'\nPhone: '+f['phone'].value+'\n\n'+f['msg'].value;
+location.href='mailto:justin@kluttsplumbing.com?subject='+encodeURIComponent('Estimate request from '+f['name'].value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

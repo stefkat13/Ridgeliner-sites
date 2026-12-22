@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Josh Short Plumbing &amp; Remodeling · Ponca City, OK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alata&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--wheat:#f3ead8;--wheat2:#e9dcc2;--indigo:#231b5a;--indigo2:#342a78;--clay:#a94a26;--clay-l:#e7a07e;--ink:#1d1830;--muted:#5a5266;--line:#cdbd9c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--wheat);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:19px;line-height:1.6;padding-bottom:64px}
+a{color:var(--indigo2)}
+h1,h2,h3,.al{font-family:"Alata",system-ui,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.01em}
+.banner{background:var(--ink);color:#fff;font-family:system-ui,sans-serif;font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+/* masthead like a magazine */
+.mast{border-bottom:3px double var(--indigo);padding:14px 0 10px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mono{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--indigo)}
+.mono .jsp{font-family:"Alata";font-size:30px;line-height:1;background:var(--indigo);color:var(--wheat);padding:4px 8px 6px;border-radius:3px}
+.mono .nm{font-size:15px;line-height:1.2;font-style:italic;color:var(--ink)}
+.mast .tel{font-family:"Alata";color:var(--clay);text-decoration:none;font-size:17px;white-space:nowrap}
+.issue{display:flex;justify-content:space-between;font-size:15px;color:var(--muted);font-style:italic;padding:8px 0;border-bottom:1px solid var(--line)}
+/* cover */
+.cover{padding:26px 0 36px;display:grid;gap:26px}
+.cover h1{font-size:clamp(40px,11vw,88px);color:var(--indigo)}
+.cover .dek{font-size:21px;font-style:italic;color:var(--ink);max-width:560px;margin-top:16px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px}
+.call{display:inline-flex;align-items:center;gap:10px;background:var(--clay);color:#fff;text-decoration:none;font-family:"Alata";font-size:20px;padding:14px 22px;border-radius:40px}
+.gr{font-size:17px}
+.gr b{font-family:"Alata";font-weight:400;font-size:22px;color:var(--indigo)}
+.cover-art{background:var(--indigo);border-radius:4px;padding:20px;color:var(--wheat);position:relative;overflow:hidden}
+.cover-art svg{display:block;width:100%;height:auto}
+.cover-art p{font-style:italic;font-size:17px;margin-top:10px;color:#e8def8}
+/* contents */
+.toc{border-top:3px double var(--indigo);border-bottom:1px solid var(--line);padding:18px 0}
+.toc ol{list-style:none;display:grid;gap:8px}
+.toc li{display:flex;gap:12px;align-items:baseline}
+.toc .n{font-family:"Alata";color:var(--clay);font-size:22px;min-width:34px}
+.toc a{text-decoration:none;color:var(--ink)}
+.toc a:hover{text-decoration:underline}
+section{padding:44px 0}
+.kicker{font-style:italic;color:var(--clay);font-size:18px;margin-bottom:6px}
+h2{font-size:clamp(30px,7.5vw,52px);color:var(--indigo);margin-bottom:18px}
+.story{max-width:680px}
+.story p+p{margin-top:14px}
+.dropcap::first-letter{font-family:"Alata";float:left;font-size:72px;line-height:.85;padding:6px 10px 0 0;color:var(--clay)}
+/* services as an index list */
+.trades{margin-top:26px;border-top:2px solid var(--ink)}
+.trade{display:grid;grid-template-columns:44px 1fr;gap:6px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.trade .i{grid-row:span 2;font-family:"Alata";font-size:28px;color:var(--clay);line-height:1}
+.trade h3{font-size:24px;color:var(--indigo)}
+.trade p{font-size:18px;color:var(--muted)}
+/* reviews: pull quotes */
+.reviews{background:var(--indigo);color:var(--wheat)}
+.reviews h2{color:#fff}
+.reviews .kicker{color:var(--clay-l)}
+.score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid rgba(243,234,216,.35);padding-bottom:16px;margin-bottom:10px}
+.score .al{font-size:72px;color:#fff;line-height:1}
+.score p{font-size:20px;font-style:italic}
+.pull{padding:26px 0;border-bottom:1px solid rgba(243,234,216,.25)}
+.pull:last-child{border-bottom:0}
+.pull blockquote{font-size:clamp(22px,5.6vw,32px);line-height:1.35;font-style:italic;color:#fff}
+.pull blockquote::before{content:"“";font-family:"Alata";color:var(--clay-l);font-style:normal;display:block;font-size:64px;line-height:.6;margin-bottom:6px}
+.pull cite{display:block;margin-top:12px;font-style:normal;font-family:"Alata";font-size:17px;color:var(--clay-l)}
+/* towns route */
+.route{margin-top:26px;position:relative;padding-left:30px}
+.route::before{content:"";position:absolute;left:10px;top:10px;bottom:10px;width:4px;background:repeating-linear-gradient(var(--clay) 0 14px,transparent 14px 22px)}
+.route li{list-style:none;position:relative;padding:8px 0;font-family:"Alata";font-size:24px;color:var(--indigo)}
+.route li::before{content:"";position:absolute;left:-27px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--wheat);border:3px solid var(--indigo)}
+.route li.home{font-size:30px;color:var(--clay)}
+.route li.home::before{background:var(--clay);border-color:var(--clay);width:18px;height:18px;margin-top:-9px;left:-29px}
+.route li small{font-family:"Newsreader";font-style:italic;font-size:17px;color:var(--muted);margin-left:8px}
+/* estimate */
+.est{background:var(--wheat2)}
+form{background:#fbf6ec;border:1px solid var(--line);padding:20px;border-radius:4px;margin-top:8px}
+label{display:block;font-family:"Alata";font-size:17px;margin-bottom:6px;color:var(--indigo)}
+input,textarea{width:100%;font:inherit;font-size:18px;padding:10px 12px;border:1px solid #a99a7c;background:#fff;color:var(--ink);border-radius:3px;margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--clay-l);outline-offset:1px}
+button{font-family:"Alata";font-size:19px;background:var(--indigo);color:#fff;border:0;border-radius:40px;padding:13px 26px;cursor:pointer}
+.plain{margin-top:20px}
+.plain p{margin-top:4px}
+footer{background:var(--ink);color:var(--wheat);padding:30px 0 34px;font-size:17px}
+footer a{color:#fff}
+footer .al{font-size:26px;color:#fff}
+footer .by{margin-top:14px;font-size:14px;opacity:.8;font-family:system-ui,sans-serif}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--clay);color:#fff;text-decoration:none;display:flex;justify-content:center;align-items:center;gap:10px;padding:15px 16px;font-family:"Alata";font-size:18px}
+@media (min-width:800px){
+  body{padding-bottom:0}.callbar{display:none}
+  .cover{grid-template-columns:1.35fr 1fr;align-items:end}
+  .toc ol{grid-template-columns:repeat(4,1fr)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .trades{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .pulls{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+  .pull{border-bottom:0}
+  .route{columns:2}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Josh Short Plumbing &amp; Remodeling. Not live, not public.</div>
+
+<div class="wrap">
+  <header class="mast">
+    <a class="mono" href="#top"><span class="jsp">JSP</span><span class="nm">Josh Short Plumbing<br>&amp; Remodeling</span></a>
+    <a class="tel" href="tel:+15804015157">580-401-5157</a>
+  </header>
+  <div class="issue"><span>Ponca City, Oklahoma</span><span>Not your average plumbing company</span></div>
+
+  <main id="top" class="cover">
+    <div>
+      <h1>Born and raised in Ponca City, fixing its water lines one yard at a time.</h1>
+      <p class="dek">Josh Short and his crew fix water lines, clear drains, swap water heaters and remodel whole bathrooms, from Ponca City out to Red Rock.</p>
+      <div class="cta">
+        <a class="call" href="tel:+15804015157"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 580-401-5157</a>
+        <span class="gr"><b>4.7</b> on Google from 90 reviews</span>
+      </div>
+    </div>
+    <figure class="cover-art">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Illustration: a house with a new water line running to the street">
+        <rect x="0" y="182" width="400" height="78" fill="#a94a26"/>
+        <path d="M0 182 H400" stroke="#e7a07e" stroke-width="3"/>
+        <path d="M70 182 V110 L150 56 L230 110 V182 Z" fill="#f3ead8"/>
+        <path d="M58 116 L150 48 L242 116" fill="none" stroke="#e7a07e" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="132" y="132" width="36" height="50" fill="#342a78"/>
+        <rect x="90" y="124" width="26" height="24" fill="#342a78"/><rect x="186" y="124" width="26" height="24" fill="#342a78"/>
+        <path d="M150 196 V224 H370" fill="none" stroke="#f3ead8" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 0"/>
+        <path d="M150 196 V224 H370" fill="none" stroke="#231b5a" stroke-width="2" stroke-dasharray="4 8"/>
+        <circle cx="300" cy="62" r="26" fill="#e7a07e" opacity=".9"/>
+        <path d="M262 182 C262 150 300 150 300 182" fill="#3b8a5a" opacity=".0"/>
+        <path d="M290 182 v-30 M290 160 l-10 -10 M290 166 l12 -12" stroke="#f3ead8" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <p>Water leaks to drain cameras, septic tanks to storm shelters.</p>
+    </figure>
+  </main>
+
+  <nav class="toc" aria-label="On this page">
+    <ol>
+      <li><span class="n">01</span><a href="#work">The work</a></li>
+      <li><span class="n">02</span><a href="#reviews">What customers say</a></li>
+      <li><span class="n">03</span><a href="#towns">Towns covered</a></li>
+      <li><span class="n">04</span><a href="#estimate">Ask for a quote</a></li>
+    </ol>
+  </nav>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="story">
+      <p class="kicker">01 · The work</p>
+      <h2>Minor annoyances to major remodels, and anything in between</h2>
+      <p class="dropcap">Josh Short Plumbing &amp; Remodeling takes on commercial and residential plumbing, and keeps going past where most plumbers stop. The same crew that clears your sewer line can dig the trench, pour the patio or put in a storm shelter to protect your family.</p>
+      <p>Josh will remodel your bathroom in 10 days, or install a french drain to stop that rain water from causing damage to your home.</p>
+    </div>
+    <div class="trades">
+      <div class="trade"><span class="i">a</span><h3>Plumbing</h3><p>Water leaks, drain cleaning, drain camera, water heaters and septic tanks.</p></div>
+      <div class="trade"><span class="i">b</span><h3>Remodeling</h3><p>Bathroom and kitchen remodels that add value to your home.</p></div>
+      <div class="trade"><span class="i">c</span><h3>General contracting</h3><p>Taking the stress out of your home improvement project.</p></div>
+      <div class="trade"><span class="i">d</span><h3>Excavation</h3><p>Site prep for new construction, trenching and drainage issues.</p></div>
+      <div class="trade"><span class="i">e</span><h3>Concrete</h3><p>Patios, french drains, new construction and storm shelters.</p></div>
+      <div class="trade"><span class="i">f</span><h3>Gas lines</h3><p>Gas line replacement, often alongside a new water heater.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <p class="kicker">02 · What customers say</p>
+    <h2>Letters from the neighbors</h2>
+    <div class="score"><span class="al">4.7</span><p>on Google from 90 reviews</p></div>
+    <div class="pulls">
+      <div class="pull"><blockquote>They talked to me and explained the different options for repairing the broken water line in my front yard.</blockquote><cite>Sharon · Google review</cite></div>
+      <div class="pull"><blockquote>What I like about the employees is they explain what the issue is and what they need to do. I like that they keep me well informed of the arrival time.</blockquote><cite>Cathy · Google review</cite></div>
+      <div class="pull"><blockquote>We appreciate that they were able to get us all taken care of before a nasty storm fully rolled in.</blockquote><cite>Holly · Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="towns">
+  <div class="wrap two">
+    <div>
+      <p class="kicker">03 · Towns covered</p>
+      <h2>Home base on Hunt Road, with eight towns on the route</h2>
+      <p>The shop sits at 4230 Hunt Rd in Ponca City. These are the towns Josh Short Plumbing lists as covered.</p>
+    </div>
+    <ul class="route">
+      <li class="home">Ponca City <small>home base</small></li>
+      <li>Newkirk</li>
+      <li>Blackwell</li>
+      <li>Tonkawa</li>
+      <li>Fairfax</li>
+      <li>Shidler</li>
+      <li>Marland</li>
+      <li>Red Rock</li>
+    </ul>
+  </div>
+</section>
+
+<section id="estimate" class="est">
+  <div class="wrap two">
+    <div>
+      <p class="kicker">04 · Ask for a quote</p>
+      <h2>Tell Josh what's going on</h2>
+      <p>A dripping line, a bathroom you're tired of, a yard that floods. Send a few details and the office will get back to you.</p>
+      <div class="plain">
+        <p><b>Phone:</b> <a href="tel:+15804015157">580-401-5157</a></p>
+        <p><b>Email:</b> <a href="mailto:jshortplumbing@yahoo.com">jshortplumbing@yahoo.com</a></p>
+      </div>
+    </div>
+    <form id="f">
+      <label for="n">Your name</label><input id="n" autocomplete="name" required>
+      <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+      <label for="m">What's going on?</label><textarea id="m" required></textarea>
+      <button type="submit">Send to Josh Short Plumbing</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="al">Josh Short Plumbing &amp; Remodeling</p>
+    <p>4230 Hunt Rd, Ponca City, OK 74604</p>
+    <p><a href="tel:+15804015157">580-401-5157</a> · <a href="mailto:jshortplumbing@yahoo.com">jshortplumbing@yahoo.com</a></p>
+    <p class="by">Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+15804015157"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Josh Short Plumbing</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value.trim(),p=document.getElementById('p').value.trim(),m=document.getElementById('m').value.trim();
+  location.href='mailto:jshortplumbing@yahoo.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

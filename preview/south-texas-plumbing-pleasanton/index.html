@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>South Texas Plumbing Inc | Plumber in Pleasanton, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0b4ea2; --blue-d:#073a7a; --sky:#2bb3ea; --sky-l:#d8f1fc;
+  --dirt:#2e261d; --dirt-2:#43382b; --cream:#f6f1e7; --ink:#1b1712; --muted:#5d5447;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Outfit',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);padding-bottom:72px}
+a{color:inherit}
+.disp{font-family:'League Spartan',sans-serif;letter-spacing:-.01em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.banner{background:#111;color:#eee;font-size:14px;line-height:1.4;text-align:center;padding:9px 16px}
+.banner b{color:#fff}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark svg{flex:none}
+.mark span{font-family:'League Spartan',sans-serif;font-weight:800;font-size:19px;line-height:1.05;color:var(--blue)}
+.top .tel{display:none;font-family:'League Spartan',sans-serif;font-weight:700;font-size:20px;color:var(--blue);text-decoration:none}
+
+/* hero poster */
+.hero{position:relative;overflow:hidden;padding:18px 0 40px}
+.hero .sun{position:absolute;right:-90px;top:-40px;width:300px;height:300px;border-radius:50%;background:var(--sky);opacity:.18;z-index:0}
+.hero .inner{position:relative;z-index:1}
+.hero h1{font-family:'League Spartan',sans-serif;font-weight:900;color:var(--blue);font-size:clamp(46px,13.2vw,112px);line-height:.9;letter-spacing:-.03em;margin:6px 0 18px}
+.hero p.lede{font-size:18px;max-width:34ch;color:var(--muted)}
+.rating{display:flex;align-items:center;gap:10px;margin:22px 0 0;font-weight:600}
+.stars{color:#e8a317;letter-spacing:2px;font-size:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:'League Spartan',sans-serif;font-weight:700;font-size:21px;text-decoration:none;border-radius:4px;padding:16px 22px;min-height:56px}
+.btn-call{background:var(--blue);color:#fff;box-shadow:6px 6px 0 var(--sky)}
+.btn-call:active{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--sky)}
+.btn-ghost{border:2px solid var(--blue);color:var(--blue);font-size:18px}
+.addr{margin-top:22px;font-size:16px;color:var(--muted)}
+
+/* six of eight band */
+.band{background:var(--blue);color:#fff;padding:56px 0;position:relative;overflow:hidden}
+.band .big{font-family:'League Spartan',sans-serif;font-weight:900;font-size:clamp(110px,36vw,260px);line-height:.8;color:var(--sky);letter-spacing:-.05em}
+.band .big small{font-size:.38em;color:#fff;letter-spacing:-.02em;margin-left:.08em}
+.band h2{font-family:'League Spartan',sans-serif;font-weight:800;font-size:clamp(28px,7.4vw,48px);line-height:1.02;margin:22px 0 14px;max-width:18ch}
+.band p{max-width:52ch;color:#dbe8fa}
+.band .grid{display:grid;gap:10px}
+
+/* quotes */
+.quotes{padding-top:60px;padding-bottom:30px}
+.sec-h{font-family:'League Spartan',sans-serif;font-weight:800;color:var(--blue);font-size:clamp(30px,8vw,52px);line-height:1;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:30px}
+blockquote{border-left:6px solid var(--sky);padding:4px 0 4px 20px;margin:0 0 38px}
+blockquote p{font-size:clamp(21px,5.6vw,28px);line-height:1.32;font-weight:500;color:var(--ink)}
+blockquote footer{margin-top:10px;font-size:16px;color:var(--muted)}
+blockquote footer b{color:var(--blue)}
+blockquote:nth-child(odd){margin-left:0}
+@media(min-width:760px){blockquote:nth-of-type(2){margin-left:12%}blockquote:nth-of-type(3){margin-left:24%}}
+
+/* services */
+.svc{background:var(--sky-l);padding:56px 0}
+.svc ol{list-style:none;counter-reset:s;margin-top:24px}
+.svc li{counter-increment:s;display:grid;grid-template-columns:58px 1fr;gap:6px 14px;padding:18px 0;border-top:2px solid var(--blue)}
+.svc li:last-child{border-bottom:2px solid var(--blue)}
+.svc li::before{content:counter(s,decimal-leading-zero);font-family:'League Spartan',sans-serif;font-weight:900;font-size:36px;line-height:1;color:var(--blue);grid-row:span 2}
+.svc li h3{font-family:'League Spartan',sans-serif;font-weight:700;font-size:23px;line-height:1.15;color:var(--blue-d)}
+.svc li p{font-size:16px;color:#3d4a5a}
+.area{margin-top:34px;display:flex;gap:14px;align-items:flex-start}
+.area p{font-size:17px}
+
+/* estimate */
+.est{background:var(--dirt);color:#f3ece0;padding:60px 0}
+.est .sec-h{color:#fff}
+.est .sub{color:#cfc4b2}
+.est-grid{display:grid;gap:34px}
+form{display:grid;gap:14px}
+label{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:14px;border:2px solid #6d604e;background:var(--dirt-2);color:#fff;border-radius:4px}
+input:focus,textarea:focus{outline:3px solid var(--sky);outline-offset:1px;border-color:var(--sky)}
+textarea{min-height:120px;resize:vertical}
+button{font-family:'League Spartan',sans-serif;font-weight:700;font-size:21px;background:var(--sky);color:#082445;border:0;border-radius:4px;padding:16px;min-height:56px;cursor:pointer}
+.direct{display:grid;gap:18px;align-content:start}
+.direct a{display:block;text-decoration:none}
+.direct .k{display:block;font-size:16px;color:#cfc4b2}
+.direct .v{display:block;font-family:'League Spartan',sans-serif;font-weight:700;font-size:clamp(24px,7vw,34px);line-height:1.1;color:#fff;word-break:break-word}
+.direct .v.small{font-size:clamp(19px,5.2vw,24px)}
+
+footer.site{background:#15110c;color:#cdbfa9;padding:34px 0 30px;font-size:16px}
+footer.site .n{font-family:'League Spartan',sans-serif;font-weight:800;color:#fff;font-size:22px}
+footer.site a{color:#fff}
+footer.site .credit{margin-top:18px;font-size:14px;color:#8f826f}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--blue);display:flex;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;color:#fff;text-decoration:none;font-family:'League Spartan',sans-serif;font-weight:700;font-size:20px;padding:16px 10px;min-height:60px}
+
+@media(min-width:760px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .top .tel{display:block}
+  .hero{padding:40px 0 70px}
+  .hero .sun{width:520px;height:520px;right:-120px;top:-120px}
+  .band .grid{grid-template-columns:auto 1fr;align-items:center;gap:50px}
+  .svc ol{columns:2;column-gap:50px}
+  .svc li{break-inside:avoid}
+  .est-grid{grid-template-columns:1.2fr 1fr;gap:60px}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for South Texas Plumbing Inc. Not live, not public.</div>
+
+<header class="wrap top">
+  <a class="mark" href="#">
+    <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="6" fill="#0b4ea2"/><path d="M9 27h11a5 5 0 0 0 5-5V12" stroke="#2bb3ea" stroke-width="5" fill="none" stroke-linecap="square"/><rect x="20" y="8" width="10" height="5" fill="#fff"/><circle cx="12" cy="33" r="2.4" fill="#2bb3ea"/></svg>
+    <span>South Texas<br>Plumbing Inc</span>
+  </a>
+  <a class="tel" href="tel:+18305692178">(830) 569-2178</a>
+</header>
+
+<section class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap inner">
+    <h1>Pleasanton plumbing, explained before it&rsquo;s fixed.</h1>
+    <p class="lede">Water heaters, gas hookups, everyday repairs. You hear what&rsquo;s wrong, what it takes and what your options are, then the work gets done.</p>
+    <div class="cta">
+      <a class="btn btn-call" href="tel:+18305692178">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        Call (830) 569-2178</a>
+      <a class="btn btn-ghost" href="#estimate">Request an estimate</a>
+    </div>
+    <div class="rating"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>4.5 on Google from 66 reviews</span></div>
+    <p class="addr">1215 Encino Dr Ste B, Pleasanton, TX 78064</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid">
+    <div class="big disp">66<small>reviews</small></div>
+    <div>
+      <h2>Read the Google reviews and one thing keeps coming up.</h2>
+      <p>He explained it. The problem, the fix, the options, the fees. Customers keep naming Jamie and how he walks them through the job before and after the work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="quotes wrap">
+  <h2 class="sec-h">In their words</h2>
+  <p class="sub">Straight from 5-star Google reviews.</p>
+  <blockquote>
+    <p>&ldquo;He took the time to explain the problem, offered solutions/ next steps and communicated well. I really appreciate honest companies like South Texas Plumbing.&rdquo;</p>
+    <footer><b>Stephanie</b>, Google review</footer>
+  </blockquote>
+  <blockquote>
+    <p>&ldquo;Helped get us a working heater, removed the old and installed a new one for a pretty reasonable price. Informative, thorough and had everything handled quickly.&rdquo;</p>
+    <footer><b>Donald</b>, Google review</footer>
+  </blockquote>
+  <blockquote>
+    <p>&ldquo;Very professional and precise. Explained everything that needed to be done.&rdquo;</p>
+    <footer><b>laura</b>, Google review</footer>
+  </blockquote>
+</section>
+
+<section class="svc">
+  <div class="wrap">
+    <h2 class="sec-h">What we handle</h2>
+    <ol>
+      <li><h3>Plumbing repairs</h3><p>The everyday problems that can&rsquo;t wait, fixed and checked with you before we leave.</p></li>
+      <li><h3>Tankless water heaters</h3><p>Checked, replaced and installed right, including fixing unsafe past installs.</p></li>
+      <li><h3>Gas stove hookups</h3><p>Gas appliance installs that need a certified plumber.</p></li>
+      <li><h3>Diagnosis with options</h3><p>A clear look at the problem and the choices, with the fees laid out first.</p></li>
+    </ol>
+    <div class="area">
+      <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#0b4ea2"/><circle cx="12" cy="9" r="2.6" fill="#d8f1fc"/></svg>
+      <p><b>Based in Pleasanton, Texas.</b> Our shop is at 1215 Encino Dr, Ste B. Call to check if we cover your address.</p>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2 class="sec-h">Tell us what&rsquo;s going on</h2>
+      <p class="sub">Send a few details and we&rsquo;ll get back to you about an estimate.</p>
+      <form id="estForm">
+        <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required></div>
+        <div><label for="m">What&rsquo;s going on?</label><textarea id="m" name="msg" required></textarea></div>
+        <button type="submit">Send request</button>
+      </form>
+    </div>
+    <div class="direct">
+      <a href="tel:+18305692178"><span class="k">Call</span><span class="v">(830) 569-2178</span></a>
+      <a href="mailto:service@southtexasplumbing.net"><span class="k">Email</span><span class="v small">service@southtexasplumbing.net</span></a>
+      <div><span class="k">Shop</span><span class="v small">1215 Encino Dr Ste B<br>Pleasanton, TX 78064</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="n">South Texas Plumbing Inc</div>
+    <p>1215 Encino Dr Ste B, Pleasanton, TX 78064<br>
+    <a href="tel:+18305692178">(830) 569-2178</a> &middot; <a href="mailto:service@southtexasplumbing.net">service@southtexasplumbing.net</a></p>
+    <p class="credit">Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<nav class="callbar"><a href="tel:+18305692178"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (830) 569-2178</a></nav>
+
+<script>
+document.getElementById('estForm').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target.elements;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat\'s going on:\n'+f.msg.value;
+  location.href='mailto:service@southtexasplumbing.net?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

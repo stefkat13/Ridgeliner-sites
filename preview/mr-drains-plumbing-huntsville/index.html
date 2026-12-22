@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mr. Drains Plumbing · Huntsville, AL · 24/7</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#15101c;--night2:#221a2d;--pink:#ec2b93;--pink-l:#ff8cc6;--blush:#ffe3f1;--white:#fff7fb;--muted:#cbbfd3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--white);font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;padding-bottom:64px}
+a{color:var(--pink-l)}
+.cart{font-family:"Carter One",system-ui,sans-serif;font-weight:400;line-height:1.05}
+.banner{background:var(--blush);color:var(--night);font-size:14px;text-align:center;padding:8px 16px;line-height:1.4}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--white)}
+.brand .cart{font-size:24px;color:var(--pink)}
+.brand small{display:block;font-weight:800;font-size:13px;letter-spacing:.12em;color:var(--muted)}
+.open{display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:15px;color:var(--night);background:var(--pink-l);padding:5px 12px;border-radius:30px;white-space:nowrap}
+.open i{width:9px;height:9px;border-radius:50%;background:var(--night);display:inline-block}
+/* poster hero */
+.poster{position:relative;padding:18px 0 46px;overflow:hidden}
+.poster .clock{position:absolute;right:-90px;top:-30px;width:320px;height:320px;opacity:.16;pointer-events:none}
+.poster h1{font-size:clamp(42px,12.2vw,96px);position:relative}
+.poster h1 em{font-style:normal;color:var(--pink);display:block}
+.poster .sub{font-size:19px;color:var(--muted);max-width:560px;margin-top:16px;position:relative}
+.call{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--pink);color:var(--night);text-decoration:none;font-weight:800;font-size:21px;padding:17px 22px;border-radius:16px;margin-top:24px;max-width:420px;box-shadow:0 8px 0 #9c145e}
+.call:active{transform:translateY(4px);box-shadow:0 4px 0 #9c145e}
+.quote-free{margin-top:14px;font-size:16px;color:var(--muted)}
+/* big numbers */
+.nums{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--pink);border-bottom:2px solid var(--pink)}
+.num{padding:20px 4px 18px}
+.num:nth-child(odd){border-right:1px solid #4a3a57;padding-right:14px}
+.num:nth-child(even){padding-left:16px}
+.num:nth-child(-n+2){border-bottom:1px solid #4a3a57}
+.num .cart{font-size:clamp(46px,13vw,78px);color:var(--pink)}
+.num p{font-size:16px;color:var(--muted);line-height:1.4;margin-top:4px}
+section{padding:50px 0}
+h2{font-family:"Carter One";font-weight:400;font-size:clamp(32px,8.4vw,56px);line-height:1.08;margin-bottom:18px}
+.lede{color:var(--muted);max-width:620px;font-size:18px}
+/* services as a drain pipe line */
+.pipe{margin-top:30px;position:relative;padding-left:44px}
+.pipe::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:12px;border-radius:12px;background:linear-gradient(90deg,#3a2c47,#5a4769,#3a2c47)}
+.pipe li{list-style:none;position:relative;padding:12px 0 12px;font-size:19px;font-weight:600;border-bottom:1px dashed #3d3049}
+.pipe li::before{content:"";position:absolute;left:-36px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;background:var(--night);border:4px solid var(--pink)}
+.pipe li span{display:block;font-weight:400;font-size:16px;color:var(--muted)}
+/* reviews */
+.rev{background:var(--blush);color:var(--night)}
+.rev h2{color:var(--night)}
+.rev .lede{color:#4b3a55}
+.gline{font-weight:800;font-size:20px;margin-bottom:26px}
+.gline .cart{font-size:30px;color:#c2126f;font-weight:400}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:22px 22px 22px 4px;padding:22px;border:2px solid var(--night)}
+.q:nth-child(2){border-radius:22px 22px 4px 22px;background:var(--night);color:var(--white)}
+.q:nth-child(2) cite{color:var(--pink-l)}
+.q blockquote{font-size:18px;line-height:1.55}
+.q cite{display:block;font-style:normal;font-weight:800;margin-top:12px;color:#b0105f;font-size:16px}
+/* area */
+.area-wrap{display:grid;gap:26px;align-items:center}
+.counties svg{width:100%;max-width:440px;height:auto;display:block}
+.facts{margin-top:18px;display:grid;gap:8px}
+.facts p{font-size:17px}
+.facts b{color:var(--pink-l)}
+/* form */
+.est{background:var(--night2)}
+form{margin-top:8px}
+label{display:block;font-weight:800;font-size:16px;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid #4d3d5b;background:var(--night);color:var(--white);border-radius:12px;margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--pink)}
+button{font:inherit;font-weight:800;font-size:19px;background:var(--pink);color:var(--night);border:0;border-radius:14px;padding:14px 24px;cursor:pointer}
+.plain{margin-top:22px;font-size:17px}
+.plain p{margin-top:4px}
+footer{border-top:2px solid var(--pink);padding:28px 0 34px}
+footer .cart{font-size:26px;color:var(--pink)}
+footer p{font-size:16px}
+footer .by{margin-top:14px;font-size:14px;color:var(--muted)}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--pink);color:var(--night);text-decoration:none;display:flex;justify-content:center;align-items:center;gap:10px;padding:15px 16px;font-weight:800;font-size:18px}
+@media (min-width:800px){
+  body{padding-bottom:0}.callbar{display:none}
+  .poster{padding:40px 0 64px}
+  .poster .clock{right:-40px;top:0;width:480px;height:480px}
+  .nums{grid-template-columns:repeat(4,1fr)}
+  .num{border-bottom:0!important;border-right:1px solid #4a3a57;padding:24px 18px!important}
+  .num:last-child{border-right:0}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .area-wrap{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Mr. Drains Plumbing. Not live, not public.</div>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="none" stroke="#ec2b93" stroke-width="3"/><path d="M17 8c3 5 6 7 6 11a6 6 0 0 1-12 0c0-4 3-6 6-11z" fill="#ec2b93"/></svg><span><span class="cart">Mr. Drains</span><small>PLUMBING</small></span></a>
+    <span class="open"><i></i>Open 24 hours</span>
+  </header>
+
+  <main id="top" class="poster">
+    <svg class="clock" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="#ec2b93" stroke-width="10"/><path d="M100 100 V36 M100 100 L146 124" stroke="#ec2b93" stroke-width="10" stroke-linecap="round"/><circle cx="100" cy="100" r="9" fill="#ec2b93"/></svg>
+    <h1 class="cart">Clogged at midnight in Huntsville? <em>Mr. Drains picks up.</em></h1>
+    <p class="sub">Drain unclogging, sewer cleaning and plumbing repair for Huntsville, Madison and the rest of Madison and Limestone Counties, any hour of the day or night.</p>
+    <a class="call" href="tel:+12565418116"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 256-541-8116</a>
+    <p class="quote-free">4.9 on Google from 237 reviews · Free quotes</p>
+  </main>
+
+  <div class="nums">
+    <div class="num"><span class="cart">24/7</span><p>Emergency drain and sewer help</p></div>
+    <div class="num"><span class="cart">4.9</span><p>on Google from 237 reviews</p></div>
+    <div class="num"><span class="cart">2</span><p>Counties covered: Madison and Limestone</p></div>
+    <div class="num"><span class="cart">100%</span><p>Customer satisfaction guarantee</p></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap split">
+    <div>
+      <h2>Slow drain, backed-up main, dead water heater</h2>
+      <p class="lede">Drains and sewers are the specialty, with up-front pricing and clear recommendations before work begins. Licensed and insured, and nobody leaves until the fix is fully tested on site.</p>
+    </div>
+    <ul class="pipe">
+      <li>Drain unclogging<span>From a clogged kitchen sink to a backed-up main line.</span></li>
+      <li>Sewer &amp; sewer line cleaning<span>Routine cleaning or a backed-up main.</span></li>
+      <li>Hydro jetting<span>High-pressure water to scour lines clean.</span></li>
+      <li>Sewer line camera inspection<span>See what's in the line before deciding.</span></li>
+      <li>Leak &amp; pipe repair<span>Including lines split by a hard freeze.</span></li>
+      <li>Water heater repair &amp; replacement<span>Plus add-ons like automatic shut-off valves.</span></li>
+      <li>Toilet repair &amp; replacement</li>
+      <li>Faucet &amp; fixture installation<span>Indoor fixtures and outdoor spigots.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="reviews" class="rev">
+  <div class="wrap">
+    <h2>What Huntsville says after the drain runs again</h2>
+    <p class="gline"><span class="cart">4.9</span> on Google from 237 reviews</p>
+    <div class="quotes">
+      <div class="q"><blockquote>“I read the glowing reviews and saw the 4.9 rating and gave them a call this afternoon.  John was here in just a few hours and did an outstanding job.  He was finished in a little over an hour.”</blockquote><cite>Tonya · Google review</cite></div>
+      <div class="q"><blockquote>“Never caught a vibe of feeling nickeled &amp; dimed. As a matter of fact, he quoted options that catered to my pocket.”</blockquote><cite>Tristan · Google review</cite></div>
+      <div class="q"><blockquote>“They were able to schedule me in a timely manner and give a quote for free (and in my case over the phone which nobody else would do).”</blockquote><cite>Chris · Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap area-wrap">
+    <div>
+      <h2>Huntsville, Madison, and both counties</h2>
+      <p class="lede">From the office in Creekside on Bob Wallace Ave, Mr. Drains covers homes throughout Madison County and Limestone County.</p>
+      <div class="facts">
+        <p><b>Office:</b> 2315 Bob Wallace Ave SW, Bldg 2, Suite H, Huntsville, AL 35805</p>
+        <p><b>Hours:</b> Open 24 hours, 7 days</p>
+      </div>
+    </div>
+    <div class="counties">
+      <svg viewBox="0 0 440 280" role="img" aria-label="Simple map of Limestone and Madison Counties">
+        <path d="M20 30 H190 L200 250 H30 Z" fill="#221a2d" stroke="#8a6d9c" stroke-width="2"/>
+        <path d="M190 30 H420 L410 200 L330 262 H200 Z" fill="#2c1f38" stroke="#ec2b93" stroke-width="2.5"/>
+        <text x="40" y="66" fill="#cbbfd3" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Limestone Co.</text>
+        <text x="300" y="66" fill="#ff8cc6" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Madison Co.</text>
+        <circle cx="236" cy="150" r="8" fill="#fff7fb"/><text x="250" y="156" fill="#fff7fb" font-family="Carter One, sans-serif" font-size="20">Madison</text>
+        <circle cx="304" cy="196" r="22" fill="none" stroke="#ec2b93" stroke-width="2" opacity=".6"/>
+        <circle cx="304" cy="196" r="10" fill="#ec2b93"/><text x="214" y="236" fill="#fff7fb" font-family="Carter One, sans-serif" font-size="24">Huntsville</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="estimate" class="est">
+  <div class="wrap split">
+    <div>
+      <h2>Get a free quote</h2>
+      <p class="lede">Tell John and the team what's happening. For a drain that's backing up right now, skip the form and call.</p>
+      <div class="plain">
+        <p><b>Phone:</b> <a href="tel:+12565418116">256-541-8116</a></p>
+        <p><b>Email:</b> <a href="mailto:mrdrainsplumbing@gmail.com">mrdrainsplumbing@gmail.com</a></p>
+      </div>
+    </div>
+    <form id="f">
+      <label for="n">Your name</label><input id="n" autocomplete="name" required>
+      <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+      <label for="m">What's going on?</label><textarea id="m" required></textarea>
+      <button type="submit">Send my request</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="cart">Mr. Drains Plumbing</p>
+    <p>2315 Bob Wallace Ave SW, Bldg 2, Suite H, Huntsville, AL 35805</p>
+    <p><a href="tel:+12565418116">256-541-8116</a> · <a href="mailto:mrdrainsplumbing@gmail.com">mrdrainsplumbing@gmail.com</a></p>
+    <p class="by">Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+12565418116"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Mr. Drains 24/7 · 256-541-8116</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value.trim(),p=document.getElementById('p').value.trim(),m=document.getElementById('m').value.trim();
+  location.href='mailto:mrdrainsplumbing@gmail.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

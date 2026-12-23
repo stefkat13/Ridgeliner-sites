@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ganske and Sons Plumbing · A Good Plumber for Watauga &amp; DFW</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Khula:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121110;--yel:#ffcc00;--paper:#f3efe4;--grey:#2a2826;--line:#d8d1bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Khula',system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:hidden;padding-bottom:70px}
+a{color:inherit}
+.disp{font-family:'Black Ops One',system-ui,sans-serif;font-weight:400;letter-spacing:.01em}
+.pv{background:#000;color:#cfc9b8;font-size:14px;padding:9px 16px;text-align:center;line-height:1.4}
+.pv b{color:var(--yel)}
+.tape{height:18px;background:repeating-linear-gradient(-45deg,var(--yel) 0 16px,var(--ink) 16px 32px)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* hero */
+.hero{background:var(--ink);color:#f6f1e2;position:relative;overflow:hidden}
+.hero .wrap{padding-top:28px;padding-bottom:40px;position:relative;z-index:1}
+.name{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-weight:700;font-size:16px;color:#bdb6a2}
+.name .disp{color:var(--yel);font-size:22px}
+.hero h1{font-family:'Black Ops One',sans-serif;font-weight:400;font-size:clamp(40px,11.5vw,96px);line-height:.98;margin:26px 0 18px;max-width:11ch}
+.hero p.lede{font-size:18px;max-width:34ch;color:#ddd6c3}
+.callrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--yel);color:var(--ink);font-weight:800;font-size:19px;text-decoration:none;padding:15px 22px;border:3px solid var(--yel)}
+.btn.ghost{background:transparent;color:var(--yel)}
+.rating{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:16px;color:#ddd6c3}
+.stars{display:inline-flex;gap:2px}
+.wrench{position:absolute;right:-60px;bottom:-40px;width:300px;opacity:.09;z-index:0}
+
+/* ticket */
+.ticket{background:var(--paper);padding:48px 0 30px}
+.ticket h2,.area h2,.words h2,.order h2{font-family:'Black Ops One',sans-serif;font-weight:400;font-size:clamp(30px,8vw,52px);line-height:1.02;margin-bottom:14px}
+.ticket .intro{max-width:40ch;margin-bottom:24px}
+.sheet{background:#fffdf6;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:6px 0}
+.sheet .hd{display:flex;justify-content:space-between;gap:10px;padding:10px 18px 12px;border-bottom:2px solid var(--ink);font-weight:700;font-size:15px}
+.jobs{list-style:none;columns:1;padding:8px 18px 14px}
+.jobs li{break-inside:avoid;display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);font-size:18px;font-weight:600}
+.jobs li:last-child{border-bottom:0}
+.box{flex:0 0 22px;height:22px;border:2px solid var(--ink);display:grid;place-items:center;background:var(--yel)}
+@media(min-width:700px){.jobs{columns:3;column-gap:36px}}
+
+.family{background:var(--yel);padding:36px 0}
+.family .wrap{display:grid;gap:18px}
+.family p{font-size:19px;max-width:46ch}
+.family .big{font-family:'Black Ops One',sans-serif;font-size:clamp(28px,7vw,44px);line-height:1.05}
+@media(min-width:800px){.family .wrap{grid-template-columns:1fr 1.2fr;align-items:center}}
+
+/* area */
+.area{background:var(--grey);color:#efe9d8;padding:46px 0}
+.area h2{color:var(--yel)}
+.towns{font-size:clamp(21px,5.4vw,30px);line-height:1.45;font-weight:700;margin-top:12px}
+.towns span{white-space:nowrap}
+.towns i{color:var(--yel);font-style:normal;padding:0 .3em}
+.area .home{margin-top:18px;color:#bdb6a2}
+
+/* reviews */
+.words{padding:50px 0}
+.score{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.score .num{font-family:'Black Ops One',sans-serif;font-size:64px;line-height:1}
+.q{position:relative;padding:22px 0 22px 22px;border-left:6px solid var(--yel);margin-bottom:22px}
+.q blockquote{font-size:20px;line-height:1.45;font-weight:600}
+.q cite{display:block;margin-top:8px;font-style:normal;font-size:16px;color:#5a554b}
+@media(min-width:900px){.qs{display:grid;grid-template-columns:1.3fr 1fr;gap:10px 40px}.qs .q:first-child{grid-row:span 2}.qs .q:first-child blockquote{font-size:26px}}
+
+/* order form */
+.order{background:var(--ink);color:#f3efe4;padding:50px 0 56px}
+.order h2{color:var(--yel)}
+.order .grid{display:grid;gap:28px}
+@media(min-width:850px){.order .grid{grid-template-columns:1.3fr 1fr}}
+form{background:#fffdf6;color:var(--ink);padding:22px;border-top:10px solid var(--yel)}
+label{display:block;font-weight:700;font-size:16px;margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px;border:2px solid var(--ink);background:#fff;border-radius:0}
+textarea{min-height:120px}
+form .btn{margin-top:16px;width:100%;justify-content:center;border-color:var(--ink);cursor:pointer;font-family:inherit}
+.direct p{margin:8px 0;font-size:18px}
+.direct a{color:var(--yel);font-weight:700}
+
+footer{background:#000;color:#9d978a;padding:26px 0 30px;font-size:15px}
+footer .disp{color:var(--yel);font-size:20px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--yel);color:var(--ink);font-weight:800;font-size:18px;text-decoration:none;padding:15px 12px;border-top:3px solid var(--ink)}
+@media(min-width:900px){.callbar{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for Ganske and Sons Plumbing LLC. Not live, not public.</div>
+<div class="tape" aria-hidden="true"></div>
+
+<header class="hero">
+  <svg class="wrench" viewBox="0 0 100 100" aria-hidden="true"><path fill="#ffcc00" d="M70 6a24 24 0 0 0-22 33L8 79a8 8 0 0 0 0 11l2 2a8 8 0 0 0 11 0l40-40A24 24 0 0 0 94 30l-14 14-12-4-4-12L78 14A24 24 0 0 0 70 6z"/></svg>
+  <div class="wrap">
+    <div class="name"><span class="disp">Ganske &amp; Sons</span><span>Plumbing LLC · Watauga, TX</span></div>
+    <h1>A good plumber for Watauga and all of DFW.</h1>
+    <p class="lede">Family owned and operated. Slab leaks, water heaters, gas lines, sewer lines, and the drip under the sink. Emergency 24 hour.</p>
+    <div class="callrow">
+      <a class="btn" href="tel:+18175140899"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(817) 514-0899</a>
+      <a class="btn ghost" href="#estimate">Ask for an estimate</a>
+    </div>
+    <div class="rating">
+      <span class="stars" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffcc00" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffcc00" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffcc00" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffcc00" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffcc00" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg>
+      </span>
+      <span>5.0 from 91 Google reviews</span>
+    </div>
+  </div>
+</header>
+
+<section class="ticket">
+  <div class="wrap">
+    <h2>The work order</h2>
+    <p class="intro">Everything Ganske &amp; Sons takes on, from a dripping faucet to new construction.</p>
+    <div class="sheet">
+      <div class="hd"><span>Ganske &amp; Sons Plumbing</span><span>817-514-0899</span></div>
+      <ul class="jobs">
+        <li><span class="box"></span>Slab leaks</li>
+        <li><span class="box"></span>Water heaters</li>
+        <li><span class="box"></span>Tankless water heaters</li>
+        <li><span class="box"></span>Inline video inspections</li>
+        <li><span class="box"></span>Sewer lines</li>
+        <li><span class="box"></span>Water lines</li>
+        <li><span class="box"></span>Gas lines</li>
+        <li><span class="box"></span>Faucets</li>
+        <li><span class="box"></span>Showers &amp; bathtubs</li>
+        <li><span class="box"></span>Commodes</li>
+        <li><span class="box"></span>Bar sinks &amp; mop sinks</li>
+        <li><span class="box"></span>Remodels &amp; additions</li>
+        <li><span class="box"></span>New construction</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="family">
+  <div class="wrap">
+    <div class="big">Scott, and the sons in the name.</div>
+    <p>Scott is a 3rd generation plumber, and the three Ganske sons are very active in the company. When you call, you get the family.</p>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <h2>Where the truck goes</h2>
+    <p class="towns">
+      <span>Fort Worth</span><i>/</i> <span>Arlington</span><i>/</i> <span>Keller</span><i>/</i> <span>Watauga</span><i>/</i> <span>Hurst</span><i>/</i> <span>Euless</span><i>/</i> <span>Bedford</span><i>/</i> <span>North Richland Hills</span><i>/</i> <span>Richland Hills</span><i>/</i> <span>Haltom City</span><i>/</i> <span>Coppell</span><i>/</i> <span>Colleyville</span><i>/</i> <span>Southlake</span><i>/</i> <span>Westlake</span><i>/</i> <span>Roanoke</span><i>/</i> <span>Grapevine</span><i>/</i> <span>Trophy Club</span><i>/</i> <span>Lewisville</span>
+    </p>
+    <p class="home">Home base: Watauga, TX 76148. Not on the list? Call and ask.</p>
+  </div>
+</section>
+
+<section class="words">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <div class="score">
+      <span class="num">5.0</span>
+      <span>91 reviews on Google<br>Every one of these is a 5-star Google review.</span>
+    </div>
+    <div class="qs">
+      <div class="q"><blockquote>“They texted immediately and got me on their schedule the next day. The two brothers fixed my issue quick, easy and affordably.”</blockquote><cite>Leigh L., Google review</cite></div>
+      <div class="q"><blockquote>“So thankful Sam could come fix my water heater that was leaking after hours. Very informative, helpful and had the best attitude even late at night.”</blockquote><cite>Brandi W., Google review</cite></div>
+      <div class="q"><blockquote>“A+ company! Ganske and Sons has been incredibly easy to work with every time I have contacted them.”</blockquote><cite>Raymond G., Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="estimate">
+  <div class="wrap">
+    <h2>Fill out a work order</h2>
+    <div class="grid">
+      <form id="f">
+        <label for="n">Your name</label><input id="n" autocomplete="name" required>
+        <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+        <label for="m">What's going on?</label><textarea id="m" placeholder="Water heater leaking, slab leak, low pressure, which town you're in..."></textarea>
+        <button class="btn" type="submit">Send estimate request</button>
+      </form>
+      <div class="direct">
+        <p>Rather talk it through? Call the shop.</p>
+        <p><a href="tel:+18175140899">(817) 514-0899</a></p>
+        <p>Emergency 24 hour.</p>
+        <p>Watauga, TX 76148</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="disp">Ganske &amp; Sons Plumbing LLC</div>
+    <p>“A Good Plumber” · <a href="tel:+18175140899">(817) 514-0899</a> · Watauga, TX</p>
+    <p>Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+18175140899"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Ganske &amp; Sons · (817) 514-0899</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:agoodplumber@ganskeplumbing.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

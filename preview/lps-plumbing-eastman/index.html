@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LPS Plumbing Middle Georgia · Eastman, GA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Afacad:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1f3b4d;--ink:#0e1a22;--sage:#4e9271;--mint:#dbe9df;--paper:#f6f2e7;--rule:#c9c1aa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Afacad',system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:hidden;padding-bottom:70px}
+a{color:inherit}
+.serif{font-family:'Hedvig Letters Serif',Georgia,serif;font-weight:400}
+.pv{background:var(--ink);color:#c8d3d9;font-size:15px;padding:9px 16px;text-align:center;line-height:1.4}
+.pv b{color:#9fd3b6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+.mast{border-bottom:3px double var(--navy);padding:20px 0 14px;text-align:center}
+.mast .t{font-family:'Hedvig Letters Serif',serif;font-size:clamp(28px,8vw,46px);line-height:1.05;color:var(--navy)}
+.mast .sub{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;font-size:16px;color:#4c6271;margin-top:8px;border-top:1px solid var(--rule);padding-top:8px}
+
+.lead{padding:28px 0 40px}
+.lead h1{font-family:'Hedvig Letters Serif',serif;font-weight:400;font-size:clamp(36px,10vw,74px);line-height:1.04;color:var(--navy);letter-spacing:-.01em}
+.lead .dek{font-size:20px;margin:16px 0 22px;max-width:36ch;color:#33454f}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sage);color:#fff;font-weight:600;font-size:19px;text-decoration:none;padding:14px 22px;border-radius:6px}
+.btn.alt{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.rate{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:17px}
+.pipe{display:block;width:100%;height:40px;margin-top:30px}
+
+/* columns */
+.cols{display:grid;gap:34px;padding:10px 0 46px}
+@media(min-width:860px){.cols{grid-template-columns:1.25fr 1fr;gap:48px}.cols>div+div{border-left:1px solid var(--rule);padding-left:40px}}
+h2{font-family:'Hedvig Letters Serif',serif;font-weight:400;font-size:clamp(28px,7vw,42px);line-height:1.1;color:var(--navy);margin-bottom:12px}
+.svcs{list-style:none;margin-top:8px}
+.svcs li{padding:10px 0;border-bottom:1px solid var(--rule);display:flex;gap:12px;align-items:baseline;font-size:19px}
+.svcs li::before{content:"";flex:0 0 10px;height:10px;background:var(--sage);border-radius:50%;transform:translateY(-2px)}
+.note{font-size:17px;color:#4c6271;margin-top:14px}
+
+.hours{width:100%;border-collapse:collapse;font-size:18px;margin-top:6px}
+.hours td{padding:7px 0;border-bottom:1px dotted var(--rule)}
+.hours td:last-child{text-align:right}
+.where{margin-top:26px}
+.where p{margin:6px 0}
+
+/* holiday post */
+.post{background:var(--navy);color:#eef1ec;padding:44px 0}
+.post .wrap{max-width:820px}
+.post h2{color:#fff}
+.post p{font-size:19px}
+.post .from{margin-top:12px;color:#9fd3b6;font-size:16px}
+
+/* letters */
+.letters{padding:50px 0}
+.letters .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:22px}
+.letter{padding:20px 0;border-top:1px solid var(--rule)}
+.letter blockquote{font-family:'Hedvig Letters Serif',serif;font-size:clamp(21px,5.4vw,28px);line-height:1.35;color:var(--ink)}
+.letter cite{display:block;margin-top:8px;font-style:normal;color:var(--sage);font-weight:600;font-size:17px}
+@media(min-width:860px){.letterset{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px}.letter{border-top:3px solid var(--navy)}}
+
+/* estimate */
+.est{background:var(--mint);padding:50px 0 56px;border-top:3px double var(--navy)}
+.est .grid{display:grid;gap:30px}
+@media(min-width:850px){.est .grid{grid-template-columns:1.3fr 1fr}}
+form{background:#fff;padding:22px;border:1px solid var(--rule);border-radius:6px}
+label{display:block;font-weight:600;font-size:17px;margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #9fb1ba;border-radius:4px;background:#fdfcf8}
+textarea{min-height:120px}
+form .btn{margin-top:16px;width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit}
+.side p{margin:8px 0}
+.side a{color:var(--navy);font-weight:700}
+
+footer{background:var(--ink);color:#a7b4bb;padding:26px 0 30px;font-size:16px}
+footer .serif{color:#fff;font-size:22px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--sage);color:#fff;font-weight:700;font-size:19px;text-decoration:none;padding:15px 12px}
+@media(min-width:900px){.callbar{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for LPS Plumbing Middle Georgia. Not live, not public.</div>
+
+<div class="wrap">
+  <div class="mast">
+    <div class="t">LPS Plumbing</div>
+    <div class="sub"><span>Middle Georgia</span><span>·</span><span>5121 3rd Ave, Eastman</span><span>·</span><a href="tel:+14782201777">(478) 220-1777</a></div>
+  </div>
+
+  <section class="lead">
+    <h1>From 3rd Avenue in Eastman to the rest of Dodge County.</h1>
+    <p class="dek">Leaks, sewer lines, gas lines and stopped-up drains, handled by Derek, Josh and the LPS crew.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:+14782201777"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (478) 220-1777</a>
+      <a class="btn alt" href="#estimate">Request an estimate</a>
+    </div>
+    <div class="rate">
+      <svg width="104" height="20" viewBox="0 0 104 20" aria-hidden="true"><g fill="#4e9271"><path d="M10 1l2.5 5.8h6.2l-5 3.8 1.8 6.1L10 13.2 4.5 16.7l1.8-6.1-5-3.8h6.2z"/><path transform="translate(21)" d="M10 1l2.5 5.8h6.2l-5 3.8 1.8 6.1L10 13.2 4.5 16.7l1.8-6.1-5-3.8h6.2z"/><path transform="translate(42)" d="M10 1l2.5 5.8h6.2l-5 3.8 1.8 6.1L10 13.2 4.5 16.7l1.8-6.1-5-3.8h6.2z"/><path transform="translate(63)" d="M10 1l2.5 5.8h6.2l-5 3.8 1.8 6.1L10 13.2 4.5 16.7l1.8-6.1-5-3.8h6.2z"/></g><defs><clipPath id="c"><rect x="84" y="0" width="16" height="20"/></clipPath></defs><path transform="translate(84)" fill="#c9c1aa" d="M10 1l2.5 5.8h6.2l-5 3.8 1.8 6.1L10 13.2 4.5 16.7l1.8-6.1-5-3.8h6.2z"/><path clip-path="url(#c)" transform="translate(84)" fill="#4e9271" d="M10 1l2.5 5.8h6.2l-5 3.8 1.8 6.1L10 13.2 4.5 16.7l1.8-6.1-5-3.8h6.2z"/></svg>
+      <span><b>4.8</b> from 66 Google reviews</span>
+    </div>
+    <svg class="pipe" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 20 H150 Q165 20 165 8 V4 M165 4 H235 M235 4 V8 Q235 20 250 20 H400" fill="none" stroke="#1f3b4d" stroke-width="4"/>
+      <rect x="146" y="14" width="10" height="12" fill="#4e9271"/><rect x="244" y="14" width="10" height="12" fill="#4e9271"/>
+    </svg>
+  </section>
+
+  <div class="cols">
+    <div>
+      <h2>What LPS takes care of</h2>
+      <ul class="svcs">
+        <li>Sewer line scoping</li>
+        <li>Drain unclogging</li>
+        <li>Gas line installations</li>
+        <li>Toilet installations</li>
+        <li>Cast-iron pipe replacement</li>
+        <li>PVC upgrades</li>
+        <li>Tight crawlspace work</li>
+        <li>Routine plumbing tasks and complex upgrades</li>
+      </ul>
+      <p class="note">Serving Dodge County and the surrounding area of Middle Georgia, for homes and businesses.</p>
+    </div>
+    <div>
+      <h2>Shop hours</h2>
+      <table class="hours">
+        <tr><td>Monday – Friday</td><td>8:00 AM – 6:00 PM</td></tr>
+        <tr><td>Saturday</td><td>Closed</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <div class="where">
+        <p><b>LPS Plumbing Middle Georgia</b></p>
+        <p>5121 3rd Ave<br>Eastman, GA 31023</p>
+        <p><a href="tel:+14782201777">(478) 220-1777</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="post">
+  <div class="wrap">
+    <h2>Hosting this holiday season?</h2>
+    <p>“Getting ready for the holidays means more guests and extra pressure on your plumbing.” LPS offers a holiday plumbing check: detailed inspections and quick fixes that help prevent surprises while family is in town.</p>
+    <p class="from">From the owner, December 2026</p>
+  </div>
+</section>
+
+<section class="letters">
+  <div class="wrap">
+    <div class="top"><h2>Word around Eastman</h2><span>Quoted from 5-star Google reviews</span></div>
+    <div class="letterset">
+      <div class="letter"><blockquote>“Called Derek at LPS Plumbing and he was here in a hour. He located the problem in minutes.”</blockquote><cite>John D., Google review</cite></div>
+      <div class="letter"><blockquote>“Josh was great! He came out to address sewer problems we had and he explained the issues and cost before hand.”</blockquote><cite>Marilyn P., Google review</cite></div>
+      <div class="letter"><blockquote>“Family-owned, reasonable and FAST! We’ve used them for both our home and business.”</blockquote><cite>Ellery A., Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <h2>Ask LPS for an estimate</h2>
+    <div class="grid">
+      <form id="f">
+        <label for="n">Your name</label><input id="n" autocomplete="name" required>
+        <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+        <label for="m">What's going on?</label><textarea id="m" placeholder="Slow drain, sewer smell, water under the house, new gas line..."></textarea>
+        <button class="btn" type="submit">Send estimate request</button>
+      </form>
+      <div class="side">
+        <p>Or call the office:</p>
+        <p><a href="tel:+14782201777">(478) 220-1777</a></p>
+        <p>Monday to Friday, 8 AM to 6 PM.</p>
+        <p>5121 3rd Ave, Eastman, GA 31023</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="serif">LPS Plumbing Middle Georgia</div>
+    <p><a href="tel:+14782201777">(478) 220-1777</a> · 5121 3rd Ave, Eastman, GA 31023</p>
+    <p>Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+14782201777"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call LPS Plumbing · (478) 220-1777</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:office@yournewplumber.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

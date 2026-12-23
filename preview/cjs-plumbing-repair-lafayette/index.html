@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CJ's Plumbing Repair · Lafayette, LA · Open 24 hours</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Inline+Display:wght@600;800&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#00222a;--deep:#00333d;--teal:#005a6f;--sea:#08899f;--glow:#4cbac7;--foam:#d9f2f4;--sand:#f4ead8;--amber:#f2b441;--txt:#e6f3f4;--dim:#9cc3c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--txt);font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif;font-size:17px;line-height:1.6;padding-bottom:72px;overflow-x:hidden}
+a{color:inherit}
+.disp{font-family:"Big Shoulders Inline Display",Impact,sans-serif;font-weight:800;line-height:.92}
+.banner{background:var(--sand);color:#1d2a2c;font-size:14px;text-align:center;padding:8px 14px;line-height:1.35}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+header.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px;max-width:1040px;margin:0 auto}
+.brand{font-family:"Big Shoulders Inline Display";font-weight:800;font-size:30px;color:var(--glow);line-height:1}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--foam);white-space:nowrap}
+.dot{width:10px;height:10px;border-radius:50%;background:#5be37d;box-shadow:0 0 0 4px rgba(91,227,125,.18)}
+
+.hero{position:relative;padding:18px 0 40px;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.clock{position:absolute;right:-120px;top:-10px;width:340px;height:340px;opacity:.9;z-index:0}
+.hero h1{font-size:64px;color:var(--foam);max-width:9ch;text-shadow:0 0 24px rgba(76,186,199,.35)}
+.hero .then{display:block;color:var(--amber);font-size:44px;margin-top:10px}
+.hero p{margin-top:20px;font-size:19px;max-width:32ch;color:var(--txt)}
+.callbig{display:flex;flex-direction:column;margin-top:26px;background:var(--amber);color:#1b1406;text-decoration:none;padding:14px 20px;border-radius:2px;max-width:360px}
+.callbig small{font-size:15px;font-weight:600}
+.callbig span{font-family:"Big Shoulders Inline Display";font-weight:800;font-size:44px;line-height:1}
+.alt{display:inline-block;margin-top:14px;color:var(--glow);font-weight:600;text-underline-offset:4px}
+
+.score{border-top:1px solid rgba(76,186,199,.3);border-bottom:1px solid rgba(76,186,199,.3);background:var(--deep)}
+.score .wrap{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding-top:22px;padding-bottom:22px}
+.score .n{font-size:84px;color:var(--glow)}
+.score .stars{color:var(--amber);font-size:20px;letter-spacing:3px}
+.score p{font-size:16px;color:var(--dim);line-height:1.4}
+
+section{padding:58px 0}
+h2{font-family:"Big Shoulders Inline Display";font-weight:800;font-size:50px;line-height:.95;color:var(--foam)}
+.sub{margin-top:12px;color:var(--dim);max-width:46ch}
+
+/* menu board services */
+.board{margin-top:30px;display:grid;gap:0 40px}
+.board div{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid rgba(76,186,199,.25)}
+.board b{font-weight:700;font-size:19px;color:var(--foam);white-space:nowrap}
+.board .lead{flex:1;border-bottom:2px dotted rgba(76,186,199,.45);transform:translateY(-5px);min-width:16px}
+.board em{font-style:normal;color:var(--dim);font-size:16px;text-align:right}
+.extras{margin-top:26px;display:grid;gap:10px;font-size:17px}
+.extras p{padding-left:22px;position:relative}
+.extras p:before{content:"";position:absolute;left:0;top:10px;width:10px;height:10px;background:var(--amber);transform:rotate(45deg)}
+
+/* reviews: night-shift log */
+.log{background:var(--sand);color:#1d2a2c}
+.log h2{color:var(--teal)}
+.log .sub{color:#4c5c5f}
+.entry{margin-top:34px;display:grid;grid-template-columns:70px 1fr;gap:14px}
+.entry .t{font-family:"Big Shoulders Inline Display";font-weight:800;color:var(--sea);font-size:22px;line-height:1.1;border-top:3px solid var(--sea);padding-top:6px}
+.entry blockquote{font-size:20px;line-height:1.45}
+.entry cite{display:block;margin-top:8px;font-style:normal;font-size:15px;color:#4c5c5f}
+.log .more{margin-top:34px;font-size:16px;color:#4c5c5f}
+
+/* area */
+.towns{margin-top:24px;display:flex;flex-wrap:wrap;gap:6px 0;font-size:19px}
+.towns span{white-space:nowrap}
+.towns span:after{content:"·";color:var(--glow);padding:0 12px}
+.towns span:last-child:after{content:""}
+.towns .hq{color:var(--amber);font-weight:700}
+.addr{margin-top:26px;color:var(--dim)}
+
+/* estimate */
+.est{background:var(--deep)}
+form{margin-top:24px;display:grid;gap:6px;max-width:560px}
+label{font-weight:600;font-size:16px;margin-top:10px;color:var(--foam)}
+input,textarea{font:inherit;font-size:17px;padding:12px 14px;border:1px solid var(--glow);border-radius:2px;background:var(--night);color:var(--txt);width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--amber);outline-offset:1px}
+.send{margin-top:16px;background:var(--glow);color:var(--night);font:inherit;font-weight:700;font-size:19px;padding:14px 20px;border:0;border-radius:2px;cursor:pointer}
+.direct{margin-top:26px}
+.direct a{color:var(--amber);font-weight:700}
+
+footer{padding:28px 0;color:var(--dim);font-size:15px}
+footer b{color:var(--foam)}
+
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:20;box-shadow:0 -4px 16px rgba(0,0,0,.4)}
+.bar a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:16px 8px;font-size:17px}
+.bar .c{background:var(--amber);color:#1b1406;flex:1.4}
+.bar .e{background:var(--teal);color:#fff}
+
+@media(min-width:800px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hero{padding:50px 0 80px}
+  .hero h1{font-size:120px}
+  .hero .then{font-size:72px}
+  .clock{right:20px;top:20px;width:460px;height:460px}
+  .board{grid-template-columns:1fr 1fr}
+  .entries{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .entry{grid-template-columns:1fr;gap:10px}
+  h2{font-size:72px}
+  section{padding:84px 0}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for CJ's Plumbing Repair. Not live, not public.</div>
+
+<header class="top">
+  <div class="brand">CJ's Plumbing Repair</div>
+  <div class="open"><span class="dot"></span>Open 24 hours</div>
+</header>
+
+<div class="hero">
+  <svg class="clock" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="92" fill="none" stroke="#005a6f" stroke-width="2"/>
+    <circle cx="100" cy="100" r="80" fill="none" stroke="#08899f" stroke-width="10" stroke-dasharray="3 17.94" opacity=".7"/>
+    <circle cx="100" cy="100" r="62" fill="none" stroke="#4cbac7" stroke-width="1.5" opacity=".5"/>
+    <line x1="100" y1="100" x2="100" y2="48" stroke="#4cbac7" stroke-width="4" stroke-linecap="round" transform="rotate(45 100 100)"/>
+    <line x1="100" y1="100" x2="100" y2="30" stroke="#f2b441" stroke-width="2.5" stroke-linecap="round" transform="rotate(-80 100 100)"/>
+    <circle cx="100" cy="100" r="5" fill="#f2b441"/>
+  </svg>
+  <div class="wrap">
+    <h1 class="disp">3 a.m. in Lafayette. <span class="then">The pipe let go.</span></h1>
+    <p>CJ's answers the phone at that hour, and at every other one. Residential and commercial plumbing, Mon through Sun.</p>
+    <a class="callbig" href="tel:+13372349769"><small>Tap to call, day or night</small><span>(337) 234-9769</span></a>
+    <a class="alt" href="#estimate">Not urgent? Request an estimate</a>
+  </div>
+</div>
+
+<div class="score">
+  <div class="wrap">
+    <div class="n disp">4.8</div>
+    <div>
+      <div class="stars" aria-label="4.8 out of 5 stars">★★★★★</div>
+      <p>558 Google reviews<br>101 Arabian Dr, Lafayette</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What CJ's handles</h2>
+    <p class="sub">Working with Lafayette property owners since 1994, from a clogged drain to a whole kitchen.</p>
+    <div class="board">
+      <div><b>Sewer cleaning</b><span class="lead"></span><em>jetting &amp; repair</em></div>
+      <div><b>Sewer camera</b><span class="lead"></span><em>inspections</em></div>
+      <div><b>Water heaters</b><span class="lead"></span><em>incl. tankless</em></div>
+      <div><b>Gas plumbing</b><span class="lead"></span><em>lines &amp; hookups</em></div>
+      <div><b>Drains &amp; toilets</b><span class="lead"></span><em>cleaning, repair</em></div>
+      <div><b>Leaks</b><span class="lead"></span><em>detection</em></div>
+      <div><b>Fixtures</b><span class="lead"></span><em>faucets, disposals</em></div>
+      <div><b>Backflow</b><span class="lead"></span><em>inspections</em></div>
+      <div><b>Remodels</b><span class="lead"></span><em>kitchens &amp; baths</em></div>
+      <div><b>Commercial</b><span class="lead"></span><em>buildings</em></div>
+    </div>
+    <div class="extras">
+      <p>24/7 emergency service</p>
+      <p>Senior and veteran discounts</p>
+      <p>Residential and commercial plumbers</p>
+    </div>
+  </div>
+</section>
+
+<section class="log">
+  <div class="wrap">
+    <h2>Calls that came in</h2>
+    <p class="sub">From CJ's Google reviews, word for word.</p>
+    <div class="entries">
+      <div class="entry"><div class="t">Sunday morning</div><div><blockquote>Luke came to our home quickly, even with it being Sunday morning, and did an excellent job!!</blockquote><cite>Teri B. · 5-star Google review</cite></div></div>
+      <div class="entry"><div class="t">The crew</div><div><blockquote>The crew they sent out was fantastic! The young men were extremely professional, polite and respectful of my home.</blockquote><cite>catina w. · 5-star Google review</cite></div></div>
+      <div class="entry"><div class="t">The plan</div><div><blockquote>These 2 men were professional and courteous. They had a job scope with a plan of attack and did their job extremely well.</blockquote><cite>Joey L. · 5-star Google review</cite></div></div>
+    </div>
+    <p class="more">4.8 stars across 558 Google reviews.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Acadiana, covered</h2>
+    <p class="sub">Based in Lafayette and serving the towns around it.</p>
+    <div class="towns">
+      <span class="hq">Lafayette</span><span>Carencro</span><span>Scott</span><span>Youngsville</span><span>Broussard</span><span>Maurice</span><span>Duson</span><span>Rayne</span><span>Crowley</span><span>New Iberia</span><span>Breaux Bridge</span><span>Arnaudville</span><span>Sunset</span><span>Opelousas</span>
+    </div>
+    <p class="addr">101 Arabian Dr, Lafayette, LA 70507 · Open 24 hours, Mon to Sun</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <h2>Send CJ's the details</h2>
+    <p class="sub">This opens an email to CJ's with your details filled in. For an emergency, call <a href="tel:+13372349769" style="color:var(--amber)">(337) 234-9769</a>.</p>
+    <form id="f">
+      <label for="n">Your name</label><input id="n" autocomplete="name" required>
+      <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+      <label for="m">What's going on?</label><textarea id="m" placeholder="Backed-up drain, no hot water, a leak in the wall..."></textarea>
+      <button class="send" type="submit">Send estimate request</button>
+    </form>
+    <p class="direct">Phone: <a href="tel:+13372349769">(337) 234-9769</a><br>Email: <a href="mailto:cjplumbingrepair@yahoo.com">cjplumbingrepair@yahoo.com</a></p>
+  </div>
+</section>
+
+<footer><div class="wrap"><b>CJ's Plumbing Repair</b> · 101 Arabian Dr, Lafayette, LA 70507 · (337) 234-9769</div></footer>
+
+<nav class="bar"><a class="c" href="tel:+13372349769">Call 24/7</a><a class="e" href="#estimate">Estimate</a></nav>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:cjplumbingrepair@yahoo.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

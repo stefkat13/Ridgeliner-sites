@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>9th Island Plumbing · Las Vegas, open 24 hours</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#23102e;--plum:#3a1847;--coral:#ff6b4a;--sun:#ffb347;--sand:#f7ead3;--teal:#17a3a0;--deep:#0d5f62}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Readex Pro',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--night);background:var(--sand);overflow-x:hidden;padding-bottom:70px}
+a{color:inherit}
+.cc{font-family:'Climate Crisis',system-ui,sans-serif;font-weight:400}
+.pv{background:#120818;color:#d8c8dd;font-size:14px;padding:9px 16px;text-align:center;line-height:1.4}
+.pv b{color:var(--sun)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+.hero{background:linear-gradient(180deg,var(--night) 0%,var(--plum) 55%,#7a2b4f 82%,var(--coral) 100%);color:var(--sand);position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:26px;padding-bottom:170px}
+.brand{font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.brand .open{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:#ffd9a0}
+.dot{width:10px;height:10px;border-radius:50%;background:#5df2a8;box-shadow:0 0 0 4px rgba(93,242,168,.2)}
+.hero h1{font-family:'Climate Crisis',sans-serif;font-weight:400;font-size:clamp(34px,10vw,84px);line-height:1.02;margin:34px 0 18px;max-width:12ch}
+.hero .lede{font-size:18px;max-width:34ch;color:#f1dcd0;font-weight:300}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:var(--night);font-weight:700;font-size:18px;text-decoration:none;padding:14px 22px;border-radius:999px}
+.btn.line{background:transparent;color:var(--sand);box-shadow:inset 0 0 0 2px rgba(247,234,211,.6)}
+.scape{position:absolute;left:0;right:0;bottom:0;width:100%;height:190px;z-index:1}
+
+.proof{background:var(--teal);color:#fff;padding:22px 0}
+.proof .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:baseline}
+.proof .n{font-family:'Climate Crisis',sans-serif;font-size:40px;line-height:1}
+.proof span{font-size:17px}
+
+/* clock section */
+.clock{padding:54px 0 40px}
+.clock .wrap{display:grid;gap:26px;align-items:center}
+@media(min-width:820px){.clock .wrap{grid-template-columns:300px 1fr}}
+.clock svg{width:min(260px,70vw);height:auto;display:block;margin:0 auto}
+h2{font-family:'Climate Crisis',sans-serif;font-weight:400;font-size:clamp(26px,7vw,46px);line-height:1.08;margin-bottom:14px}
+.clock p{font-size:18px;max-width:44ch}
+
+/* services */
+.svc{background:var(--night);color:var(--sand);padding:54px 0}
+.svc h2{color:var(--sun)}
+.svc ol{list-style:none;counter-reset:s;margin-top:22px;border-top:1px solid rgba(247,234,211,.2)}
+.svc li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:4px 12px;padding:18px 0;border-bottom:1px solid rgba(247,234,211,.2)}
+.svc li::before{content:counter(s,decimal-leading-zero);font-family:'Climate Crisis',sans-serif;color:var(--coral);font-size:26px;line-height:1.1;grid-row:span 2}
+.svc li b{font-size:20px;font-weight:600}
+.svc li span{color:#cdb9c9;font-size:16px}
+@media(min-width:820px){.svc ol{columns:2;column-gap:50px}.svc li{break-inside:avoid}}
+
+/* reviews */
+.talk{padding:56px 0;background:var(--sand)}
+.talk .head{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:28px}
+.stars{display:inline-flex;gap:3px}
+.rv{margin:0 0 30px;padding-left:0}
+.rv blockquote{font-size:clamp(20px,5.2vw,28px);line-height:1.38;font-weight:500}
+.rv cite{display:block;font-style:normal;margin-top:8px;color:var(--deep);font-weight:600;font-size:16px}
+.rv:nth-child(2){padding-left:9%;}
+.rv:nth-child(2) blockquote{color:var(--deep)}
+.rv:nth-child(3){padding-left:18%}
+@media(max-width:500px){.rv:nth-child(2){padding-left:6%}.rv:nth-child(3){padding-left:12%}}
+
+/* area */
+.area{background:var(--coral);color:var(--night);padding:46px 0}
+.area p{font-size:19px;max-width:48ch}
+.area .addr{font-weight:600;margin-top:12px}
+
+/* estimate */
+.est{background:linear-gradient(180deg,var(--plum),var(--night));color:var(--sand);padding:56px 0 60px}
+.est h2{color:var(--sun)}
+.est .grid{display:grid;gap:30px}
+@media(min-width:850px){.est .grid{grid-template-columns:1.3fr 1fr}}
+form{background:var(--sand);color:var(--night);padding:22px;border-radius:22px}
+label{display:block;font-weight:600;font-size:16px;margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:2px solid #d6c2a6;border-radius:12px;background:#fff}
+textarea{min-height:120px}
+form .btn{margin-top:16px;width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit;background:var(--coral);color:#fff}
+.side p{margin:8px 0;font-size:18px}
+.side a{color:var(--sun);font-weight:700}
+
+footer{background:#120818;color:#a891a6;padding:26px 0 30px;font-size:15px}
+footer .cc{color:var(--sand);font-size:20px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--sun);color:var(--night);font-weight:700;font-size:18px;text-decoration:none;padding:15px 12px}
+@media(min-width:900px){.callbar{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for 9th Island Plumbing. Not live, not public.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span>9th Island Plumbing</span><span class="open"><span class="dot"></span>Open 24 hours</span></div>
+    <h1>Leaks don't keep Vegas hours. Neither do we.</h1>
+    <p class="lede">Family-owned plumbers in Las Vegas for water heaters, softeners, gas piping, leak detection and every blocked pipe in between.</p>
+    <div class="actions">
+      <a class="btn" href="tel:+17252025256"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(725) 202-5256</a>
+      <a class="btn line" href="#estimate">Get an estimate</a>
+    </div>
+  </div>
+  <svg class="scape" viewBox="0 0 400 190" preserveAspectRatio="none" aria-hidden="true">
+    <circle cx="300" cy="120" r="62" fill="#ffb347" opacity=".95"/>
+    <path d="M0 120 L40 92 L70 108 L110 70 L150 104 L190 84 L230 112 L270 96 L320 120 L360 88 L400 110 L400 190 L0 190Z" fill="#3a1847"/>
+    <path d="M0 150 Q50 135 100 150 T200 150 T300 150 T400 150 L400 190 L0 190Z" fill="#17a3a0"/>
+    <path d="M0 168 Q50 155 100 168 T200 168 T300 168 T400 168 L400 190 L0 190Z" fill="#0d5f62"/>
+  </svg>
+</header>
+
+<div class="proof">
+  <div class="wrap">
+    <span class="n">5.0</span>
+    <span class="stars" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffe0a3" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffe0a3" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffe0a3" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffe0a3" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg><svg width="18" height="18" viewBox="0 0 24 24"><path fill="#ffe0a3" d="M12 2l3 7h7l-5.6 4.3 2.1 7.2L12 16.3 5.5 20.5l2.1-7.2L2 9h7z"/></svg></span>
+    <span>across 797 Google reviews</span>
+  </div>
+</div>
+
+<section class="clock">
+  <div class="wrap">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="92" fill="#23102e"/>
+      <circle cx="100" cy="100" r="78" fill="none" stroke="#ff6b4a" stroke-width="10" stroke-dasharray="4 16.4"/>
+      <circle cx="100" cy="100" r="62" fill="none" stroke="#17a3a0" stroke-width="12"/>
+      <line x1="100" y1="100" x2="100" y2="52" stroke="#f7ead3" stroke-width="6" stroke-linecap="round"/>
+      <line x1="100" y1="100" x2="138" y2="116" stroke="#ffb347" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="100" cy="100" r="7" fill="#ff6b4a"/>
+      <text x="100" y="150" text-anchor="middle" font-family="Climate Crisis, sans-serif" font-size="18" fill="#f7ead3">24</text>
+    </svg>
+    <div>
+      <h2>Day or night, one call.</h2>
+      <p>9th Island Plumbing is open 24 hours. Call the number any time, day or night, and tell them what's going on.</p>
+    </div>
+  </div>
+</section>
+
+<section class="svc">
+  <div class="wrap">
+    <h2>What they fix &amp; install</h2>
+    <ol>
+      <li><b>Water heaters</b><span>Replacement and installation, plus tankless water heater flushes.</span></li>
+      <li><b>Water treatment</b><span>Water softeners and whole-home water treatment.</span></li>
+      <li><b>Gas piping</b><span>Installation and replacement when old lines are past repair.</span></li>
+      <li><b>Leak detection</b><span>Finding the leak before it finds your ceiling.</span></li>
+      <li><b>Plumbing repairs</b><span>Blocked pipes, broken plumbing, shutoff valves, pressure regulators.</span></li>
+      <li><b>Installation &amp; replacement</b><span>New fixtures and plumbing put in right, no corners cut.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="talk">
+  <div class="wrap">
+    <div class="head"><h2>Mahalo, Las Vegas</h2><span>Straight from 5-star Google reviews.</span></div>
+    <div class="rv"><blockquote>“Emailed for help and response was within the hour on a Friday night! Thank you Will for giving me a next day appointment.”</blockquote><cite>tamar h., Google review</cite></div>
+    <div class="rv"><blockquote>“He arrived early, and without hesitation, immediately put on shoe covers to protect our home. What an awesome gesture!”</blockquote><cite>Marge P., Google review</cite></div>
+    <div class="rv"><blockquote>“Some work was routine maintenance, other more on an emergency basis. In either case they were there for me each and every time.”</blockquote><cite>Darin L., Google review</cite></div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <h2>Right here in Las Vegas</h2>
+    <p>Serving homes across Las Vegas from the shop on Englewood Ave.</p>
+    <p class="addr">4807 Englewood Ave, Las Vegas, NV 89139</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <h2>Tell them what's going on</h2>
+    <div class="grid">
+      <form id="f">
+        <label for="n">Your name</label><input id="n" autocomplete="name" required>
+        <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+        <label for="m">What's going on?</label><textarea id="m" placeholder="Water heater out, softener install, leak somewhere in the wall..."></textarea>
+        <button class="btn" type="submit">Send estimate request</button>
+      </form>
+      <div class="side">
+        <p>Faster by phone, any hour:</p>
+        <p><a href="tel:+17252025256">(725) 202-5256</a></p>
+        <p>Open 24 hours.</p>
+        <p>4807 Englewood Ave<br>Las Vegas, NV 89139</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cc">9th Island Plumbing</div>
+    <p><a href="tel:+17252025256">(725) 202-5256</a> · Las Vegas, NV · Open 24 hours</p>
+    <p>Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+17252025256"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 9th Island · (725) 202-5256</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:info@9thislandplumbing.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

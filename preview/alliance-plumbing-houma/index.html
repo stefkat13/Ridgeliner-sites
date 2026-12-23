@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Alliance Plumbing LLC · Residential &amp; Commercial Plumbing · Houma, LA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:opsz,wght@6..96,400;6..96,600;6..96,800&family=Sarala:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bayou:#1c2e1a;--deep:#2b4228;--moss:#426e3c;--leaf:#74af6c;--mist:#bad7b6;--cream:#f2efe4;--brass:#c9a44c;--ink:#1a1b1a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Sarala,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);padding-bottom:74px;overflow-x:hidden}
+a{color:inherit}
+.banner{background:var(--ink);color:var(--mist);font-size:14px;text-align:center;padding:8px 14px;line-height:1.35}
+.banner b{color:#fff}
+.disp{font-family:"Bodoni Moda SC",Didot,serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+/* hero */
+.hero{background:var(--bayou);color:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:26px;padding-bottom:150px}
+.mark{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid rgba(186,215,182,.3);padding-bottom:14px}
+.mark .nm{font-family:"Bodoni Moda SC",serif;font-weight:600;font-size:21px;letter-spacing:.5px;line-height:1.1}
+.mark .nm small{display:block;font-family:Sarala;font-size:14px;letter-spacing:0;color:var(--mist);font-weight:400}
+.mark a{font-weight:700;color:var(--brass);text-decoration:none;white-space:nowrap;font-size:16px}
+.hero h1{font-family:"Bodoni Moda SC",serif;font-weight:400;font-size:clamp(44px,12vw,92px);line-height:.98;margin-top:34px;letter-spacing:-.5px}
+.hero h1 span{display:block;font-weight:800;color:var(--mist)}
+.lede{font-size:18px;max-width:34em;margin-top:20px;color:#dfe8dc}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.call{display:inline-flex;align-items:center;gap:10px;background:var(--brass);color:var(--bayou);font-weight:700;font-size:20px;padding:14px 22px;text-decoration:none;border-radius:40px}
+.call svg{width:20px;height:20px}
+.ghost{color:var(--cream);font-size:17px;text-underline-offset:5px}
+.water{position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;z-index:1}
+
+/* rating */
+.score{background:var(--cream);padding:34px 0 10px}
+.score .wrap{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;align-items:center}
+.score .big{font-family:"Bodoni Moda SC",serif;font-size:100px;line-height:.85;color:var(--moss);grid-row:span 2}
+.stars{color:var(--brass);font-size:26px;letter-spacing:4px}
+.score p{font-size:17px;line-height:1.35}
+
+/* services: pipe run */
+.svc{padding:40px 0 30px}
+h2{font-family:"Bodoni Moda SC",serif;font-weight:600;font-size:clamp(32px,8vw,52px);line-height:1.05;color:var(--deep)}
+.svc .intro{margin-top:10px;max-width:34em}
+.run{margin-top:28px;position:relative;padding-left:44px}
+.run:before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:10px;background:linear-gradient(90deg,var(--moss),var(--leaf) 45%,var(--moss));border-radius:5px}
+.run li{list-style:none;position:relative;padding:0 0 26px}
+.run li:before{content:"";position:absolute;left:-39px;top:4px;width:20px;height:26px;background:var(--brass);border:3px solid var(--deep);border-radius:4px}
+.run h3{font-family:"Bodoni Moda SC",serif;font-weight:600;font-size:28px;line-height:1.1;color:var(--bayou)}
+.run p{margin-top:4px;color:#3a463a}
+.both{display:flex;gap:0;margin-top:8px;border:2px solid var(--deep);max-width:520px}
+.both div{flex:1;min-width:0;padding:14px 12px}
+.both div+div{background:var(--deep);color:var(--cream)}
+.both b{font-family:"Bodoni Moda SC",serif;font-size:clamp(18px,5vw,24px);display:block;line-height:1.1}
+
+/* reviews */
+.rev{background:var(--deep);color:var(--cream);padding:46px 0 40px;position:relative}
+.rev h2{color:var(--mist)}
+.q{margin-top:30px;border-top:1px solid rgba(186,215,182,.35);padding-top:22px}
+.q blockquote{font-family:"Bodoni Moda SC",serif;font-size:clamp(23px,5.6vw,32px);line-height:1.28}
+.q blockquote:before{content:"\201C";color:var(--brass);margin-right:2px}
+.q blockquote:after{content:"\201D";color:var(--brass)}
+.q cite{display:block;font-style:normal;margin-top:10px;color:var(--mist);font-size:16px}
+.q:nth-child(odd) blockquote{padding-left:clamp(0px,6vw,80px)}
+
+/* area */
+.area{padding:44px 0 20px}
+.area p{margin-top:12px;max-width:36em}
+.area .phone{font-family:"Bodoni Moda SC",serif;font-size:clamp(34px,10vw,60px);color:var(--moss);text-decoration:none;display:inline-block;margin-top:12px;line-height:1}
+
+/* form */
+.est{padding:30px 0 56px}
+.est .box{background:#fff;border:2px solid var(--deep);padding:26px 20px;box-shadow:10px 10px 0 var(--mist);max-width:620px}
+label{display:block;font-weight:700;margin-top:14px;font-size:16px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1.5px solid #9aa898;background:var(--cream);margin-top:4px;border-radius:2px}
+textarea{min-height:110px;resize:vertical}
+button{margin-top:18px;background:var(--moss);color:#fff;font:inherit;font-weight:700;font-size:18px;border:0;padding:14px 22px;border-radius:40px;cursor:pointer;width:100%}
+.est small{display:block;margin-top:12px;font-size:16px;color:#3a463a}
+
+footer{background:var(--bayou);color:var(--mist);padding:28px 0 30px;font-size:16px}
+footer .disp{font-size:24px;color:var(--cream)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--brass);color:var(--bayou);text-align:center;font-weight:700;font-size:19px;padding:15px 10px;text-decoration:none;box-shadow:0 -4px 14px rgba(0,0,0,.25)}
+@media(min-width:800px){
+ .bar{display:none}body{padding-bottom:0}
+ .svc .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+ .q{display:grid;grid-template-columns:3fr 1fr;gap:30px}.q:nth-child(odd) blockquote{padding-left:0}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Alliance Plumbing LLC. Not live, not public.</div>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="mark">
+   <div class="nm">Alliance Plumbing LLC<small>Commercial / Residential Plumbing</small></div>
+   <a href="tel:+19857721340">(985) 772-1340</a>
+  </div>
+  <h1>Houma’s pipes,<span>in local hands.</span></h1>
+  <p class="lede">Local people, great service. Plumbing for homes and businesses around Houma, from installations and repairs to sewer cleaning and on-site audits.</p>
+  <div class="acts">
+   <a class="call" href="tel:+19857721340"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (985) 772-1340</a>
+   <a class="ghost" href="#estimate">Request an estimate</a>
+  </div>
+ </div>
+ <svg class="water" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 40 Q50 22 100 40 T200 40 T300 40 T400 40 V150 H0Z" fill="#2b4228"/>
+  <path d="M0 70 Q50 52 100 70 T200 70 T300 70 T400 70 V150 H0Z" fill="#426e3c"/>
+  <path d="M0 100 Q50 84 100 100 T200 100 T300 100 T400 100 V150 H0Z" fill="#74af6c" opacity=".75"/>
+  <path d="M0 126 Q50 112 100 126 T200 126 T300 126 T400 126 V150 H0Z" fill="#f2efe4"/>
+ </svg>
+</header>
+
+<section class="score">
+ <div class="wrap">
+  <div class="big">5.0</div>
+  <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+  <p>Rated 5.0 on Google across <b>99 reviews</b>.</p>
+ </div>
+</section>
+
+<section class="svc">
+ <div class="wrap">
+  <div>
+   <h2>What the crew handles</h2>
+   <p class="intro">The work Alliance lists on its own site, for both sides of the street:</p>
+   <div class="both"><div><b>Residential</b>houses &amp; remodels</div><div><b>Commercial</b>properties &amp; projects</div></div>
+  </div>
+  <ul class="run">
+   <li><h3>Installations</h3><p>New construction and new fixtures, set and connected.</p></li>
+   <li><h3>Repairs</h3><p>Leaks, busted water heaters, drains that won't drain.</p></li>
+   <li><h3>Sewer cleaning</h3><p>Clearing the lines that carry everything away.</p></li>
+   <li><h3>On-site audits</h3><p>A look at the system before small trouble turns big.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="rev">
+ <div class="wrap">
+  <h2>In their own words</h2>
+  <div>
+   <div class="q"><blockquote>They stepped in and quickly identified a major leak that multiple vendors were unable to locate, and resolved the issue in an incredibly efficient and professional manner.</blockquote><cite>Natasha L. · Google review, 5 stars</cite></div>
+   <div class="q"><blockquote>They were professional, on time, and fixed the issue quickly. Excellent customer service!</blockquote><cite>Aylin I. · Google review, 5 stars</cite></div>
+   <div class="q"><blockquote>His crew even cleaned up everything to make it seem as if they wasnt even there.</blockquote><cite>Ashleigh R. · Google review, 5 stars</cite></div>
+  </div>
+ </div>
+</section>
+
+<section class="area">
+ <div class="wrap">
+  <h2>Around Houma, home or business</h2>
+  <p>Alliance Plumbing works residential and commercial jobs in the Houma area. Not sure if you're in range? One call settles it.</p>
+  <a class="phone" href="tel:+19857721340">(985) 772-1340</a>
+ </div>
+</section>
+
+<section class="est" id="estimate">
+ <div class="wrap">
+  <div class="box">
+   <h2>Ask for an estimate</h2>
+   <form id="f">
+    <label for="n">Your name</label><input id="n" required autocomplete="name">
+    <label for="p">Phone</label><input id="p" type="tel" required autocomplete="tel">
+    <label for="m">What's going on?</label><textarea id="m" required placeholder="Leak under the sink, slow drain, new fixture..."></textarea>
+    <button type="submit">Send to Alliance Plumbing</button>
+   </form>
+   <small>Opens your email app addressed to Alliance. In a hurry? Call <a href="tel:+19857721340">(985) 772-1340</a>.</small>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="disp">Alliance Plumbing LLC</div>
+  <p>Commercial / Residential Plumbing · Houma area<br><a href="tel:+19857721340">(985) 772-1340</a></p>
+ </div>
+</footer>
+
+<a class="bar" href="tel:+19857721340">Call Alliance · (985) 772-1340</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:cullenbourg@allianceplumbingllc.org?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

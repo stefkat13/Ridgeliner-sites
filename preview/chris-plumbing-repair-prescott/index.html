@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chris' Plumbing &amp; Repair · Prescott &amp; Prescott Valley</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@600;800&family=Pridi:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#1f3d3a;--teal:#2c5a71;--granite:#f1e4d3;--dell:#d9b896;--rust:#b4532a;--ink:#22201d;--sky:#e6eef0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Pridi',Georgia,serif;font-weight:400;font-size:17px;line-height:1.65;color:var(--ink);background:var(--granite);overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:'Abhaya Libre',Georgia,serif;font-weight:800;line-height:1.02}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.pv{background:var(--pine);color:#e9efe9;font-size:14px;text-align:center;padding:8px 14px;line-height:1.4}
+
+/* hero */
+.hero{background:linear-gradient(#f6d9b8 0%,#f1e4d3 70%);position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;flex-wrap:wrap}
+.mark{font-family:'Abhaya Libre',serif;font-weight:800;font-size:26px;color:var(--pine);line-height:1}
+.mark span{display:block;font-family:'Pridi',serif;font-weight:300;font-size:15px;color:#5b5145;margin-top:3px}
+.tcall{font-weight:600;text-decoration:none;color:var(--teal);border-bottom:2px solid var(--rust)}
+.hero h1{font-size:clamp(46px,12.5vw,104px);color:var(--pine);margin:24px 0 16px;max-width:12ch}
+.hero .lede{font-size:19px;max-width:36ch;color:#3f3a33}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 0;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rust);color:#fff;text-decoration:none;font-family:'Pridi',serif;font-weight:600;font-size:19px;padding:13px 22px;border-radius:40px;border:0;cursor:pointer}
+.link{font-weight:600;color:var(--pine)}
+.ridge{display:block;width:100%;height:auto;margin-top:34px}
+
+/* letter */
+.letter{background:var(--pine);color:#e8e3d6;padding:56px 0}
+.letter .grid{display:grid;gap:30px}
+.letter h2{font-size:clamp(38px,9vw,64px);color:#f6d9b8}
+.letter p{margin-top:14px;max-width:54ch}
+.promises{list-style:none;margin-top:8px}
+.promises li{padding:14px 0 14px 40px;border-bottom:1px solid rgba(246,217,184,.25);position:relative;font-size:18px}
+.promises li::before{content:"";position:absolute;left:0;top:22px;width:24px;height:12px;border-left:3px solid #f6d9b8;border-bottom:3px solid #f6d9b8;transform:rotate(-45deg)}
+
+/* rating */
+.rate{padding:56px 0 20px;display:grid;gap:10px;align-items:end}
+.rate .big{font-size:clamp(110px,30vw,200px);color:var(--teal);line-height:.8}
+.rate .stars{color:var(--rust);font-size:28px;letter-spacing:4px}
+.rate p{font-size:19px}
+
+/* reviews */
+.quotes{padding:10px 0 60px}
+.quote{display:grid;grid-template-columns:1fr;gap:6px;padding:28px 0;border-top:2px solid var(--dell)}
+.quote blockquote{font-family:'Abhaya Libre',serif;font-weight:600;font-size:clamp(24px,5.6vw,34px);line-height:1.25;color:var(--pine)}
+.quote cite{font-style:normal;color:#6a5e50;font-size:16px}
+@media(min-width:780px){.quote{grid-template-columns:200px 1fr;gap:30px}.quote cite{order:-1;padding-top:8px}}
+
+/* services */
+.svc{background:var(--sky);padding:58px 0}
+.svc h2{font-size:clamp(38px,9vw,64px);color:var(--teal)}
+.svc .intro{max-width:56ch;margin-top:10px}
+.cols{columns:2 150px;column-gap:30px;margin-top:26px;list-style:none}
+.cols li{break-inside:avoid;padding:9px 0;border-bottom:1px dotted #8fa6ad;font-size:18px}
+.wh{margin-top:34px;background:#fff;border-left:6px solid var(--rust);padding:20px 22px;max-width:640px}
+.wh h3{font-size:30px;color:var(--pine)}
+.wh p{margin-top:8px}
+
+/* towns */
+.towns{padding:58px 0}
+.towns h2{font-size:clamp(38px,9vw,64px);color:var(--pine)}
+.towns p{max-width:54ch;margin-top:10px}
+.route{width:100%;max-width:620px;margin-top:22px}
+
+/* estimate */
+.est{background:var(--teal);color:#eef3f3;padding:58px 0}
+.est h2{font-size:clamp(38px,9vw,64px);color:#fff}
+.est .grid{display:grid;gap:30px;margin-top:20px}
+form{background:var(--granite);color:var(--ink);padding:22px;border-radius:6px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:12px;border:1px solid #b9a78f;border-radius:4px;background:#fffaf3;color:var(--ink)}
+textarea{min-height:120px}
+form .btn{margin-top:18px;width:100%;justify-content:center}
+.direct p{margin:6px 0}
+.direct .ph{font-family:'Abhaya Libre',serif;font-weight:800;font-size:44px;color:#f6d9b8;text-decoration:none;line-height:1.1}
+
+footer{background:var(--ink);color:#c9bfae;padding:34px 0 110px;font-size:15px}
+footer .serif{font-size:28px;color:#f6d9b8}
+footer p{margin-top:6px}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--rust);color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:15px 10px;box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+@media(min-width:780px){
+  .callbar{display:none}
+  footer{padding-bottom:34px}
+  .letter .grid,.est .grid{grid-template-columns:1.1fr 1fr;align-items:start}
+  .rate{grid-template-columns:auto 1fr;gap:30px}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by <b>Ridgeliner Sites</b> for Chris' Plumbing &amp; Repair. Not live, not public.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="mark">Chris' Plumbing &amp; Repair<span>A family serving families</span></div>
+      <a class="tcall" href="tel:+19286426863">(928) 642-6863</a>
+    </div>
+    <h1>The Quad City plumber who shows up when he says he will.</h1>
+    <p class="lede">Chris and his family have been fixing leaks, heaters and drains in Prescott and Prescott Valley since 2004. Honesty and integrity, boot covers on.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:+19286426863"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Chris</a>
+      <a class="link" href="#estimate">or ask for an estimate</a>
+    </div>
+  </div>
+  <svg class="ridge" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 150 L90 120 L150 135 L230 70 L270 88 L320 40 L360 60 L420 95 L520 110 L600 80 L680 100 L760 60 L820 75 L900 115 L1000 95 L1100 120 L1200 105 L1200 220 L0 220Z" fill="#2c5a71" opacity=".55"/>
+    <path d="M0 180 C80 160 140 150 200 165 C260 180 300 140 350 138 C390 136 400 160 450 158 C520 156 560 128 620 132 C700 138 740 170 820 166 C900 162 960 140 1040 150 C1110 158 1160 172 1200 168 L1200 220 L0 220Z" fill="#1f3d3a"/>
+    <g fill="#1f3d3a"><path d="M300 150 l14 -46 l14 46z"/><path d="M322 150 l10 -32 l10 32z"/><path d="M880 166 l16 -52 l16 52z"/><path d="M905 166 l11 -36 l11 36z"/></g>
+  </svg>
+</header>
+
+<main>
+<section class="letter">
+  <div class="wrap grid">
+    <div>
+      <h2>Small business, built on honesty and integrity.</h2>
+      <p>Chris' Plumbing &amp; Repair is a local, family-run shop serving residential customers throughout Yavapai County. From stopped-up toilets to sewer cleaning, water heater repair to water filtration, the job gets worked until it's done right.</p>
+    </div>
+    <ul class="promises">
+      <li>We strive to answer every call.</li>
+      <li>We show up when we say we will.</li>
+      <li>We wear boot covers to protect your home.</li>
+      <li>We work hard to earn your business.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap rate">
+  <div class="serif big">4.9</div>
+  <div>
+    <div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+    <p>from 200 Google reviews across the Quad Cities.</p>
+  </div>
+</section>
+
+<section class="wrap quotes">
+  <figure class="quote">
+    <blockquote>“Chris plumbing saved our bacon. FAST and thorough service, as we needed our BIG leak repaired ASAP.”</blockquote>
+    <cite>Patty V.<br>Google review, 5 stars</cite>
+  </figure>
+  <figure class="quote">
+    <blockquote>“He uses Bradford White high altitude top of the line water heaters and does the work himself… unlike many who come give you a bid and then send someone else out to do the work.”</blockquote>
+    <cite>Donna T.<br>Google review, 5 stars</cite>
+  </figure>
+  <figure class="quote">
+    <blockquote>“This man does quality work and I recommend him to anyone needing plumbing services!”</blockquote>
+    <cite>Marc W.<br>Google review, 5 stars · cabin in Prescott</cite>
+  </figure>
+</section>
+
+<section class="svc">
+  <div class="wrap">
+    <h2>What Chris fixes.</h2>
+    <p class="intro">All your residential plumbing needs, from a drippy hose spigot to the main sewer line.</p>
+    <ul class="cols">
+      <li>Water heaters</li>
+      <li>Main sewer cleanout</li>
+      <li>Leak detection</li>
+      <li>Camera inspection</li>
+      <li>Faucet repair</li>
+      <li>Toilet repair</li>
+      <li>Water meter leaks</li>
+      <li>Garbage disposals</li>
+      <li>Kitchen drain cleaning</li>
+      <li>Shower drain cleaning</li>
+      <li>Water purifiers</li>
+      <li>Water softeners</li>
+    </ul>
+    <div class="wh">
+      <h3>No hot water?</h3>
+      <p>Chris' Plumbing offers emergency water heater service, so your household has hot water again as quickly as possible, in many cases the same day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap towns">
+  <h2>Up and down the Quad Cities.</h2>
+  <p>Serving Prescott, Prescott Valley, Chino Valley, Dewey-Humboldt and the surrounding areas.</p>
+  <svg class="route" viewBox="0 0 600 230" role="img" aria-label="Prescott, Prescott Valley, Chino Valley and Dewey-Humboldt">
+    <path d="M110 50 C150 110 120 160 170 180 C260 215 330 120 420 130 C480 136 520 170 540 190" fill="none" stroke="#b4532a" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g font-family="Abhaya Libre" font-weight="800" fill="#1f3d3a">
+      <circle cx="110" cy="50" r="9" fill="#2c5a71"/><text x="130" y="44" font-size="26">Chino Valley</text>
+      <circle cx="170" cy="180" r="12" fill="#b4532a"/><text x="40" y="222" font-size="30">Prescott</text>
+      <circle cx="420" cy="130" r="12" fill="#b4532a"/><text x="330" y="105" font-size="30">Prescott Valley</text>
+      <circle cx="540" cy="190" r="9" fill="#2c5a71"/><text x="370" y="225" font-size="24">Dewey-Humboldt</text>
+    </g>
+  </svg>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <h2>Send Chris a note.</h2>
+    <div class="grid">
+      <form id="f">
+        <label for="n">Your name</label><input id="n" autocomplete="name" required>
+        <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+        <label for="m">What's going on?</label><textarea id="m" placeholder="Leaking faucet, no hot water, slow drain... tell us where and when it started."></textarea>
+        <button class="btn" type="submit">Send estimate request</button>
+      </form>
+      <div class="direct">
+        <p>Or call and talk to Chris directly:</p>
+        <a class="ph" href="tel:+19286426863">(928) 642-6863</a>
+        <p>Email: <a href="mailto:info@chrisplumbingrepair.com">info@chrisplumbingrepair.com</a></p>
+        <p>Opens at 8 AM.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="serif">Chris' Plumbing &amp; Repair</div>
+    <p><a href="tel:+19286426863">(928) 642-6863</a> · <a href="mailto:info@chrisplumbingrepair.com">info@chrisplumbingrepair.com</a></p>
+    <p>Prescott · Prescott Valley · Chino Valley · Dewey-Humboldt, AZ</p>
+    <p>Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+19286426863"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Chris · (928) 642-6863</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:info@chrisplumbingrepair.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

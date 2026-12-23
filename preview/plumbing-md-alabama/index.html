@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Plumbing M.D. · Family-owned plumbing · Birmingham Metro, Hayden &amp; Cullman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@400;600;700&family=Martel+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f0e8;--card:#fbf9f4;--ink:#1d1b1a;--taupe:#81756c;--stone:#c1bab5;--cocoa:#37322e;--rx:#9b2f22;--rule:#d9d1c6;--blue:#2d4b5e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Martel Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;background:var(--paper);color:var(--ink);padding-bottom:74px;overflow-x:hidden}
+a{color:inherit}
+.banner{background:var(--cocoa);color:#eee6dc;font-size:14px;text-align:center;padding:8px 14px;line-height:1.35}
+.h{font-family:"Mozilla Headline",Georgia,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+
+/* letterhead */
+.lh{padding:22px 0 14px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.lh .name{font-family:"Mozilla Headline",sans-serif;font-weight:700;font-size:34px;line-height:.95;letter-spacing:-.5px}
+.lh .name small{display:block;font-family:"Martel Sans";font-weight:400;font-size:14px;letter-spacing:0;color:var(--taupe);margin-top:6px;line-height:1.3}
+.lh a{font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;color:var(--rx)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;color:var(--cocoa);padding:8px 0;border-bottom:1px solid var(--ink)}
+.meta span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--rx);margin-right:7px;vertical-align:middle;border-radius:50%}
+
+/* hero pad */
+.hero{padding:28px 0 36px;position:relative}
+.rx{font-family:"Mozilla Headline",sans-serif;font-weight:700;color:var(--rx);font-size:88px;line-height:.8;display:block}
+.hero h1{font-family:"Mozilla Headline",sans-serif;font-weight:600;font-size:clamp(40px,11vw,76px);line-height:1;letter-spacing:-1px;margin-top:10px;max-width:11em}
+.hero p{margin-top:16px;max-width:33em;font-size:18px;color:var(--cocoa)}
+.sig{margin-top:6px;font-size:16px;color:var(--taupe)}
+.call{display:flex;align-items:center;gap:14px;margin-top:24px;background:var(--ink);color:var(--paper);text-decoration:none;padding:14px 18px;max-width:430px;border-left:10px solid var(--rx)}
+.call svg{width:30px;height:30px;flex:none}
+.call span{display:block;font-size:15px;color:var(--stone);line-height:1.2}
+.call b{font-family:"Mozilla Headline",sans-serif;font-size:32px;font-weight:600;line-height:1.1}
+.open{display:inline-block;margin-top:14px;font-size:16px;border:1.5px solid var(--ink);padding:4px 12px;border-radius:30px}
+.open:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#3d8a4f;margin-right:8px;box-shadow:0 0 0 3px rgba(61,138,79,.2)}
+
+/* vitals */
+.vitals{background:var(--cocoa);color:var(--paper);padding:26px 0;position:relative;overflow:hidden}
+.vitals .wrap{display:flex;align-items:center;gap:20px;position:relative;z-index:1}
+.vitals .n{font-family:"Mozilla Headline",sans-serif;font-size:84px;font-weight:700;line-height:.85}
+.vitals .st{color:#e0b679;font-size:24px;letter-spacing:3px}
+.vitals p{font-size:17px;line-height:1.35}
+.ekg{position:absolute;left:0;right:0;top:50%;width:100%;height:80px;transform:translateY(-50%);opacity:.18;z-index:0}
+
+/* chart */
+.chart{padding:44px 0 30px}
+h2{font-family:"Mozilla Headline",sans-serif;font-weight:700;font-size:clamp(34px,9vw,54px);line-height:1;letter-spacing:-.6px}
+.chart .intro{margin-top:10px;max-width:34em;color:var(--cocoa)}
+.dx{margin-top:24px;background:var(--card);border:1.5px solid var(--ink)}
+.dx .row{display:grid;grid-template-columns:1fr;border-top:1px solid var(--rule);padding:16px 16px 18px}
+.dx .row:first-child{border-top:0}
+.dx .sym{font-size:16px;color:var(--taupe)}
+.dx .sym i{font-style:normal;font-weight:700;color:var(--rx)}
+.dx h3{font-family:"Mozilla Headline",sans-serif;font-weight:600;font-size:26px;line-height:1.15;margin-top:2px}
+.dx p{font-size:16.5px;color:var(--cocoa);margin-top:4px}
+
+/* notes */
+.notes{padding:40px 0 30px}
+.note{margin-top:22px;background:var(--card);padding:20px 18px 18px 22px;border-left:4px solid var(--blue);position:relative}
+.note blockquote{font-family:"Mozilla Headline",sans-serif;font-weight:400;font-size:clamp(21px,5.4vw,27px);line-height:1.3}
+.note cite{display:block;font-style:normal;margin-top:10px;font-size:16px;color:var(--taupe)}
+.note cite b{color:#b98a3e;letter-spacing:2px;font-weight:400}
+.note:nth-of-type(2){margin-left:6%}
+
+/* area */
+.area{padding:30px 0 40px}
+.towns{display:flex;flex-direction:column;margin-top:18px;border-top:3px solid var(--ink)}
+.towns div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid var(--ink);padding:12px 0}
+.towns b{font-family:"Mozilla Headline",sans-serif;font-weight:600;font-size:clamp(28px,8vw,44px);line-height:1}
+.towns span{color:var(--taupe);font-size:15px;text-align:right}
+
+/* form */
+.est{background:var(--ink);color:var(--paper);padding:44px 0 54px}
+.est p.lead{margin-top:10px;max-width:32em;color:var(--stone)}
+form{margin-top:22px;background:var(--paper);color:var(--ink);padding:22px 18px;max-width:620px;border-top:10px solid var(--rx)}
+label{display:block;font-weight:700;font-size:16px;margin-top:14px}
+label:first-child{margin-top:0}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:0;border-bottom:2px solid var(--taupe);background:var(--card);margin-top:4px}
+textarea{min-height:110px;resize:vertical}
+button{margin-top:18px;width:100%;background:var(--rx);color:#fff;font-family:"Mozilla Headline",sans-serif;font-weight:600;font-size:21px;border:0;padding:14px;cursor:pointer}
+.est small{display:block;margin-top:12px;font-size:16px;color:var(--stone)}
+
+footer{padding:28px 0 32px;font-size:16px;color:var(--cocoa)}
+footer .h{font-size:28px;font-weight:700;color:var(--ink)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--rx);color:#fff;text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:15px 10px;box-shadow:0 -4px 14px rgba(0,0,0,.25)}
+@media(min-width:800px){
+ .bar{display:none}body{padding-bottom:0}
+ .hero .wrap{display:grid;grid-template-columns:110px 1fr;gap:20px}.rx{font-size:140px}
+ .dx .row{grid-template-columns:240px 1fr;gap:24px}
+}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Plumbing M.D. Not live, not public.</div>
+
+<div class="wrap">
+ <header class="lh">
+  <div class="name">Plumbing M.D.<small>Owner: Devon Hatcher</small></div>
+  <a href="tel:+12053537790">(205) 353-7790</a>
+ </header>
+ <div class="meta"><span>Family owned</span><span>Licensed &amp; insured</span><span>Birmingham Metro · Hayden · Cullman</span></div>
+</div>
+
+<section class="hero">
+ <div class="wrap">
+  <span class="rx" aria-hidden="true">℞</span>
+  <div>
+   <h1>When your plumbing needs a check-up, call the M.D.</h1>
+   <p>Drips, backups, cold showers and dream bathrooms, from Birmingham up through Hayden and Cullman. Devon Hatcher's goal is simple: the best service for a reasonable price.</p>
+   <a class="call" href="tel:+12053537790"><svg viewBox="0 0 24 24" fill="#e0b679" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><div><span>Tap to call Plumbing M.D.</span><b>(205) 353-7790</b></div></a>
+   <span class="open">Open 24 hours</span>
+  </div>
+ </div>
+</section>
+
+<section class="vitals">
+ <svg class="ekg" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 H120 L135 40 L145 10 L158 70 L170 25 L180 40 H260 L272 40 L282 12 L294 68 L305 30 L314 40 H400" fill="none" stroke="#f4f0e8" stroke-width="3"/></svg>
+ <div class="wrap">
+  <div class="n">5.0</div>
+  <div><div class="st" aria-label="5 out of 5 stars">★★★★★</div><p>Rated 5.0 on Google across <b>28 reviews</b>.</p></div>
+ </div>
+</section>
+
+<section class="chart">
+ <div class="wrap">
+  <h2>Symptoms &amp; treatment</h2>
+  <p class="intro">What Plumbing M.D. takes care of, matched to what you're noticing at home.</p>
+  <div class="dx">
+   <div class="row"><div class="sym"><i>Symptom:</i> pressure too high or too low, a dripping faucet, a busted disposal</div><div><h3>Residential repair</h3><p>From a bad pressure regulator to a broken water line or drain/sewer line.</p></div></div>
+   <div class="row"><div class="sym"><i>Symptom:</i> lukewarm showers, an aging tank</div><div><h3>Water heaters</h3><p>Annual maintenance, repairs, and new tank-type or tankless installs.</p></div></div>
+   <div class="row"><div class="sym"><i>Symptom:</i> you flush and nothing goes down</div><div><h3>Drain cleaning</h3><p>A single toilet or sink backup up to a main sewer line backup.</p></div></div>
+   <div class="row"><div class="sym"><i>Symptom:</i> a basement bath you keep dreaming about</div><div><h3>New plumbing installation</h3><p>A new hose spigot, toilet or faucet, or all-new plumbing for a bathroom.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="notes">
+ <div class="wrap">
+  <h2>Patient notes</h2>
+  <div class="note"><blockquote>Devon is dependable, honest and knows what he is doing. A man of his word , a quality hard to find these days.</blockquote><cite><b>★★★★★</b> Terry D. · Google review</cite></div>
+  <div class="note"><blockquote>He’s a great communicator, explains the issues and your options well.</blockquote><cite><b>★★★★★</b> Leah M. · Google review</cite></div>
+  <div class="note"><blockquote>Devon was able to fit me into his schedule the day after I called him.  He was prompt, very knowledgeable, and extremely easy to talk to.</blockquote><cite><b>★★★★★</b> Teresa H. · Google review</cite></div>
+ </div>
+</section>
+
+<section class="area">
+ <div class="wrap">
+  <h2>House calls in</h2>
+  <div class="towns">
+   <div><b>Birmingham Metro</b></div>
+   <div><b>Hayden</b></div>
+   <div><b>Cullman</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="est" id="estimate">
+ <div class="wrap">
+  <h2>Book a check-up</h2>
+  <p class="lead">Describe the symptoms and the form opens an email to Plumbing M.D. with your details. Anything urgent, call (205) 353-7790.</p>
+  <form id="f">
+   <label for="n">Name</label><input id="n" required autocomplete="name">
+   <label for="p">Phone</label><input id="p" type="tel" required autocomplete="tel">
+   <label for="m">What's going on?</label><textarea id="m" required placeholder="Water heater leaking, slow drain, want a new spigot..."></textarea>
+   <button type="submit">Send to Plumbing M.D.</button>
+  </form>
+   </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="h">Plumbing M.D.</div>
+  <p>Family owned · Licensed &amp; insured · Birmingham Metro, Hayden &amp; Cullman<br><a href="tel:+12053537790">(205) 353-7790</a></p>
+ </div>
+</footer>
+
+<a class="bar" href="tel:+12053537790">Call Plumbing M.D. · (205) 353-7790</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:plumbingmdal@gmail.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

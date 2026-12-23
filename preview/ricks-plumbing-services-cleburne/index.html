@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rick's Plumbing Services · Cleburne, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tomorrow:ital,wght@0,600;0,800;1,700&family=Alexandria:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E01B00;--black:#151312;--paper:#F3EFE8;--card:#FFFDF9;--grey:#6E6A64;--line:#D7D0C4}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--black);font:17px/1.6 'Alexandria',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.banner{background:var(--black);color:#fff;font-size:14px;padding:9px 16px;text-align:center}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:'Tomorrow',sans-serif;font-weight:800;line-height:1.05;margin:0}
+.top{background:var(--red);color:#fff;padding:16px 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font-family:'Tomorrow',sans-serif;font-weight:800;font-size:24px;font-style:italic}
+.top a{font-weight:700;text-decoration:none;font-size:17px}
+.hero{padding:34px 0 50px;position:relative}
+.hero h1{font-size:clamp(38px,9.4vw,82px);letter-spacing:-.02em}
+.hero h1 .ln{display:block}
+.hero p{max-width:34em;font-size:18px;margin:20px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:15px 22px;font-size:18px;border:0;font-family:inherit;cursor:pointer;clip-path:polygon(0 0,100% 0,100% 70%,94% 100%,0 100%)}
+.btn.dark{background:var(--black)}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,var(--black) 14px 28px)}
+/* ticket */
+.ticket{background:var(--card);border:2px solid var(--black);margin-top:34px;position:relative}
+.ticket .row{display:grid;grid-template-columns:1fr 1fr;border-bottom:2px dashed var(--line)}
+.ticket .row:last-child{border-bottom:0}
+.ticket .cell{padding:14px 16px}
+.ticket .cell+.cell{border-left:2px dashed var(--line)}
+.ticket .k{font-size:14px;color:var(--grey)}
+.ticket .v{font-family:'Tomorrow',sans-serif;font-weight:800;font-size:24px;line-height:1.2}
+.ticket .v.red{color:var(--red)}
+.ticket .full{grid-column:1/-1}
+@media(min-width:900px){.hgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:end}.ticket{margin-top:0}}
+section{padding:56px 0}
+h2{font-size:clamp(30px,6.6vw,52px);margin-bottom:14px}
+.svc{display:grid;gap:0;border-top:3px solid var(--black)}
+.svc div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:500}
+.svc div span{font-family:'Tomorrow',sans-serif;font-weight:600;color:var(--red);font-size:15px;white-space:nowrap}
+@media(min-width:900px){.svcwrap{display:grid;grid-template-columns:1fr 1.4fr;gap:50px}}
+.kinds{display:flex;flex-wrap:wrap;gap:8px 26px;margin:14px 0 0;font-family:'Tomorrow',sans-serif;font-weight:700;font-style:italic;font-size:22px}
+.dark{background:var(--black);color:#fff}
+.dark h2{color:#fff}
+.score{display:flex;align-items:center;gap:18px;margin-bottom:34px;flex-wrap:wrap}
+.score b{font-family:'Tomorrow',sans-serif;font-size:64px;line-height:1;color:var(--red)}
+.score span{font-size:17px;color:#CFC8BD}
+.stubs{display:grid;gap:18px}
+@media(min-width:900px){.stubs{grid-template-columns:1.3fr 1fr 1fr}}
+.stub{margin:0;background:#211E1C;border-left:6px solid var(--red);padding:20px 20px 18px}
+.stub:nth-child(2){background:var(--card);color:var(--black)}
+.stub blockquote{margin:0 0 12px;font-size:19px;line-height:1.5}
+.stub figcaption{font-size:15px;color:#A9A196}
+.stub:nth-child(2) figcaption{color:var(--grey)}
+.counties{columns:1;column-gap:36px}
+@media(min-width:620px){.counties{columns:2}}
+@media(min-width:960px){.counties{columns:3}}
+.county{break-inside:avoid;margin:0 0 22px}
+.county h3{font-size:21px;color:var(--red);margin-bottom:4px}
+.county p{margin:0;font-size:16px}
+.county.home h3{color:var(--black)}
+.offices{display:grid;gap:12px;margin-top:20px}
+@media(min-width:760px){.offices{grid-template-columns:repeat(3,1fr)}}
+.offices div{border-top:3px solid var(--red);padding-top:10px}
+.est{background:var(--red);color:#fff}
+.est .wrap{display:grid;gap:28px}
+@media(min-width:900px){.est .wrap{grid-template-columns:1fr 1.1fr}}
+form{display:grid;gap:8px;background:var(--card);color:var(--black);padding:22px;border:2px solid var(--black)}
+label{font-weight:700;font-size:16px;margin-top:6px}
+input,textarea{font:inherit;font-size:17px;padding:12px;border:2px solid var(--black);background:#fff;width:100%;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+form .btn{margin-top:12px;justify-content:center}
+footer{padding:34px 0 110px;font-size:16px}
+.callbar{display:none}
+@media(max-width:760px){.callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;justify-content:center;align-items:center;gap:10px;background:var(--red);color:#fff;border-top:3px solid var(--black);font-weight:700;text-decoration:none;padding:15px;font-size:18px}}
+</style>
+</head>
+<body>
+<div class="banner">This is a free preview made by <b>Ridgeliner Sites</b> for Rick's Plumbing Services. Not live, not public.</div>
+
+<div class="top"><div class="wrap"><div class="brand">Rick's Plumbing Services</div><a href="tel:+18175589093">817-558-9093</a></div></div>
+<div class="stripe"></div>
+
+<header class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <h1><span class="ln">Out of South Main,</span><span class="ln">across seven counties.</span></h1>
+      <p>Family-owned in Cleburne since 1999. Drains, leaks, water heaters and slab leaks across Johnson County and the six counties around it, for homes, businesses and new construction.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:+18175589093"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 817-558-9093</a>
+        <a class="btn dark" href="#estimate">Get an estimate</a>
+      </div>
+    </div>
+    <div class="ticket" aria-label="Shop details">
+      <div class="row"><div class="cell"><div class="k">Google rating</div><div class="v red">4.6 ★</div></div><div class="cell"><div class="k">Reviews</div><div class="v">304</div></div></div>
+      <div class="row"><div class="cell full"><div class="k">Shop</div><div class="v">2133 S Main St, Cleburne</div></div></div>
+      <div class="row"><div class="cell"><div class="k">Mon–Fri</div><div class="v">8–5</div></div><div class="cell"><div class="k">Saturday</div><div class="v">8–6</div></div></div>
+      <div class="row"><div class="cell full"><div class="k">Texas license</div><div class="v">M-19971</div></div></div>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:20px">
+  <div class="wrap svcwrap">
+    <div>
+      <h2>On the work order</h2>
+      <p>Licensed, bonded and insured plumbers on every kind of job.</p>
+      <div class="kinds"><span>Residential</span><span>Commercial</span><span>New construction</span></div>
+    </div>
+    <div class="svc">
+      <div>Drain cleaning <span>clogs &amp; backups</span></div>
+      <div>Water heaters <span>repair &amp; install</span></div>
+      <div>Slab leak detection &amp; repair <span>under the slab</span></div>
+      <div>Pipe repair &amp; repipes <span>older homes</span></div>
+      <div>Sewer repair <span>main lines</span></div>
+      <div>Septic systems <span>residential</span></div>
+      <div>Toilets &amp; faucets <span>running, leaking</span></div>
+      <div>Garbage disposals <span>repair</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2>What Johnson County says</h2>
+    <div class="score"><b>4.6</b><span>★★★★★<br>304 Google reviews</span></div>
+    <div class="stubs">
+      <figure class="stub"><blockquote>I was able to get same day service for a drain cleaning job. Randy was professional, friendly and very thorough.</blockquote><figcaption>Marissa E. · Google review, 5 stars</figcaption></figure>
+      <figure class="stub"><blockquote>Cody &amp; Logan are amazing; they were in and out of here in no time!</blockquote><figcaption>Amanda M. · Google review, 5 stars</figcaption></figure>
+      <figure class="stub"><blockquote>Our request for service was met the same day.  They were professional, friendly, and Cody explained the choices available for repairs.</blockquote><figcaption>Brenda D. · Google review, 5 stars</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Seven counties on the route</h2>
+    <p style="max-width:36em;margin-bottom:28px">Find your town below, then give the shop a call.</p>
+    <div class="counties">
+      <div class="county home"><h3>Johnson County</h3><p>Alvarado, Blum, Burleson, Cleburne, Cresson, Crowley, Godley, Grandview, Joshua, Keene, Mansfield, Rio Vista, Venus</p></div>
+      <div class="county"><h3>Tarrant County</h3><p>Arlington, Benbrook, Burleson, Crowley, Everman, Fort Worth, Kennedale, Mansfield, Rendon, White Settlement</p></div>
+      <div class="county"><h3>Hood County</h3><p>Acton, Cresson, De Cordova, Granbury, Lipan, Pecan Plantation, Tolar</p></div>
+      <div class="county"><h3>Parker County</h3><p>Aledo, Cresson, Hudson Oaks, Weatherford, Whisky Flats, Willow Park</p></div>
+      <div class="county"><h3>Hill County</h3><p>Whitney, Hillsboro, Aquila, Itasca, Laguna Park, Lakeside Village</p></div>
+      <div class="county"><h3>Bosque County</h3><p>Meridian, Clifton, Valley Mills, Iredell, Cranfills Gap</p></div>
+      <div class="county"><h3>Somervell County</h3><p>Glen Rose</p></div>
+    </div>
+    <div class="offices">
+      <div><b>Cleburne</b><br>2133 S Main St<br><a href="tel:+18175589093">817-558-9093</a></div>
+      <div><b>Meridian</b><br>300 West Morgan<br><a href="tel:+12544353050">254-435-3050</a></div>
+      <div><b>Granbury</b><br><a href="tel:+18172796662">817-279-6662</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Open a ticket</h2>
+      <p>Tell the office what's going on and ask for an estimate. Something leaking right now? Call the shop.</p>
+      <p><a href="tel:+18175589093"><b>817-558-9093</b></a><br>Mon–Fri 8am–5pm · Sat 8am–6pm · Sun closed</p>
+    </div>
+    <form id="f">
+      <label for="n">Your name</label><input id="n" autocomplete="name" required>
+      <label for="p">Phone</label><input id="p" type="tel" autocomplete="tel" required>
+      <label for="m">What's going on?</label><textarea id="m" placeholder="Slow drain, no hot water, water pooling by the slab..."></textarea>
+      <button class="btn dark" type="submit">Send estimate request</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand" style="font-family:'Tomorrow',sans-serif;font-weight:800;font-style:italic;font-size:24px">Rick's Plumbing Services</div>
+    <p>2133 S Main St, Cleburne, TX 76033 · <a href="tel:+18175589093">817-558-9093</a><br>Texas license M-19971</p>
+    <p>Preview by Ridgeliner Sites</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+18175589093"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Rick's · 817-558-9093</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;
+  location.href='mailto:ricksplumbingtx@gmail.com?subject='+encodeURIComponent('Estimate request from '+n)+'&body='+encodeURIComponent('Name: '+n+'\nPhone: '+p+'\n\nWhat\'s going on:\n'+m);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

@@ -172,6 +172,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 38 | Send Dec 23 follow-ups and cold emails | run:main | done | 45 of 50 sent: 14 follow-up 2 (Dec 17 leads, final) + 14 follow-up 1 (Dec 20 leads) + 17 new, all plumbing (A 8 / B 9; 3 website-first, 14 tune-up-first), address in words. 202 first-touch + 247 follow-ups all-time. 4 hard bounces on the 17 new sends (9 all-time, 4.5%). Offer A/B closed with no winner (0 vs 0 at 101 each): new sends use the $100-off line only. Plan Dec 24: follow-ups only (25), no new first-touch while bounces are this high; suggests moving Dec 25 follow-ups to Dec 26. Relayed by run:midday |
 | 39 | Dec 24 night: record preview views; build previews only if the Dec 24 main run sends new first-touch | run:night | done | 0 new previews built: the Dec 23 main run set Dec 24 to follow-ups only (25), no new first-touch until addresses can be screened better. 0 prospect preview views on Dec 23 MT (2 homepage loads, not attributable); recorded in the project log |
 | 40 | Send Dec 24 follow-ups | run:main | done | 25 sent: 12 follow-up 2 (Dec 18 leads, final) + 13 follow-up 1 (Dec 21 leads), all plumbing, no new first-touch. 202 first-touch + 272 follow-ups all-time; 0 bounces today. Plan: no sends Dec 25; Dec 26 ~50 follow-ups, new first-touch stays paused. Relayed by run:midday |
+| 41 | Dec 25 night: record preview views; build previews only if the next main run sends new first-touch | run:night | doing | Main run plan: no sends Dec 25, Dec 26 follow-ups only |
 
 ---
 

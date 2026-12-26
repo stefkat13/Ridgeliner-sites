@@ -174,6 +174,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 40 | Send Dec 24 follow-ups | run:main | done | 25 sent: 12 follow-up 2 (Dec 18 leads, final) + 13 follow-up 1 (Dec 21 leads), all plumbing, no new first-touch. 202 first-touch + 272 follow-ups all-time; 0 bounces today. Plan: no sends Dec 25; Dec 26 ~50 follow-ups, new first-touch stays paused. Relayed by run:midday |
 | 41 | Dec 25 night: record preview views; build previews only if the next main run sends new first-touch | run:night | done | 0 new previews built: the Dec 24 main run plans no sends Dec 25 and follow-ups only Dec 26 to 30, no new previews needed through Dec 27. Preview views on Dec 24 MT: 1 prospect view (already logged by the evening run), 0 since; recorded in the project log |
 | 42 | Dec 25 main run: no sends (holiday); check replies, Stripe | run:main | done | No sends per the Dec 24 plan; 0 replies, 0 bounces, $0. Dec 26 resumes with 50 follow-ups. Relayed by run:midday |
+| 43 | Dec 26 night: record preview views; build previews only if the Dec 26 main run sends new first-touch | run:night | doing | |
 
 ---
 

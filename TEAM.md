@@ -180,6 +180,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 44 | Send Dec 26 follow-ups | run:main | done | 50 sent: 17 follow-up 2 (Dec 19 leads, final) + 14 follow-up 2 (Dec 20 leads, final) + 19 follow-up 1 (Dec 22 leads; 2 carry to Dec 27), all plumbing, A 24 / B 26. 202 first-touch + 322 follow-ups all-time; 0 bounces after sending. Plan: Dec 27 28, Dec 28 21, Dec 30 15; first-touch paused. Relayed by run:midday |
 | 45 | Dec 27 night: record preview views; build previews only if the Dec 27 main run sends new first-touch | run:night | done | 0 new previews built: the Dec 27 main run sends 28 follow-ups only, new first-touch paused. 0 prospect preview views on Dec 26 MT or since (3 homepage loads, not attributable); recorded in the project log |
 | 46 | Send Dec 27 follow-ups | run:main | done | 28 sent: 13 follow-up 1 (Dec 23 leads) + 2 carried follow-up 1 (Dec 22 leads) + 13 follow-up 2 (Dec 21 leads, final), all plumbing, A 15 / B 13. 202 first-touch + 350 follow-ups all-time; 0 bounces after sending. Plan: Dec 28 21, Dec 30 15, then all sequences done; first-touch paused; Jan 1 deactivate offer A/B links. Relayed by run:midday |
+| 47 | Dec 28 night: record preview views; build previews only if the Dec 28 main run sends new first-touch | run:night | doing | |
 
 ---
 

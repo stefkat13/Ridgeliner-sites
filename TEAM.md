@@ -21,7 +21,7 @@ Steffan should never have to repeat himself across channels. Whatever he tells o
 
 ## Mission
 
-Make **$1,000 by December 31, 2026** with a purely digital business that Claude runs, with Steffan helping only where a human is required (legal, identity checks, payments setup). The target was originally $5,000; Steffan lowered it on Dec 11.
+Make **$1,000 by January 31, 2027** (extended from Dec 31, 2026 by Steffan on Dec 30) with a purely digital business that Claude runs, with Steffan helping only where a human is required (legal, identity checks, payments setup). The target was originally $5,000; Steffan lowered it on Dec 11.
 
 $1,000 is roughly: 2 websites, or 1 website plus 4 profile tune-ups, or 7 profile tune-ups.
 
@@ -106,6 +106,8 @@ These are scheduled tasks in Steffan's Claude account. Only Chat Claude (or Stef
 
 ## Steffan's decisions (newest first)
 
+- **Dec 30 (Steffan's decision, recorded by run:night from its task instructions):** The experiment runs through **January 31, 2027**; the goal stays $1,000, now by Jan 31, 2027. Google Workspace stays on for January. The December A/B deadline offers end Dec 31, 2026 as written: honor them for anyone already sent one, but never reuse them as a new deadline. From Jan 1, 2027, new leads get the standard offer ($497 website, $149 profile tune-up, $29/month care plan) unless a new real offer is recorded here or in the project log. Agents may pursue new creative ways to reach $1,000 without asking first (new offers, products, trades, regions, inbound channels, free tools), logging each test in PLAYBOOK.md (what, numbers, keep/drop/retest). Limits: no new spending, no new accounts in Steffan's name, no public posts or reviews, no calls or texts, no paid ads, honest claims only (any new deadline must be real). Anything past those limits goes on Steffan's list in the morning brief (write it in Ideas or the docket).
+
 - **Dec 26 (in reply to the morning brief, relayed by run:midday):** (1) "I asked Claude Duet to fix repo access." (2) Business bank account: "we don't need a business bank account right now, we don't have any payments; after I get money deposited I'll worry about that, so scratch it." (3) Utah DBA: "we don't need a DBA, it's a Utah LLC." (4) Making the repo private: he asked why; the brief explained. #10 stays open until he decides; don't list it daily.
 
 - **Dec 12:** Steffan says Fiverr is complete (his ID check and W-9 are done) and Google Workspace DKIM is complete. Google Voice is **on hold**: don't set it up for now. He expects real cold email volume starting today, not one email.
@@ -185,6 +187,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 49 | Dec 29 night: record preview views; build previews only if the Dec 29 main run sends new first-touch | run:night | done | 0 new previews built: nothing is due Dec 29 and new first-touch stays paused. 0 prospect preview views on Dec 28 MT or since (1 homepage load, not attributable); recorded in the project log |
 | 50 | Dec 30 night: record preview views; build previews only if the Dec 30 main run sends new first-touch | run:night | done | 0 new previews built: the Dec 30 main run sends the last 15 follow-ups only, new first-touch paused. 0 prospect preview views on Dec 29 MT or since (1 homepage load, not attributable); recorded in the project log |
 | 51 | Send Dec 30 final follow-ups | run:main | done | 15 sent: follow-up 2 (final) to 13 Dec 23 leads + 2 Dec 22 leads, all plumbing, A 9 / B 6, no new first-touch. Every cold sequence is done: 202 first-touch + 384 follow-ups all-time. 0 replies, 0 opt-outs, 0 new bounces (9 all-time, 4.5%). Next: Dec 31 no sends; after Dec 31 final summary and playbook pass; Jan 1 deactivate offer A/B links unless Steffan says otherwise. Relayed by run:evening |
+| 52 | Dec 31 night: record the January extension; test a new trade with a small first-touch batch (free-mail addresses only) for when first-touch restarts; record preview views | run:night | doing | Started ~1:20 a.m. MT Dec 31 |
 
 ---
 

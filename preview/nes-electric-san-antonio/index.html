@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NES Electric | National Electrical Service, San Antonio, Texas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@500;700;800;900&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--stone:#efe7d8;--stone2:#e4d8c2;--brick:#9b2f1f;--brick2:#7d2416;--ink:#221f1b;--mute:#5c544a;--line:#cbbda4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--stone);color:var(--ink);font:400 17px/1.6 "Libre Franklin",system-ui,sans-serif}
+a{color:inherit}
+.pv{background:var(--ink);color:#e9e1d1;font-size:13.5px;line-height:1.4;padding:9px 18px;text-align:center}
+.pv a{color:#f3c9a8;font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.d{font-family:"Encode Sans Condensed",sans-serif;letter-spacing:-.01em}
+header.top{border-bottom:3px solid var(--ink)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:46px;height:46px;flex:none}
+.brand b{display:block;font:900 24px/1 "Encode Sans Condensed";text-transform:none}
+.brand small{display:block;font-size:12.5px;color:var(--mute);margin-top:3px}
+.hcall{font:800 18px/1 "Encode Sans Condensed";text-decoration:none;border:2px solid var(--ink);padding:11px 16px;white-space:nowrap}
+.hcall:hover{background:var(--ink);color:var(--stone)}
+.hero{padding:34px 0 40px;position:relative;overflow:hidden}
+.hero h1{font:900 clamp(44px,11.5vw,112px)/.9 "Encode Sans Condensed";letter-spacing:-.025em;max-width:11.5ch}
+.hero .sub{margin-top:22px;font-size:18.5px;max-width:34em;color:#3a352e}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--brick);color:#fff;text-decoration:none;font:800 22px/1 "Encode Sans Condensed";padding:17px 24px;border:0;cursor:pointer}
+.btn:hover{background:var(--brick2)}
+.btn svg{width:22px;height:22px}
+.ghost{font-weight:600;text-decoration:none;border-bottom:2px solid var(--brick);padding-bottom:2px}
+.rate{display:flex;align-items:center;gap:14px;margin-top:30px;padding-top:20px;border-top:1px solid var(--line);max-width:520px}
+.rate .n{font:900 54px/1 "Encode Sans Condensed";color:var(--brick)}
+.stars{color:var(--brick);letter-spacing:2px;font-size:18px}
+.rate p{font-size:14.5px;line-height:1.35;color:var(--mute)}
+.plate{position:absolute;right:-40px;top:30px;width:420px;opacity:.95;display:none}
+@media(min-width:980px){.plate{display:block}.hero{padding:70px 0 80px}}
+.band{background:var(--ink);color:var(--stone);padding:56px 0}
+.band h2,.sec h2{font:900 clamp(34px,7vw,58px)/.95 "Encode Sans Condensed";letter-spacing:-.02em}
+.band .lede{color:#c9bfae;margin-top:12px;max-width:36em}
+.jobs{margin-top:30px;border-top:1px solid #4a443b}
+.job{display:grid;grid-template-columns:54px 1fr;gap:6px 16px;padding:20px 0;border-bottom:1px solid #4a443b}
+.job .k{font:800 30px/1 "Encode Sans Condensed";color:#e0805f}
+.job h3{font:800 25px/1.1 "Encode Sans Condensed"}
+.job p{grid-column:2;color:#c9bfae;font-size:16px}
+@media(min-width:860px){.jobs{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.job:nth-child(-n+2){border-top:0}}
+.sec{padding:60px 0}
+.quotes{margin-top:30px;display:grid;gap:0}
+.q{padding:26px 0;border-top:3px solid var(--ink)}
+.q blockquote{font:700 clamp(22px,4.6vw,30px)/1.22 "Encode Sans Condensed";letter-spacing:-.005em}
+.q cite{display:block;margin-top:12px;font-style:normal;font-size:14.5px;color:var(--mute)}
+.q cite b{color:var(--ink)}
+@media(min-width:900px){.quotes{grid-template-columns:1.25fr 1fr;column-gap:56px}.q:first-child{grid-row:span 2}.q:first-child blockquote{font-size:38px}}
+.how{background:var(--stone2);padding:56px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.how ol{list-style:none;margin-top:24px;display:grid;gap:18px}
+.how li{display:flex;gap:16px;align-items:flex-start}
+.how li span{flex:none;width:38px;height:38px;border:2px solid var(--brick);color:var(--brick);font:800 19px/34px "Encode Sans Condensed";text-align:center}
+.how li p{padding-top:5px}
+@media(min-width:860px){.how ol{grid-template-columns:repeat(3,1fr);gap:28px}}
+.area{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-top:8px}
+.est{display:grid;gap:34px}
+@media(min-width:900px){.est{grid-template-columns:1fr 1.1fr;gap:60px}}
+.est .plain{margin-top:18px;font-size:18px}
+.est .plain a{font-weight:600}
+form{background:#fffaf0;border:3px solid var(--ink);padding:24px}
+label{display:block;font:700 17px/1.2 "Encode Sans Condensed";margin:0 0 6px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:1.5px solid #8c8170;background:#fff;color:var(--ink);margin-bottom:16px;border-radius:0}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid #e0805f;outline-offset:0}
+form .btn{width:100%;justify-content:center}
+.fine{font-size:13.5px;color:var(--mute);margin-top:12px}
+footer{background:var(--ink);color:#c9bfae;padding:34px 0 40px;font-size:15px}
+footer b{color:var(--stone);font:800 22px/1 "Encode Sans Condensed"}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#f3c9a8}
+.bar{display:none}
+@media(max-width:760px){
+ .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--brick);color:#fff;text-decoration:none;justify-content:center;align-items:center;gap:10px;padding:15px;font:800 21px/1 "Encode Sans Condensed";box-shadow:0 -2px 0 var(--ink)}
+ .bar svg{width:20px;height:20px}
+ body{padding-bottom:58px}
+ .hcall{display:none}
+}
+</style>
+</head>
+<body>
+<div class="pv">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for NES Electric.</div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">
+    <svg class="mark" viewBox="0 0 46 46" aria-hidden="true"><rect x="1.5" y="1.5" width="43" height="43" fill="none" stroke="#221f1b" stroke-width="3"/><path d="M26 6 14 25h8l-3 15 13-21h-8z" fill="#9b2f1f"/></svg>
+    <span><b>NES Electric</b><small>National Electrical Service · San Antonio, Texas</small></span>
+  </a>
+  <a class="hcall" href="tel:+12103090263">(210) 309-0263</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <svg class="plate" viewBox="0 0 420 420" aria-hidden="true">
+    <rect x="70" y="30" width="280" height="360" fill="#e4d8c2" stroke="#221f1b" stroke-width="4"/>
+    <rect x="100" y="64" width="220" height="44" fill="#221f1b"/>
+    <g fill="none" stroke="#221f1b" stroke-width="3">
+      <rect x="100" y="130" width="100" height="30"/><rect x="220" y="130" width="100" height="30"/>
+      <rect x="100" y="176" width="100" height="30"/><rect x="220" y="176" width="100" height="30"/>
+      <rect x="100" y="222" width="100" height="30"/><rect x="220" y="222" width="100" height="30"/>
+      <rect x="100" y="268" width="100" height="30"/><rect x="220" y="268" width="100" height="30"/>
+    </g>
+    <g fill="#9b2f1f"><rect x="170" y="136" width="22" height="18"/><rect x="228" y="182" width="22" height="18"/><rect x="170" y="228" width="22" height="18"/><rect x="228" y="274" width="22" height="18"/><rect x="170" y="274" width="22" height="18"/><rect x="228" y="136" width="22" height="18"/><rect x="170" y="182" width="22" height="18"/><rect x="228" y="228" width="22" height="18"/></g>
+    <rect x="100" y="320" width="220" height="40" fill="none" stroke="#9b2f1f" stroke-width="3" stroke-dasharray="6 6"/>
+  </svg>
+  <h1>San Antonio electrical work from the man who shows up when he said he would.</h1>
+  <p class="sub">Panel replacements, dedicated circuits and emergency troubleshooting. Customers say Jason explains the problem, the cost and the options before the work starts, then stays in touch until the city inspector signs off.</p>
+  <div class="cta">
+    <a class="btn" href="tel:+12103090263"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (210) 309-0263</a>
+    <a class="ghost" href="#estimate">Ask for an estimate</a>
+  </div>
+  <div class="rate">
+    <span class="n">4.9</span>
+    <div><div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div><p>Rated 4.9 from 50 Google reviews</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>The work</h2>
+  <p class="lede">From their own site and from what their Google reviewers hired them to do.</p>
+  <div class="jobs">
+    <div class="job"><span class="k">01</span><h3>Electrical panel upgrades</h3><p>Main and subpanel replacements for aging panels, including outdated panels flagged in a pre-sale home inspection.</p></div>
+    <div class="job"><span class="k">02</span><h3>Emergency troubleshooting</h3><p>Flickering lights, popping surge protectors, power out. Reviewers describe Jason tracking down a bad main neutral and getting them back on the grid.</p></div>
+    <div class="job"><span class="k">03</span><h3>Dedicated circuits</h3><p>A dedicated breaker, line and outlet for a welder, and other new circuits where you need them.</p></div>
+    <div class="job"><span class="k">04</span><h3>Bringing it up to code</h3><p>Replacing outlets to bring a unit up to code, and coordinating the CPS and city inspector calls on bigger jobs.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>What Google reviewers say</h2>
+  <div class="quotes">
+    <figure class="q"><blockquote>“…Jason responded quickly to my electrical emergency and helped us get back on the grid. He was very informative, professional and thorough.…”</blockquote><cite><b>Benjamin P.</b> · Google review, 5 stars</cite></figure>
+    <figure class="q"><blockquote>“…Licensed, Professional, knowledgeable, Fair pricing, Clear communication, A++”</blockquote><cite><b>Jerry G.</b> · Google review, 5 stars</cite></figure>
+    <figure class="q"><blockquote>“…He was at my door at the time he promised and completed the job right away. His prices were very reasonable and he went over everything with me prior to starting the job.…”</blockquote><cite><b>Suzanne S.</b> · Google review, 5 stars</cite></figure>
+  </div>
+</div></section>
+
+<section class="how"><div class="wrap">
+  <h2 class="d" style="font:900 clamp(32px,6.5vw,52px)/.95 'Encode Sans Condensed'">How a job goes, in reviewers' words</h2>
+  <ol>
+    <li><span>1</span><p>You message or call. One reviewer got a quote back within 10 minutes.</p></li>
+    <li><span>2</span><p>Jason explains the issue, the cost and options to save before any work begins.</p></li>
+    <li><span>3</span><p>The work gets done, and he stays in touch until the inspection passes.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="estimate"><div class="wrap est">
+  <div>
+    <h2>Tell Jason what you need.</h2>
+    <p class="plain">Fill this in and it opens your email with the details ready to send. Or skip it and call.</p>
+    <p class="plain">Phone: <a href="tel:+12103090263">(210) 309-0263</a><br>Email: <a href="mailto:nationalelectricalservice@gmail.com">nationalelectricalservice@gmail.com</a></p>
+    <p class="plain">Serving San Antonio, Texas.</p>
+  </div>
+  <form id="f">
+    <label for="n">Your name</label><input id="n" name="n" required autocomplete="name">
+    <label for="p">Phone</label><input id="p" name="p" type="tel" required autocomplete="tel">
+    <label for="w">What you need</label><textarea id="w" name="w" required placeholder="Panel upgrade, new outlet, lights flickering…"></textarea>
+    <button class="btn" type="submit">Email my request</button>
+    <p class="fine">Opens your email app, addressed to nationalelectricalservice@gmail.com.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>NES Electric</b><br>National Electrical Service · San Antonio, Texas</div>
+  <div><a href="tel:+12103090263">(210) 309-0263</a><br><a href="mailto:nationalelectricalservice@gmail.com">nationalelectricalservice@gmail.com</a></div>
+  <div>Preview by <a href="https://ridgelinersites.com">Ridgeliner Sites</a></div>
+</div></footer>
+
+<a class="bar" href="tel:+12103090263"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call NES Electric</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+var b='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\nWhat I need:\n'+f.w.value;
+location.href='mailto:nationalelectricalservice@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(b);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

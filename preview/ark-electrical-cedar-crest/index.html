@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ark Electrical LLC | East Mountains Electrician, Cedar Crest NM | (505) 388-0077</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Turret+Road:wght@300;500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0a1224; --night2:#111c36; --night3:#18264a; --star:#eef2fb; --dim:#9fb0d1; --ice:#9cc3f0; --amber:#f3c96b; --rule:rgba(156,195,240,.22);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--star);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:inherit}
+.preview{background:#f3c96b;color:#1a1405;font-size:14px;line-height:1.4;padding:9px 16px;text-align:center}
+.preview a{font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Turret Road",sans-serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:.005em}
+
+/* hero */
+.sky{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 70% 0%,#1d2f5c 0%,#0f1a35 45%,var(--night) 80%)}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+.nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Turret Road",sans-serif;font-weight:800;font-size:20px;letter-spacing:.04em}
+.logo svg{width:30px;height:30px}
+.navtel{font-family:"Turret Road",sans-serif;font-weight:700;text-decoration:none;color:var(--amber);white-space:nowrap}
+.hero{position:relative;padding:40px 0 210px;max-width:780px}
+.hero h1{font-size:clamp(38px,6.4vw,74px);font-weight:800}
+.hero .lede{color:#c9d5ee;font-size:19px;max-width:36em;margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:#16110a;text-decoration:none;font-weight:600;font-size:18px;padding:15px 24px;border-radius:40px}
+.btn svg{width:20px;height:20px}
+.btn:hover{background:#ffd98a}
+.link{color:var(--ice);font-weight:500;text-decoration:none;border-bottom:1px solid var(--ice);padding-bottom:2px}
+.rating{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:15px;color:var(--dim)}
+.rating b{font-family:"Turret Road",sans-serif;font-size:42px;color:var(--star);font-weight:800;line-height:1}
+.rating .st{color:var(--amber);letter-spacing:3px;font-size:17px;display:block}
+.ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:170px;display:block}
+
+/* constellation services */
+.svc{background:var(--night);padding:80px 0 70px}
+.svc .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.svc h2{font-size:clamp(32px,4.4vw,50px)}
+.svc .intro p{color:var(--dim);margin:18px 0 0}
+.const{list-style:none;margin:0;padding:0 0 0 34px;position:relative}
+.const:before{content:"";position:absolute;left:8px;top:14px;bottom:14px;width:1px;background:linear-gradient(var(--ice),rgba(156,195,240,.15))}
+.const li{position:relative;padding:12px 0 22px}
+.const li:before{content:"";position:absolute;left:-31px;top:20px;width:11px;height:11px;transform:rotate(45deg);background:var(--star);box-shadow:0 0 0 4px var(--night)}
+.const li:nth-child(3n+2):before{background:var(--ice)}
+.const li:nth-child(3n):before{background:var(--amber)}
+.const h3{font-size:22px;font-weight:500}
+.const p{margin:4px 0 0;color:var(--dim);font-size:16px}
+
+/* reviews */
+.rev{background:var(--night2);padding:84px 0}
+.rev h2{font-size:clamp(30px,4.2vw,48px);max-width:18em}
+.rev .meta{color:var(--dim);margin:12px 0 44px}
+.q{display:grid;grid-template-columns:repeat(12,1fr);gap:26px}
+.q figure{margin:0;padding:28px 0 0;border-top:1px solid var(--rule)}
+.q figure:nth-child(1){grid-column:1/8}
+.q figure:nth-child(2){grid-column:8/13}
+.q figure:nth-child(3){grid-column:3/11}
+.q blockquote{margin:0;font-size:20px;line-height:1.55}
+.q figure:nth-child(1) blockquote{font-family:"Turret Road",sans-serif;font-size:27px;line-height:1.35;font-weight:500}
+.q figcaption{margin-top:14px;color:var(--ice);font-size:15px}
+.q figcaption span{color:var(--dim)}
+
+/* credentials */
+.cred{padding:70px 0}
+.cred .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cred h2{font-size:clamp(28px,3.8vw,42px)}
+.cred p{color:var(--dim)}
+.spec{width:100%;border-collapse:collapse;font-size:16px}
+.spec td{padding:14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.spec td:first-child{color:var(--dim);width:44%;padding-right:12px}
+.spec td:last-child{font-family:"Turret Road",sans-serif;font-weight:700;font-size:18px}
+.verse{margin:26px 0 0;padding-left:16px;border-left:2px solid var(--amber);font-style:italic;color:#c9d5ee;font-size:16px}
+.verse span{display:block;font-style:normal;color:var(--dim);font-size:14px;margin-top:6px}
+
+/* estimate */
+.est{background:linear-gradient(180deg,var(--night) 0%,var(--night3) 100%);padding:80px 0}
+.est .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.est h2{font-size:clamp(32px,4.4vw,50px)}
+.est .lede{color:#c9d5ee}
+.contact a{display:block;text-decoration:none;font-family:"Turret Road",sans-serif;font-weight:700;font-size:22px;margin:8px 0;color:var(--amber);word-break:break-word}
+.contact a.mail{color:var(--ice);font-size:19px}
+.contact address{font-style:normal;color:var(--dim);margin-top:12px}
+form{background:rgba(10,18,36,.6);border:1px solid var(--rule);border-radius:14px;padding:28px}
+label{display:block;font-size:15px;font-weight:500;margin-bottom:6px;color:#d6e0f3}
+input,textarea{width:100%;font:inherit;color:var(--star);background:#0c1530;border:1px solid #2c3e69;border-radius:8px;padding:12px 14px;margin-bottom:18px}
+input:focus,textarea:focus{outline:2px solid var(--ice);outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+form .btn{border:0;cursor:pointer;width:100%;justify-content:center}
+form small{display:block;color:var(--dim);margin-top:12px;font-size:14px}
+
+footer{border-top:1px solid var(--rule);padding:40px 0 110px;color:var(--dim);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer strong{display:block;font-family:"Turret Road",sans-serif;font-size:22px;color:var(--star)}
+footer a{text-decoration:none;color:var(--star)}
+
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;background:var(--amber);color:#16110a;text-decoration:none;text-align:center;font-weight:600;font-size:18px;padding:15px;border-radius:40px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+
+@media (max-width:860px){
+  .svc .wrap,.cred .wrap,.est .wrap{grid-template-columns:1fr;gap:34px}
+  .q{grid-template-columns:1fr}
+  .q figure:nth-child(n){grid-column:auto}
+  .q figure:nth-child(1) blockquote{font-size:23px}
+  .hero{padding:22px 0 140px}
+  .ridge{height:110px}
+  .callbar{display:block}
+  .navtel{display:none}
+}
+@media (max-width:420px){
+  body{font-size:16px}
+  .hero .lede{font-size:17px;margin:16px 0 22px}
+  .rating{margin-top:24px}
+  form{padding:22px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Ark Electrical LLC.</div>
+
+<header class="sky">
+  <svg id="stars" aria-hidden="true"></svg>
+  <div class="wrap">
+    <nav class="nav">
+      <div class="logo"><svg viewBox="0 0 32 32" fill="none" stroke="#f3c96b" stroke-width="2"><path d="M4 22h24l-3 5H7z"/><path d="M16 4l-5 10h5l-2 7 7-11h-5l2-6z" fill="#f3c96b" stroke="none"/></svg>Ark Electrical LLC</div>
+      <a class="navtel" href="tel:+15053880077">505-388-0077</a>
+    </nav>
+    <div class="hero">
+      <h1>East Mountains electrical work, from the well house to the kitchen lights.</h1>
+      <p class="lede">From their home base in Cedar Crest, Juan and Ark Electrical handle residential and commercial work across the East Mountains: new construction, remodels, panel upgrades, smart home conversions and repairs.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+15053880077"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 505-388-0077</a>
+        <a class="link" href="#estimate">Request a quote</a>
+      </div>
+      <div class="rating"><b>5.0</b><div><span class="st" aria-hidden="true">★★★★★</span>from 44 Google reviews</div></div>
+    </div>
+  </div>
+  <svg class="ridge" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120 L120 96 L210 108 L330 62 L420 82 L520 40 L610 66 L700 30 L790 58 L900 44 L1010 84 L1120 70 L1230 100 L1340 88 L1440 104 V170 H0Z" fill="#131f3e"/>
+    <path d="M0 150 L140 128 L260 140 L380 112 L520 134 L660 108 L800 130 L940 116 L1080 138 L1220 120 L1340 136 L1440 128 V170 H0Z" fill="#0a1224"/>
+  </svg>
+</header>
+
+<section class="svc" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="svc-h">What Ark Electrical does</h2>
+      <p>A full-service residential and commercial electrical contractor based in the East Mountains, with a home base in Cedar Crest. The list below comes from their own site and from the jobs reviewers describe.</p>
+    </div>
+    <ul class="const">
+      <li><h3>Electrical panel upgrades</h3><p>Featured on their own site’s service menu.</p></li>
+      <li><h3>New construction and remodels</h3><p>Including a new shop’s electrical installation.</p></li>
+      <li><h3>Lighting and fixtures</h3><p>Kitchen light fixtures, canister lighting, dimmer switches, ceiling fans and exhaust fans.</p></li>
+      <li><h3>Power out, power back</h3><p>Reviewers describe Juan restoring power to a house and to a well house.</p></li>
+      <li><h3>Backup power</h3><p>A backup transfer switch install and troubleshooting a home generator connection.</p></li>
+      <li><h3>Smart home conversions, upgrades and repairs</h3><p>For homes and businesses alike.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="rev" aria-labelledby="rev-h">
+  <div class="wrap">
+    <h2 id="rev-h">A perfect 5.0 from 44 Google reviews.</h2>
+    <p class="meta">Three of them, word for word:</p>
+    <div class="q">
+      <figure>
+        <blockquote>“Juan has been our go-to electrician for over 5 years. The first time we called him, the power to our well house was out. He came out that morning and got us back up and running.”</blockquote>
+        <figcaption>Amy R. <span>· Google review</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote>“Wanted a local electrician in the East Mountains area to troubleshoot a DIY home generator connection issue.  Juan offered to drop by to take a look the same day!”</blockquote>
+        <figcaption>Rob A. <span>· Google review</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote>“He texted a half hour before our scheduled appointment and was right on time. He worked well with the fixture's individual adaptation, and he focused on installing each light fixture as visually appealing and aesthetic as possible!”</blockquote>
+        <figcaption>Tempa T. <span>· Google review</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="cred" aria-labelledby="cred-h">
+  <div class="wrap">
+    <div>
+      <h2 id="cred-h">Licensed, bonded and local to the East Mountains</h2>
+      <p>Ark Electrical describes itself as a family owned, faith based company, and says being an East Mountains company lets it have personable relations with its clients.</p>
+      <p class="verse">“Trust in the Lord with all your heart, and do not lean on your own understanding.”<span>Proverbs 3:5-6, from the Ark Electrical website</span></p>
+    </div>
+    <table class="spec">
+      <tr><td>License</td><td>#410575</td></tr>
+      <tr><td>Classification</td><td>EE98</td></tr>
+      <tr><td>Coverage</td><td>Bonded &amp; Insured</td></tr>
+      <tr><td>Work</td><td>Residential &amp; commercial</td></tr>
+      <tr><td>Based in</td><td>Cedar Crest, NM</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="est" id="estimate" aria-labelledby="est-h">
+  <div class="wrap">
+    <div>
+      <h2 id="est-h">Call for a quote today.</h2>
+      <p class="lede">Describe the job below and your email app opens with it addressed to Ark Electrical. Or call or email directly:</p>
+      <div class="contact">
+        <a href="tel:+15053880077">505-388-0077</a>
+        <a class="mail" href="mailto:arkelectric94@gmail.com">arkelectric94@gmail.com</a>
+        <address>12165 NM-14 b-3, Cedar Crest, NM 87008<br>(in Triangle Grocery)</address>
+      </div>
+    </div>
+    <form id="est">
+      <label for="n">Your name</label>
+      <input id="n" name="n" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="p" type="tel" autocomplete="tel" required>
+      <label for="m">What do you need?</label>
+      <textarea id="m" name="m" placeholder="Panel upgrade, new fixtures, a generator hookup…" required></textarea>
+      <button class="btn" type="submit">Send quote request</button>
+      <small>Opens your email app with your message ready to send.</small>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Ark Electrical LLC</strong>Cedar Crest, NM · East Mountains</div>
+    <div><a href="tel:+15053880077">505-388-0077</a><br><a href="mailto:arkelectric94@gmail.com">arkelectric94@gmail.com</a><br>License #410575</div>
+    <div>Preview by <a href="https://ridgelinersites.com">Ridgeliner Sites</a></div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+15053880077">Call Ark Electrical · 505-388-0077</a>
+
+<script>
+(function(){var s=document.getElementById('stars'),ns='http://www.w3.org/2000/svg',w=1440,h=700,seed=7;s.setAttribute('viewBox','0 0 '+w+' '+h);s.setAttribute('preserveAspectRatio','xMidYMid slice');function r(){seed=(seed*9301+49297)%233280;return seed/233280}for(var i=0;i<170;i++){var c=document.createElementNS(ns,'circle');c.setAttribute('cx',(r()*w).toFixed(1));c.setAttribute('cy',(r()*h*.85).toFixed(1));c.setAttribute('r',(r()<.08?1.8:r()*1+.4).toFixed(2));c.setAttribute('fill',r()<.12?'#f3c96b':'#eef2fb');c.setAttribute('opacity',(r()*.6+.25).toFixed(2));s.appendChild(c)}})();
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:arkelectric94@gmail.com?subject='+encodeURIComponent('Quote request from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

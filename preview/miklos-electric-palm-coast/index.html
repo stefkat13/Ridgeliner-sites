@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Miklos Electric | Electrician in Palm Coast &amp; Flagler Beach, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6efe3; --paper2:#efe4d2; --ink:#1c3640; --ink-soft:#4a5f66;
+    --sun:#c45f35; --sun-dark:#a24a25; --sea:#2f6f73; --line:#d9c9ae;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:72px}
+  a{color:inherit}
+  .serif{font-family:"Libre Baskerville",Georgia,serif}
+  .preview-banner{background:var(--ink);color:#f6efe3;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+  .preview-banner a{color:#f3c9a6;font-weight:700}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* masthead */
+  .mast{border-bottom:1px solid var(--line)}
+  .mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:14px}
+  .brand{font-family:"Libre Baskerville",serif;font-weight:700;font-size:21px;letter-spacing:-.01em;text-decoration:none}
+  .brand small{display:block;font-family:Karla,sans-serif;font-weight:500;font-size:13px;color:var(--ink-soft);letter-spacing:.02em}
+  .mast-call{display:none;text-decoration:none;font-weight:700;border-bottom:2px solid var(--sun);padding-bottom:2px}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden}
+  .hero .wrap{padding-top:34px;padding-bottom:40px;display:grid;gap:30px}
+  .dateline{font-family:"Libre Baskerville",serif;font-style:italic;color:var(--sea);font-size:16px}
+  .hero h1{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(34px,8.6vw,66px);line-height:1.08;letter-spacing:-.02em;margin-top:10px}
+  .hero h1 em{font-style:italic}
+  .lede{font-size:18px;color:var(--ink-soft);max-width:34em;margin-top:18px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 22px;border-radius:2px;border:0;cursor:pointer;font-family:inherit}
+  .btn:hover{background:var(--sun-dark)}
+  .btn svg{width:20px;height:20px}
+  .link-quiet{font-weight:700;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:1px}
+  .rating-line{margin-top:22px;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink-soft)}
+  .stars{color:var(--sun);letter-spacing:2px;font-size:17px}
+
+  .hero-art{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:center}
+  .hero-art svg{width:100%;height:100%;display:block}
+
+  /* ribbon */
+  .ribbon{background:var(--ink);color:var(--paper)}
+  .ribbon .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;padding-top:16px;padding-bottom:16px;font-family:"Libre Baskerville",serif;font-style:italic;font-size:16px}
+  .ribbon span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#f3c9a6;margin-right:10px;vertical-align:middle}
+
+  section{padding:64px 0}
+  .sec-head{display:grid;gap:10px;margin-bottom:34px}
+  .sec-head h2{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(28px,6vw,44px);line-height:1.15;letter-spacing:-.015em}
+  .sec-head p{color:var(--ink-soft);max-width:36em}
+
+  /* services: editorial index */
+  .index{border-top:1px solid var(--ink)}
+  .index li{list-style:none;display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .index .num{font-family:"Libre Baskerville",serif;font-style:italic;color:var(--sun);font-size:18px;padding-top:3px}
+  .index h3{font-family:"Libre Baskerville",serif;font-weight:700;font-size:21px;line-height:1.3}
+  .index p{grid-column:2;color:var(--ink-soft);font-size:16px}
+  .also{margin-top:26px;font-size:16px;color:var(--ink-soft)}
+  .also strong{color:var(--ink)}
+
+  /* feature story */
+  .story{background:var(--paper2)}
+  .story .wrap{display:grid;gap:34px}
+  .pull{font-family:"Libre Baskerville",serif;font-size:clamp(22px,4.6vw,32px);line-height:1.45;letter-spacing:-.01em}
+  .pull::before{content:"\201C";display:block;font-size:90px;line-height:.6;color:var(--sun);margin-bottom:6px}
+  .cite{margin-top:18px;font-size:15px;color:var(--ink-soft)}
+  .cite b{color:var(--ink)}
+  .gtag{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);margin-top:6px}
+  .gtag svg{width:14px;height:14px}
+
+  /* reviews */
+  .score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+  .score .big{font-family:"Libre Baskerville",serif;font-size:72px;line-height:1}
+  .score .meta{color:var(--ink-soft)}
+  .reviews{display:grid;gap:0;border-top:1px solid var(--ink)}
+  .review{padding:26px 0;border-bottom:1px solid var(--line)}
+  .review blockquote{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.55}
+  .review .cite{margin-top:12px}
+
+  /* area */
+  .area .wrap{display:grid;gap:30px;align-items:center}
+  .area-map{max-width:360px;width:100%}
+  .area h2{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(28px,6vw,44px);line-height:1.15}
+  .area p{color:var(--ink-soft);margin-top:14px;max-width:32em}
+  .addr{margin-top:18px;font-weight:700;color:var(--ink)}
+
+  /* estimate */
+  .estimate{background:var(--ink);color:var(--paper)}
+  .estimate .wrap{display:grid;gap:36px}
+  .estimate h2{font-family:"Libre Baskerville",serif;font-weight:400;font-size:clamp(28px,6vw,44px);line-height:1.15}
+  .estimate p{color:#c9d3d2;margin-top:12px}
+  .contact-plain{margin-top:24px;display:grid;gap:10px;font-size:18px}
+  .contact-plain a{color:#f3c9a6;text-decoration:none;font-weight:700}
+  .contact-plain span{color:#9fb0b0;font-size:14px;display:block}
+  form{display:grid;gap:14px;background:var(--paper);color:var(--ink);padding:24px;border-radius:2px}
+  label{font-size:14px;font-weight:700;display:grid;gap:6px}
+  input,textarea{font:inherit;font-weight:400;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:2px;padding:12px 13px;width:100%}
+  input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
+  textarea{min-height:110px;resize:vertical}
+  .estimate .form-note{font-size:13px;color:var(--ink-soft);margin:0}
+
+  footer{padding:40px 0 30px;font-size:15px;color:var(--ink-soft)}
+  footer .wrap{display:grid;gap:10px}
+  footer .fname{font-family:"Libre Baskerville",serif;font-size:20px;color:var(--ink)}
+  footer a{text-decoration:none;font-weight:700;color:var(--ink)}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--sun);display:flex}
+  .callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px}
+  .callbar svg{width:20px;height:20px}
+
+  @media (min-width:860px){
+    body{padding-bottom:0}
+    .callbar{display:none}
+    .mast-call{display:inline-block}
+    .hero .wrap{grid-template-columns:1.25fr .9fr;align-items:center;padding-top:60px;padding-bottom:70px}
+    .sec-head{grid-template-columns:1fr 1fr;align-items:end;gap:40px}
+    .index{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+    .story .wrap{grid-template-columns:1.4fr 1fr;align-items:center}
+    .reviews{grid-template-columns:1fr 1fr;gap:0 40px;border-top:0}
+    .review{border-top:1px solid var(--ink);border-bottom:0}
+    .area .wrap{grid-template-columns:1fr 1.2fr}
+    .estimate .wrap{grid-template-columns:1fr 1fr;align-items:start}
+    footer .wrap{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Miklos Electric.</div>
+
+<header class="mast">
+  <div class="wrap">
+    <a class="brand" href="#">Miklos Electric<small>Palm Coast &amp; Flagler Beach</small></a>
+    <a class="mast-call" href="tel:+13866274642">(386) 627-4642</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="dateline">Palm Coast, Florida</p>
+      <h1>The Palm Coast electrician neighbors <em>refer to their friends.</em></h1>
+      <p class="lede">Dave Miklos handles generators, surge protection, EV chargers, outdoor wiring and solar PV, plus the everyday fixes around the house, for homes across Palm Coast and Flagler Beach.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+13866274642"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call Dave: (386) 627-4642</a>
+        <a class="link-quiet" href="#estimate">Request an estimate</a>
+      </div>
+      <p class="rating-line"><span class="stars" aria-hidden="true">★★★★★</span><span><b style="color:var(--ink)">5.0</b> from 94 Google reviews</span></p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs><clipPath id="c"><circle cx="200" cy="200" r="190"/></clipPath></defs>
+        <circle cx="200" cy="200" r="190" fill="#efe1c8"/>
+        <g clip-path="url(#c)">
+          <circle cx="200" cy="200" r="78" fill="#c45f35"/>
+          <rect x="0" y="212" width="400" height="200" fill="#2f6f73"/>
+          <path d="M0 212 Q25 200 50 212 T100 212 T150 212 T200 212 T250 212 T300 212 T350 212 T400 212 V232 H0Z" fill="#2f6f73"/>
+          <path d="M0 246 Q25 236 50 246 T100 246 T150 246 T200 246 T250 246 T300 246 T350 246 T400 246" stroke="#efe1c8" stroke-width="3" fill="none" opacity=".55"/>
+          <path d="M0 280 Q25 270 50 280 T100 280 T150 280 T200 280 T250 280 T300 280 T350 280 T400 280" stroke="#efe1c8" stroke-width="3" fill="none" opacity=".4"/>
+          <path d="M0 314 Q25 304 50 314 T100 314 T150 314 T200 314 T250 314 T300 314 T350 314 T400 314" stroke="#efe1c8" stroke-width="3" fill="none" opacity=".25"/>
+          <rect x="0" y="330" width="400" height="80" fill="#1c3640"/>
+        </g>
+        <path d="M214 118 L176 206 H204 L186 286 L238 186 H208 L228 118Z" fill="#f6efe3" stroke="#1c3640" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="200" cy="200" r="190" fill="none" stroke="#1c3640" stroke-width="3"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon"><div class="wrap"><span>Generators</span><span>Surge protection</span><span>EV chargers</span><span>Outdoor wiring</span><span>Solar PV systems</span></div></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What Dave takes care of</h2>
+      <p>The work listed on Miklos Electric's own site, and the jobs Palm Coast homeowners describe in their reviews.</p>
+    </div>
+    <ol class="index">
+      <li><span class="num">i.</span><h3>Generators</h3><p>Including a transfer panel to hook a generator into the house electrical system for outages.</p></li>
+      <li><span class="num">ii.</span><h3>Surge protection</h3><p>Surge protector installation is the job reviewers mention most often.</p></li>
+      <li><span class="num">iii.</span><h3>Electric vehicle chargers</h3><p>Hardwired Tesla chargers, with the permit handled as part of the job.</p></li>
+      <li><span class="num">iv.</span><h3>Outdoor wiring</h3><p>Landscape lights that stopped turning on, traced and repaired.</p></li>
+      <li><span class="num">v.</span><h3>Solar PV systems</h3><p>Listed among the services on Miklos Electric's site.</p></li>
+      <li><span class="num">vi.</span><h3>Lighting &amp; troubleshooting</h3><p>Kitchen lighting placement, and diagnosing power that's out in only part of the house.</p></li>
+    </ol>
+    <p class="also"><strong>Also from reviews:</strong> ceiling fan installation, GFCI outlet replacement, ground fault outlet repairs, light switch repair.</p>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap">
+    <div>
+      <p class="pull">Dave, the owner, went above and beyond even before his arrival by requesting pictures and offering valuable observations/suggestions about my breaker box. These weren't upsell attempts but genuine recommendations to enhance the safety of my home.</p>
+      <p class="cite"><b>Brad B.</b>, after a Tesla EV charger install</p>
+      <span class="gtag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.5 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.9a5 5 0 0 1-2.2 3.3v2.7h3.5c2.1-1.9 3.3-4.7 3.3-7.9z"/><path fill="#34A853" d="M12 23c3 0 5.4-1 7.2-2.7l-3.5-2.7c-1 .7-2.2 1-3.7 1-2.9 0-5.3-1.9-6.2-4.5H2.2v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7.1H2.2a11 11 0 0 0 0 9.8l3.6-2.8z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.1-3.1A11 11 0 0 0 2.2 7.1l3.6 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Google review</span>
+    </div>
+    <div>
+      <svg viewBox="0 0 300 220" style="width:100%;max-width:340px;display:block" aria-hidden="true">
+        <rect x="70" y="20" width="160" height="180" rx="10" fill="#f6efe3" stroke="#1c3640" stroke-width="4"/>
+        <rect x="96" y="48" width="108" height="56" rx="6" fill="#2f6f73"/>
+        <path d="M156 58 L138 80 H152 L144 96 L166 72 H152 L160 58Z" fill="#f6efe3"/>
+        <circle cx="150" cy="140" r="16" fill="none" stroke="#c45f35" stroke-width="4"/>
+        <path d="M150 200 V214 Q150 218 154 218 H260" fill="none" stroke="#1c3640" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="score">
+      <span class="big">5.0</span>
+      <span class="meta"><span class="stars" aria-hidden="true">★★★★★</span><br>94 Google reviews</span>
+    </div>
+    <div class="reviews">
+      <div class="review">
+        <blockquote>“Dave is truly a pleasure to work with, he did such a great a job that I referred him to my friend!”</blockquote>
+        <p class="cite"><b>Mary V.</b> · Google review</p>
+      </div>
+      <div class="review">
+        <blockquote>“He was prompt, and explained what he was doing and gave us a fair price. He left the work area clean and I highly recommend Miklos Electric.”</blockquote>
+        <p class="cite"><b>Genevieve W.</b> · Google review</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="area" style="background:var(--paper2)">
+  <div class="wrap">
+    <svg class="area-map" viewBox="0 0 300 300" aria-hidden="true">
+      <rect width="300" height="300" fill="#efe4d2"/>
+      <path d="M190 0 C200 60 215 110 225 160 C235 210 245 255 255 300 H300 V0Z" fill="#2f6f73"/>
+      <path d="M200 0 C210 60 225 110 235 160 C245 210 255 255 265 300" stroke="#f6efe3" stroke-width="2" fill="none" opacity=".6"/>
+      <circle cx="160" cy="105" r="9" fill="#c45f35"/>
+      <circle cx="160" cy="105" r="22" fill="none" stroke="#c45f35" stroke-width="2" opacity=".5"/>
+      <text x="130" y="111" text-anchor="end" font-family="Libre Baskerville, serif" font-size="17" fill="#1c3640">Palm Coast</text>
+      <circle cx="198" cy="205" r="6" fill="#1c3640"/>
+      <text x="184" y="210" text-anchor="end" font-family="Libre Baskerville, serif" font-size="15" font-style="italic" fill="#1c3640">Flagler Beach</text>
+    </svg>
+    <div>
+      <h2>Serving Palm Coast &amp; the Flagler Beach area</h2>
+      <p>Miklos Electric is based in Palm Coast and serves homes across Palm Coast and the Flagler Beach area, from kitchen lighting to generator hookups.</p>
+      <p class="addr">28 Farrington Ln, Palm Coast, FL 32137</p>
+    </div>
+  </div>
+</section>
+
+<section class="estimate" id="estimate">
+  <div class="wrap">
+    <div>
+      <h2>Tell Dave what you need</h2>
+      <p>Send a quick note and it opens in your email app, addressed to Miklos Electric. Or just call.</p>
+      <div class="contact-plain">
+        <div><span>Dave's cell</span><a href="tel:+13866274642">(386) 627-4642</a></div>
+        <div><span>Office</span><a href="tel:+13866278987">(386) 627-8987</a></div>
+        <div><span>Email</span><a href="mailto:mikloselectric@att.net">mikloselectric@att.net</a></div>
+      </div>
+    </div>
+    <form onsubmit="return sendEstimate(event)">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>What do you need?<textarea name="need" required placeholder="e.g. surge protector, EV charger, outdoor lights not working"></textarea></label>
+      <button class="btn" type="submit" style="justify-content:center">Send estimate request</button>
+      <p class="form-note">Opens your email app with your message ready to send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="fname">Miklos Electric</span>
+    <a href="tel:+13866274642">(386) 627-4642</a>
+    <a href="mailto:mikloselectric@att.net">mikloselectric@att.net</a>
+    <span>Palm Coast, FL · Lic. EC 13001399</span>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+13866274642"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call Dave · (386) 627-4642</a></div>
+
+<script>
+function sendEstimate(e){
+  e.preventDefault();
+  var f=e.target;
+  var subject='Estimate request from '+f.name.value;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  window.location.href='mailto:mikloselectric@att.net?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  return false;
+}
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>R. Thompson Electric, LLC | Electrician in Port St. Lucie, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Erica+One&family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#0e0e0e;--char:#1b1b1b;--yellow:#ffd60a;--white:#ffffff;--bone:#f4f1ea;--grey:#b9b9b9}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--black);color:var(--white);font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:1.55;padding-bottom:70px}
+  a{color:inherit}
+  .disp{font-family:"Erica One",Impact,sans-serif;font-weight:400}
+  .preview-banner{background:var(--yellow);color:var(--black);font-size:14px;text-align:center;padding:9px 16px;font-weight:500;line-height:1.4}
+  .preview-banner a{font-weight:800}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  .top{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:2px solid #2a2a2a}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .logo .mark{width:38px;height:38px;background:var(--yellow);color:var(--black);display:grid;place-items:center;font-family:"Erica One";font-size:22px;line-height:1}
+  .logo b{font-weight:800;font-size:17px;line-height:1.1}
+  .logo b small{display:block;font-weight:500;font-size:12px;color:var(--grey)}
+  .top-call{display:none;background:var(--yellow);color:var(--black);font-weight:800;text-decoration:none;padding:10px 16px}
+
+  .hero{padding:30px 0 0;position:relative}
+  .hero h1{font-family:"Erica One";font-weight:400;font-size:clamp(40px,11.5vw,112px);line-height:.95;letter-spacing:-.01em;color:var(--yellow)}
+  .hero h1 span{display:block;color:var(--white)}
+  .hero-row{display:grid;gap:24px;margin-top:22px;padding-bottom:36px}
+  .hero p.lede{font-size:18px;color:#dedede;max-width:30em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:var(--black);font-weight:800;font-size:19px;text-decoration:none;padding:16px 22px;border:3px solid var(--yellow);cursor:pointer;font-family:inherit}
+  .btn svg{width:20px;height:20px}
+  .btn.ghost{background:transparent;color:var(--white);border-color:var(--white)}
+  .btn:hover{filter:brightness(1.05)}
+  .scorebox{border:3px solid var(--white);padding:18px 20px;display:flex;align-items:center;gap:18px;align-self:start;max-width:340px}
+  .scorebox .n{font-family:"Erica One";font-size:58px;line-height:1;color:var(--yellow)}
+  .scorebox .s{font-weight:700;line-height:1.35}
+  .scorebox .stars{color:var(--yellow);letter-spacing:2px}
+
+  .stripe{height:22px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 18px,var(--black) 18px 36px)}
+
+  section{padding:64px 0}
+  h2{font-family:"Erica One";font-weight:400;font-size:clamp(32px,7.5vw,64px);line-height:1;letter-spacing:-.01em}
+  .light{background:var(--bone);color:var(--black)}
+  .light .sub{color:#444}
+  .sub{margin-top:14px;max-width:36em;color:#cfcfcf}
+
+  .svc{margin-top:34px;border-top:4px solid var(--black)}
+  .svc .row{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;padding:20px 0;border-bottom:2px solid var(--black)}
+  .svc .k{font-family:"Erica One";font-size:34px;line-height:1;min-width:58px}
+  .svc h3{font-weight:800;font-size:22px;line-height:1.2}
+  .svc p{grid-column:2;color:#3a3a3a;font-size:16px}
+
+  .crew-list{margin-top:34px;display:grid;gap:0}
+  .crew{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:20px 0;border-top:2px solid #2e2e2e;align-items:baseline}
+  .crew .who{font-family:"Erica One";font-size:30px;color:var(--yellow);line-height:1}
+  .crew p{color:#dcdcdc}
+  .crew p small{display:block;color:var(--grey);font-size:13px;margin-top:4px}
+
+  .rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+  .rev-score{font-weight:800;font-size:18px}
+  .rev-score .stars{color:#b38f00;letter-spacing:2px}
+  .quotes{margin-top:34px;display:grid;gap:22px}
+  .q{background:var(--white);border:3px solid var(--black);box-shadow:8px 8px 0 var(--black);padding:24px}
+  .q blockquote{font-size:19px;font-weight:500;line-height:1.5}
+  .q .by{margin-top:14px;font-weight:800;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:15px}
+  .q .by span{font-weight:500;color:#555}
+  .q.big{background:var(--yellow)}
+  .q.big blockquote{font-size:clamp(21px,3.6vw,28px);font-weight:700;line-height:1.3}
+
+  .area{display:grid;gap:26px}
+  .area .town{font-family:"Erica One";font-size:clamp(38px,10vw,92px);line-height:.95;color:var(--yellow)}
+
+  .estimate{background:var(--yellow);color:var(--black)}
+  .est-grid{display:grid;gap:34px}
+  .est-contact{margin-top:22px;display:grid;gap:12px;font-size:18px}
+  .est-contact a{font-weight:800;text-decoration:none;border-bottom:3px solid var(--black)}
+  .est-contact span{display:block;font-size:13px;font-weight:700;opacity:.7}
+  form{background:var(--black);color:var(--white);padding:24px;display:grid;gap:14px}
+  label{display:grid;gap:6px;font-weight:700;font-size:14px}
+  input,textarea{font:inherit;font-size:17px;padding:13px;border:2px solid #444;background:#1a1a1a;color:#fff;width:100%}
+  input:focus,textarea:focus{outline:3px solid var(--yellow);outline-offset:0;border-color:var(--yellow)}
+  textarea{min-height:110px;resize:vertical}
+  form .btn{justify-content:center}
+  .note{font-size:13px;color:var(--grey)}
+
+  footer{padding:36px 0;border-top:2px solid #2a2a2a;color:var(--grey);font-size:15px}
+  footer .wrap{display:grid;gap:8px}
+  footer b{color:#fff;font-size:18px}
+  footer a{color:#fff;text-decoration:none;font-weight:700}
+
+  .callbar{position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--yellow);border-top:3px solid var(--black)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--black);text-decoration:none;font-weight:800;font-size:19px;padding:15px}
+  .callbar svg{width:20px;height:20px}
+
+  @media (min-width:860px){
+    body{padding-bottom:0}
+    .callbar{display:none}
+    .top-call{display:inline-block}
+    .hero{padding-top:56px}
+    .hero-row{grid-template-columns:1.6fr 1fr;align-items:end;padding-bottom:60px}
+    .scorebox{justify-self:end}
+    .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:50px}
+    .crew-list{grid-template-columns:1fr 1fr;column-gap:50px}
+    .quotes{grid-template-columns:1.3fr 1fr;align-items:start}
+    .quotes .q.big{grid-row:span 2}
+    .area{grid-template-columns:1fr 1fr;align-items:center}
+    .est-grid{grid-template-columns:1fr 1fr;align-items:start}
+    footer .wrap{grid-template-columns:repeat(4,auto);justify-content:space-between;align-items:center}
+  }
+</style>
+</head>
+<body>
+
+<div class="preview-banner">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for R. Thompson Electric, LLC.</div>
+
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="#"><span class="mark">R</span><b>R. Thompson Electric, LLC<small>Port St. Lucie, FL</small></b></a>
+    <a class="top-call" href="tel:+17723422064">(772) 342-2064</a>
+  </div>
+</div>
+
+<main>
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <h1>The crew a whole condo community <span>calls first.</span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lede">R. Thompson Electric, LLC is the Port St. Lucie electrician one reviewer's entire condo community made its preferred electrical vendor. Reliable. Trustworthy. Efficient.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+17723422064"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call (772) 342-2064</a>
+          <a class="btn ghost" href="#estimate">Free estimate</a>
+        </div>
+      </div>
+      <div class="scorebox">
+        <span class="n">4.6</span>
+        <span class="s"><span class="stars" aria-hidden="true">★</span> Google rating<br>78 Google reviews</span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="stripe" aria-hidden="true"></div>
+
+<section class="light" id="services">
+  <div class="wrap">
+    <h2>Any electrical service you need</h2>
+    <p class="sub">From the services on R. Thompson Electric's own site, plus the jobs Port St. Lucie customers describe in their reviews.</p>
+    <div class="svc">
+      <div class="row"><span class="k">01</span><h3>Socket repair</h3><p>Materials and labor supplied for socket repair jobs.</p></div>
+      <div class="row"><span class="k">02</span><h3>Circuit breaker panel repair</h3><p>Repairs, installation help, or a remodeling upgrade.</p></div>
+      <div class="row"><span class="k">03</span><h3>Lighting installation</h3><p>Including LED lights in kitchens and living rooms.</p></div>
+      <div class="row"><span class="k">04</span><h3>Lost power to part of the house</h3><p>Tracked down and fixed, along with the other small issues while they're there.</p></div>
+      <div class="row"><span class="k">05</span><h3>Pool equipment installation</h3><p>Low voltage and line voltage pool equipment.</p></div>
+      <div class="row"><span class="k">06</span><h3>Condo community projects</h3><p>Everything from small to large projects.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="crew">
+  <div class="wrap">
+    <h2>Names customers remember</h2>
+    <p class="sub">These are the people Port St. Lucie customers name in their Google reviews.</p>
+    <div class="crew-list">
+      <div class="crew"><span class="who">Bob</span><p>Shares the estimate, then gets someone out, even the next morning after a late afternoon call.<small>From reviews by A S and Mikki C.</small></p></div>
+      <div class="crew"><span class="who">Chris</span><p>Thorough, meticulous, and knowledgeable, from a partial power outage to pool equipment.<small>From reviews by A S, Joseph C. and Carey G.</small></p></div>
+      <div class="crew"><span class="who">Will</span><p>Arrived 20 minutes after the appointment was set, and helped with multiple issues.<small>From a review by Mikki C.</small></p></div>
+      <div class="crew"><span class="who">Rick</span><p>Personally stepped up when LED lights needed replacing.<small>From a review by Carey G.</small></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <h2>In their words</h2>
+      <p class="rev-score"><span class="stars" aria-hidden="true">★</span> 4.6 from 78 Google reviews</p>
+    </div>
+    <div class="quotes">
+      <div class="q big">
+        <blockquote>“Their company has become the preferred electrical vendor of our entire condo community. They have handled everything from small to large projects, always exceeding expectations.”</blockquote>
+        <p class="by">Bill P. <span>Google review</span></p>
+      </div>
+      <div class="q">
+        <blockquote>“Will was terrific-arrived 20 minutes after Melanie called to set up the appointment!  Will is a pro!”</blockquote>
+        <p class="by">Mikki C. <span>Google review</span></p>
+      </div>
+      <div class="q">
+        <blockquote>“He personally stepped up and had them replaced for us promptly...no problem..no charge. A stand up guy and a stand up company!”</blockquote>
+        <p class="by">Carey G. <span>Google review</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap area">
+    <div>
+      <p class="town">Port St. Lucie</p>
+    </div>
+    <div>
+      <p style="font-size:19px;color:#e6e6e6">Serving Port St. Lucie homes and condo communities.</p>
+      <p style="margin-top:14px;font-weight:800;font-size:18px">439 SE Cork Rd, Port St. Lucie, FL 34984</p>
+    </div>
+  </div>
+</section>
+
+<section class="estimate" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Get your free estimate</h2>
+      <p style="margin-top:14px;font-size:18px;max-width:28em">Tell them what's going on. The form opens your email app with the details filled in, addressed to R. Thompson Electric.</p>
+      <div class="est-contact">
+        <div><span>Phone</span><a href="tel:+17723422064">(772) 342-2064</a></div>
+        <div><span>Email</span><a href="mailto:rthompsonelectric@yahoo.com">rthompsonelectric@yahoo.com</a></div>
+      </div>
+    </div>
+    <form onsubmit="return sendEstimate(event)">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>What do you need?<textarea name="need" required placeholder="e.g. breaker panel repair, new lighting, outlet not working"></textarea></label>
+      <button class="btn" type="submit">Send estimate request</button>
+      <p class="note">Opens your email app with your message ready to send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>R. Thompson Electric, LLC</b>
+    <a href="tel:+17723422064">(772) 342-2064</a>
+    <a href="mailto:rthompsonelectric@yahoo.com">rthompsonelectric@yahoo.com</a>
+    <span>Port St. Lucie, FL</span>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+17723422064"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call (772) 342-2064</a></div>
+
+<script>
+function sendEstimate(e){
+  e.preventDefault();
+  var f=e.target;
+  var subject='Estimate request from '+f.name.value;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  window.location.href='mailto:rthompsonelectric@yahoo.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  return false;
+}
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

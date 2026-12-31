@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Smiley Electric LLC | Electrician for Bell County &amp; Central Texas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Rose:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fff7e6; --sun:#ffc23a; --sun-deep:#f4a51c; --clay:#c8551f; --navy:#1d2740; --ink:#2a2a33; --sage:#e9efdc;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;padding-bottom:70px}
+a{color:inherit}
+.preview{background:var(--navy);color:#fff;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:var(--sun);font-weight:700}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.rr{font-family:"Red Rose",sans-serif}
+
+/* header */
+.hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Red Rose";font-weight:700;font-size:21px;color:var(--navy)}
+.hdr .tel{display:none;font-weight:700;text-decoration:none;color:var(--clay)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(#ffe7a8 0%,var(--cream) 78%)}
+.sun{position:absolute;right:-92px;top:-70px;width:240px;height:240px;opacity:.95}
+.hdr{position:relative;z-index:2}
+.sun .rays{transform-origin:210px 210px;animation:spin 80s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.sun .rays{animation:none}}
+.hills{display:block;width:100%;height:70px;margin-top:-1px}
+.hero-in{position:relative;padding:38px 0 20px}
+h1{font-weight:700;color:var(--navy);font-size:clamp(36px,9.6vw,70px);line-height:1.02;letter-spacing:-.015em;max-width:13ch}
+.lede{margin-top:18px;font-size:18.5px;max-width:31em}
+.call{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:var(--clay);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:15px 24px;border-radius:999px;box-shadow:0 6px 0 #8f3a12}
+.call:active{transform:translateY(3px);box-shadow:0 3px 0 #8f3a12}
+.alt{display:inline-block;margin:16px 0 0 4px;font-weight:700;color:var(--navy)}
+.rating{margin-top:26px;display:flex;align-items:center;gap:14px}
+.rating .big{font-family:"Red Rose";font-weight:700;font-size:46px;color:var(--navy);line-height:1}
+.rating .st{color:var(--sun-deep);font-size:20px;letter-spacing:2px;line-height:1}
+.rating small{display:block;font-size:14.5px;color:#4b4b55}
+.motto{font-family:"Red Rose";font-weight:500;color:var(--clay);margin-top:6px;font-size:16px}
+
+/* places ribbon */
+.places{background:var(--navy);color:#fff;padding:20px 0}
+.places .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.places p{width:100%;font-size:14.5px;color:#cfd5e6}
+.places span{font-family:"Red Rose";font-weight:700;font-size:20px}
+.places i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:inline-block}
+
+section{padding:62px 0}
+h2{font-weight:700;color:var(--navy);font-size:clamp(28px,6.6vw,44px);line-height:1.08;margin-bottom:14px;max-width:18ch}
+.intro{max-width:36em}
+
+/* services as alternating bands */
+.svc{margin-top:36px;display:grid;gap:0}
+.band{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:26px 0;border-top:2px dashed #e7c983}
+.band:last-child{border-bottom:2px dashed #e7c983}
+.band svg{width:56px;height:56px}
+.band h3{font-weight:700;font-size:23px;color:var(--navy);margin-bottom:6px}
+.band p{max-width:38em}
+.band .tags{margin-top:10px;font-weight:600;color:var(--clay);font-size:15.5px}
+
+/* reviews */
+.rev{background:var(--sun);position:relative}
+.rev h2{color:var(--navy)}
+.rev .count{font-weight:700;color:var(--navy)}
+.lead-q{margin-top:28px;font-family:"Red Rose";font-weight:500;font-size:clamp(22px,5.6vw,34px);line-height:1.25;color:var(--navy);max-width:28em}
+.who{margin-top:12px;font-weight:700;color:#5a3a06}
+.more{margin-top:34px;display:grid;gap:22px}
+.more figure{background:var(--cream);padding:20px 22px;border-radius:4px 22px 22px 22px;position:relative}
+.more blockquote{font-size:17px}
+.more figcaption{margin-top:8px;font-weight:700;font-size:15px;color:var(--clay)}
+.gl{font-size:14px;color:#5a3a06;margin-top:6px}
+
+/* lightning callout */
+.storm{background:var(--sage)}
+.storm .wrap{display:grid;gap:18px}
+.storm p{max-width:40em}
+
+/* estimate */
+.est{background:var(--navy);color:#fff}
+.est h2{color:#fff}
+.est-grid{display:grid;gap:34px}
+form{background:var(--cream);color:var(--ink);padding:22px;border-radius:6px;display:grid;gap:14px}
+label{font-weight:700;font-size:15px;display:grid;gap:5px}
+input,textarea{font:inherit;font-weight:400;border:2px solid #e2cf9f;background:#fff;border-radius:6px;padding:12px;width:100%}
+input:focus,textarea:focus{outline:3px solid var(--sun);border-color:var(--sun-deep)}
+textarea{min-height:110px}
+button{font:inherit;font-weight:700;font-size:18px;background:var(--clay);color:#fff;border:0;border-radius:999px;padding:14px;cursor:pointer}
+.contact a{text-decoration:none}
+.contact .ph{font-family:"Red Rose";font-weight:700;font-size:clamp(30px,8vw,42px);color:var(--sun)}
+.contact .em{font-size:17px;border-bottom:2px solid var(--sun);word-break:break-all}
+.contact p{margin-top:14px;color:#cfd5e6}
+
+footer{background:#151c2f;color:#cfd5e6;padding:30px 0 36px;font-size:15px}
+footer .n{font-family:"Red Rose";font-weight:700;color:#fff;font-size:19px;margin-bottom:6px}
+footer a{color:#fff;text-decoration:none}
+
+.callbar{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;background:var(--clay)}
+.callbar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px}
+
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .hdr .tel{display:inline}
+  .sun{width:560px;height:560px;right:-130px;top:70px}
+  .hero-in{padding:60px 0 30px}
+  .band{grid-template-columns:90px 280px 1fr;align-items:start;padding:32px 0}
+  .band svg{width:70px;height:70px}
+  .band .txt{display:contents}
+  .more{grid-template-columns:1fr 1fr}
+  .est-grid{grid-template-columns:1.1fr 1fr;align-items:start}
+  .storm .wrap{grid-template-columns:1fr 1.3fr;align-items:center}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Smiley Electric.</div>
+
+<header class="hero">
+  <svg class="sun" viewBox="0 0 420 420" aria-hidden="true">
+    <g class="rays" stroke="#ffb627" stroke-width="10" stroke-linecap="round">
+      <line x1="210" y1="20" x2="210" y2="70"/><line x1="210" y1="350" x2="210" y2="400"/>
+      <line x1="20" y1="210" x2="70" y2="210"/><line x1="350" y1="210" x2="400" y2="210"/>
+      <line x1="76" y1="76" x2="111" y2="111"/><line x1="309" y1="309" x2="344" y2="344"/>
+      <line x1="76" y1="344" x2="111" y2="309"/><line x1="309" y1="111" x2="344" y2="76"/>
+    </g>
+    <circle cx="210" cy="210" r="112" fill="#ffc23a"/>
+    <path d="M160 228 q50 52 100 0" fill="none" stroke="#c8551f" stroke-width="10" stroke-linecap="round"/>
+  </svg>
+  <div class="wrap">
+    <div class="hdr">
+      <a class="brand" href="#">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#1d2740"/><path d="M19 6l-8 13h5l-2 9 8-13h-5z" fill="#ffc23a"/></svg>
+        Smiley Electric</a>
+      <a class="tel" href="tel:+12549312980">(254) 931-2980</a>
+    </div>
+    <div class="hero-in">
+      <h1>Honest, upfront electrical work for Bell County homes.</h1>
+      <p class="lede">A licensed and insured electrical company led by a Master Electrician, serving Bell County, Waco, Georgetown and surrounding Central Texas with repairs, generator installs, RV plugs and complete wiring.</p>
+      <a class="call" href="tel:+12549312980">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+        Call (254) 931-2980</a>
+      <a class="alt" href="#estimate">or request a quote →</a>
+      <div class="rating">
+        <div class="big">5.0</div>
+        <div><div class="st" aria-hidden="true">★★★★★</div><small>35 Google reviews</small></div>
+      </div>
+      <p class="motto">Precision. Punctuality. Excellence.</p>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 V40 C180 10 320 52 520 30 S880 8 1040 34 S1160 40 1200 30 V70Z" fill="#1d2740"/></svg>
+</header>
+
+<div class="places">
+  <div class="wrap">
+    <p>Proudly serving</p>
+    <span>Bell County</span><i></i><span>Waco</span><i></i><span>Georgetown</span><i></i><span>Central Texas</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Residential and new construction, done safe and to code</h2>
+    <p class="intro">Homeowners and builders rely on Smiley Electric LLC for safe, code-compliant work, fast response times and dependable service, whether it's a quick repair or a full electrical installation.</p>
+    <div class="svc">
+      <div class="band">
+        <svg viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="33" fill="#ffc23a"/><path d="M22 46V28l13-9 13 9v18z" fill="none" stroke="#1d2740" stroke-width="3.5" stroke-linejoin="round"/><path d="M36 30l-5 8h4l-1 6 5-8h-4z" fill="#c8551f"/></svg>
+        <div class="txt"><h3>Electrical remodel</h3>
+        <p>Upgrading an older home, renovating a kitchen or bathroom, or adding new electrical features, for homes and new construction projects. Reliable service, affordable rates and personalized attention so the project is finished efficiently and stress-free.</p></div>
+      </div>
+      <div class="band">
+        <svg viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="33" fill="#e9efdc"/><rect x="22" y="18" width="26" height="34" rx="3" fill="none" stroke="#1d2740" stroke-width="3.5"/><path d="M29 27h12M29 35h12M29 43h12" stroke="#c8551f" stroke-width="3.5" stroke-linecap="round"/></svg>
+        <div class="txt"><h3>Electrical installation</h3>
+        <p>New wiring, generator installation, RV plug setups, panel upgrades and full electrical installs for new construction, handled by a licensed and insured Master Electrician.
+        <span class="tags" style="display:block">Generators · RV plugs · Panel upgrades · New wiring</span></p></div>
+      </div>
+      <div class="band">
+        <svg viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="33" fill="#ffd9c2"/><circle cx="35" cy="31" r="11" fill="none" stroke="#1d2740" stroke-width="3.5"/><path d="M30 46h10M31 51h8" stroke="#1d2740" stroke-width="3.5" stroke-linecap="round"/><path d="M35 24v7l4 3" stroke="#c8551f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+        <div class="txt"><h3>Repair &amp; troubleshooting</h3>
+        <p>Flickering lights, faulty outlets, breaker issues and electrical failures, diagnosed quickly and fixed at competitive rates with safe, reliable, code-compliant repairs.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" id="reviews">
+  <div class="wrap">
+    <h2>Honest, fast, and priced right</h2>
+    <p class="count">5.0 stars from 35 Google reviews</p>
+    <p class="lead-q">“Great Guy! Honest! Upfront! Reasonable Price. Went Straight To Work And Did Fast And Quality Work. Didn't Leave Any Wiring And Trash Behind.”</p>
+    <p class="who">BJ H. · Google review</p>
+    <div class="more">
+      <figure>
+        <blockquote>“Thomas was wonderful! Very professional and left a clean work space. Very affordable. We called to get a new 50/30 amp box and he was here in 3 days!”</blockquote>
+        <figcaption>Penny E. <span class="gl">· Google review</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote>“Smiley effected the repair and replacement of a damaged electrical line without cutting into my sheetrock. He was professional and punctual and didn't break my budget.”</blockquote>
+        <figcaption>John C. <span class="gl">· Google review</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="storm">
+  <div class="wrap">
+    <h2>From TV-mount mishaps to lightning strikes</h2>
+    <p>Customers describe calling Smiley Electric for a house hit by lightning, a new 50/30 amp box, a 50 amp generator cut over outlet that let them power the home during a blackout, and a damaged line repaired without cutting into the sheetrock. Another customer brought Smiley in to get a stalled project back on track after their previous electrician disappeared.</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Request a quote</h2>
+      <p style="color:#cfd5e6;margin-bottom:22px;max-width:30em">Tell Smiley Electric what's going on. This opens your email app with the details filled in, ready to send.</p>
+      <form id="quote">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?<textarea name="need" placeholder="Breaker keeps tripping, RV plug, generator hookup, kitchen remodel…" required></textarea></label>
+        <button type="submit">Open my email to send</button>
+      </form>
+    </div>
+    <div class="contact">
+      <p style="margin-top:0">Rather talk it through?</p>
+      <a class="ph" href="tel:+12549312980">(254) 931-2980</a>
+      <p>Email</p>
+      <a class="em" href="mailto:smileyelectricllc1@gmail.com">smileyelectricllc1@gmail.com</a>
+      <p>Serving Bell County, Waco, Georgetown and surrounding Central Texas areas.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="n">Smiley Electric LLC</p>
+    <p><a href="tel:+12549312980">(254) 931-2980</a> · <a href="mailto:smileyelectricllc1@gmail.com">smileyelectricllc1@gmail.com</a> · Bell County, Central Texas</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+12549312980">Call Smiley Electric · (254) 931-2980</a></div>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:smileyelectricllc1@gmail.com?subject='+encodeURIComponent('Quote request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

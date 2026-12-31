@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Electrical Services | Electricians in Santa Fe, NM | (505) 982-8447</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f3e8d6; --sand2:#ead9bf; --clay:#a9532f; --clay-dk:#7d3a1f; --ink:#33221a; --muted:#6c5446;
+  --sage:#5f6b4e; --turq:#2c6f6b; --line:#d6c2a3;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 17px/1.6 Karla,system-ui,sans-serif}
+a{color:inherit}
+.preview{background:var(--ink);color:#f3e8d6;font-size:14px;line-height:1.4;padding:9px 16px;text-align:center}
+.preview a{color:#f0b48f;font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Sorts Mill Goudy",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.brand{font-family:"Sorts Mill Goudy",serif;font-size:22px;line-height:1.1}
+.brand small{display:block;font-family:Karla,sans-serif;font-size:13px;color:var(--muted);letter-spacing:.02em}
+.toptel{font-weight:700;text-decoration:none;border-bottom:2px solid var(--clay);white-space:nowrap}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:end;padding:26px 0 56px}
+.hero h1{font-size:clamp(40px,6.6vw,78px);letter-spacing:-.01em}
+.lede{font-size:19px;max-width:34em;color:var(--muted);margin:22px 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--clay);color:#fff8ef;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:2px;font-size:18px}
+.btn:hover{background:var(--clay-dk)}
+.btn svg{width:20px;height:20px}
+.ghost{font-weight:700;text-decoration:none;padding:14px 6px;border-bottom:2px solid var(--ink)}
+.arch{position:relative;background:var(--clay);color:#fbefe0;padding:64px 30px 34px;border-radius:200px 200px 0 0;text-align:center;box-shadow:14px 14px 0 var(--sand2)}
+.arch .num{font-family:"Sorts Mill Goudy",serif;font-size:104px;line-height:.9}
+.arch .stars{letter-spacing:4px;font-size:20px;color:#ffd7a8;margin:6px 0 8px}
+.arch p{margin:0;font-size:16px}
+.arch .note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,239,220,.35);font-family:"Sorts Mill Goudy",serif;font-style:italic;font-size:21px;line-height:1.3}
+
+/* strata */
+.strata{background:var(--ink);color:#f3e8d6}
+.strata .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;padding-top:70px;padding-bottom:70px}
+.strata h2{font-size:clamp(34px,4.6vw,54px)}
+.strata .intro p{color:#d9c6ab;margin:18px 0 0}
+.layers{border-radius:3px;overflow:hidden}
+.layer{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px 24px}
+.layer h3{font-size:26px;margin-bottom:4px}
+.layer p{margin:0;font-size:16px}
+.layer svg{width:46px;height:46px}
+.l1{background:#e8d3b1;color:var(--ink)}
+.l2{background:#c98a5d;color:#2a1a12}
+.l3{background:#8f4a2a;color:#fbeee0}
+.l4{background:#5a2e1c;color:#fbeee0}
+
+/* services */
+.services{padding:76px 0 40px}
+.services header{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:16px}
+.services h2{font-size:clamp(34px,4.6vw,54px)}
+.services header p{margin:0;max-width:28em;color:var(--muted)}
+.svc{list-style:none;margin:0;padding:0;columns:2;column-gap:56px}
+.svc li{break-inside:avoid;padding:16px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
+.svc li b{font-family:"Sorts Mill Goudy",serif;font-weight:400;font-size:22px;color:var(--clay-dk);min-width:28px}
+.svc li span{font-size:18px}
+.slogan{font-family:"Sorts Mill Goudy",serif;font-style:italic;font-size:clamp(26px,3.6vw,40px);text-align:center;margin:56px auto 0;max-width:22em;line-height:1.2}
+.slogan small{display:block;font-family:Karla,sans-serif;font-style:normal;font-size:14px;color:var(--muted);margin-top:10px}
+
+/* reviews */
+.reviews{padding:60px 0 70px}
+.reviews h2{font-size:clamp(32px,4.4vw,50px);max-width:16em}
+.reviews .meta{color:var(--muted);margin:10px 0 34px}
+.rv{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.rv blockquote{margin:0;background:#fbf4e8;border-left:6px solid var(--clay);padding:26px 28px}
+.rv blockquote:first-child{grid-row:span 2;background:var(--turq);color:#f1f5ef;border-left-color:#e8d3b1}
+.rv blockquote:first-child p{font-size:24px}
+.rv p{font-family:"Sorts Mill Goudy",serif;font-size:20px;line-height:1.4;margin:0 0 14px}
+.rv cite{font-style:normal;font-weight:700;font-size:15px}
+.rv cite span{font-weight:400;opacity:.8}
+
+/* tips */
+.tips{background:var(--sand2);padding:64px 0}
+.tips .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
+.tips h2{font-size:clamp(30px,4vw,46px)}
+.tips .intro p{color:var(--muted)}
+.tips ol{margin:0;padding:0;list-style:none;counter-reset:t}
+.tips li{counter-increment:t;position:relative;padding:0 0 22px 58px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.tips li:before{content:counter(t);position:absolute;left:0;top:-4px;font-family:"Sorts Mill Goudy",serif;font-size:40px;color:var(--clay);line-height:1}
+.tips li strong{display:block;font-size:18px}
+
+/* estimate */
+.est{padding:76px 0}
+.est .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.est h2{font-size:clamp(34px,4.6vw,54px)}
+.est .contact{margin-top:24px;font-size:19px}
+.est .contact a{display:block;font-weight:700;text-decoration:none;margin:6px 0}
+.est .contact address{font-style:normal;color:var(--muted);margin-top:14px}
+form{background:#fbf4e8;padding:30px;border-top:6px solid var(--clay)}
+label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid #c7b08f;background:#fff;border-radius:2px;margin-bottom:18px;color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+form button{border:0;cursor:pointer;width:100%;justify-content:center}
+form small{display:block;color:var(--muted);margin-top:12px;font-size:14px}
+
+footer{background:var(--ink);color:#e9d9c0;padding:44px 0 110px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer .fb{font-family:"Sorts Mill Goudy",serif;font-size:28px;color:#fff3e4}
+footer a{text-decoration:none;font-weight:700}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;background:var(--clay);color:#fff8ef;text-decoration:none;text-align:center;font-weight:700;font-size:18px;padding:15px 12px calc(15px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px rgba(51,34,26,.25)}
+
+@media (max-width:860px){
+  .hero,.strata .wrap,.tips .wrap,.est .wrap{grid-template-columns:1fr;gap:32px}
+  .rv{grid-template-columns:1fr}
+  .rv blockquote:first-child{grid-row:auto}
+  .svc{columns:1}
+  .hero{padding:10px 0 44px}
+  .arch{padding:50px 22px 28px;box-shadow:10px 10px 0 var(--sand2)}
+  .arch .num{font-size:84px}
+  .callbar{display:block}
+  .toptel{display:none}
+}
+@media (max-width:420px){
+  body{font-size:16px}
+  .lede{font-size:17px;margin:16px 0 20px}
+  .layer{grid-template-columns:48px 1fr;padding:20px 18px;gap:14px}
+  .layer svg{width:38px;height:38px}
+  form{padding:22px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Electrical Services.</div>
+
+<div class="wrap">
+  <div class="top">
+    <div class="brand">Electrical Services<small>339 Rodeo Rd, Santa Fe, NM</small></div>
+    <a class="toptel" href="tel:+15059828447">(505) 982-8447</a>
+  </div>
+
+  <section class="hero">
+    <div>
+      <h1>Santa Fe’s electricians, from a single light bulb to a line underground.</h1>
+      <p class="lede">Repairs, rewiring, new construction and renovations across the Santa Fe area, plus private underground utility line locating and a bucket truck for the high-up work. Their site offers 24-hour emergency service.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+15059828447"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (505) 982-8447</a>
+        <a class="ghost" href="#estimate">Ask for an estimate</a>
+      </div>
+    </div>
+    <aside class="arch" aria-label="Google rating">
+      <div class="num">4.8</div>
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <p>from 240 Google reviews</p>
+      <div class="note">“Fast to respond in an emergency as well.”<br><span style="font-family:Karla,sans-serif;font-style:normal;font-size:14px">Randolph B., Google review</span></div>
+    </aside>
+  </section>
+</div>
+
+<section class="strata" aria-labelledby="strata-h">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="strata-h">Up on the pole, inside the walls, down in the ground.</h2>
+      <p>Their own words: “We Do It All. We'll Even Change a Light Bulb!” Here is what that covers, top to bottom.</p>
+    </div>
+    <div class="layers">
+      <div class="layer l1">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 42V14h16"/><path d="M26 10h12v8H26z"/><path d="M32 18v6"/><path d="M28 30l4-6 4 6"/></svg>
+        <div><h3>High-up work</h3><p>They own a bucket truck for security lighting and other high-up locations. Reviewers also mention conduit repairs on a roof.</p></div>
+      </div>
+      <div class="layer l2">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 22L24 9l16 13"/><path d="M12 19v21h24V19"/><path d="M22 26l-3 6h6l-3 6"/></svg>
+        <div><h3>Inside the house</h3><p>Electrical repairs, inspections, whole-house rewiring, LED lighting, and power restoration when something goes out.</p></div>
+      </div>
+      <div class="layer l3">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 40h36"/><path d="M10 40V20h12v20"/><path d="M26 40V12h12v28"/><path d="M14 26h4M14 32h4M30 18h4M30 24h4M30 30h4"/></svg>
+        <div><h3>Building and remodeling</h3><p>Contracting for new construction, renovations and tenant improvements throughout the Santa Fe area.</p></div>
+      </div>
+      <div class="layer l4">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 16h40"/><path d="M8 28h10l4 6h18" stroke-dasharray="3 3"/><circle cx="24" cy="10" r="3"/><path d="M24 13v6"/></svg>
+        <div><h3>Underground</h3><p>Their newest offering: complete private underground utility line locating, and fixing a break underground.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services wrap" aria-labelledby="svc-h">
+  <header>
+    <h2 id="svc-h">The work, in their words</h2>
+    <p>Serving the Santa Fe, NM area from Rodeo Road. Here is the list straight from their site and their Google reviews.</p>
+  </header>
+  <ul class="svc">
+    <li><b>i</b><span>Electrical repairs and problem diagnosis</span></li>
+    <li><b>ii</b><span>24-hour emergency service</span></li>
+    <li><b>iii</b><span>Inspections</span></li>
+    <li><b>iv</b><span>Whole-house rewiring</span></li>
+    <li><b>v</b><span>New construction contracting</span></li>
+    <li><b>vi</b><span>Renovations and tenant improvements</span></li>
+    <li><b>vii</b><span>LED lighting</span></li>
+    <li><b>viii</b><span>Security lighting by bucket truck</span></li>
+    <li><b>ix</b><span>Private underground utility line locating</span></li>
+    <li><b>x</b><span>Irrigation controller wiring and GFI problems</span></li>
+  </ul>
+  <p class="slogan">“Whether you need an inspection performed or would like your entire house rewired…”<small>From the Electrical Services website</small></p>
+</section>
+
+<section class="reviews wrap" aria-labelledby="rv-h">
+  <h2 id="rv-h">What Santa Fe says about Scott, Cesar and Johnny</h2>
+  <p class="meta">4.8 stars from 240 Google reviews. A few of them, word for word:</p>
+  <div class="rv">
+    <blockquote>
+      <p>“Scott and Caesar are the dream team. Very professional with a fun attitude, but most importantly, they know what they are doing. A one-stop shop for line locating and fixing a break underground, but also excellent at many other electrical services.”</p>
+      <cite>Randolph B. <span>· Google review</span></cite>
+    </blockquote>
+    <blockquote>
+      <p>“We called the morning of our issue and they had Scott at the house by noon!”</p>
+      <cite>Julia W. <span>· Google review</span></cite>
+    </blockquote>
+    <blockquote>
+      <p>“Johnny Fresquez was an excellent and efficient electrician. … Went out of his way to help us understand choices and options.”</p>
+      <cite>Stewart L. <span>· Google review</span></cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="tips" aria-labelledby="tips-h">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="tips-h">Before you call: two things to check</h2>
+      <p>Advice from their own site that may save you time and money on minor problems.</p>
+    </div>
+    <ol>
+      <li><strong>Check the breakers.</strong>Know where your main breaker panel or fuse box is. After an outage, breakers should be “on.” If one is off, push the handle all the way to “off,” then back to “on.”</li>
+      <li><strong>Reset the GFI.</strong>If bathroom outlets aren’t working, find the GFI receptacle (bathroom, garage, kitchen, or an outside receptacle) and push the reset button. If it won’t reset, call your electrician.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="est" id="estimate" aria-labelledby="est-h">
+  <div class="wrap">
+    <div>
+      <h2 id="est-h">Tell them what’s going on.</h2>
+      <p class="lede" style="margin-bottom:0">Send a short note and it opens in your email app, addressed to Electrical Services. Or just call.</p>
+      <div class="contact">
+        <a href="tel:+15059828447">(505) 982-8447</a>
+        <a href="mailto:electricalservices@att.net">electricalservices@att.net</a>
+        <address>339 Rodeo Rd, Santa Fe, NM 87505</address>
+      </div>
+    </div>
+    <form id="est">
+      <label for="n">Your name</label>
+      <input id="n" name="n" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="p" type="tel" autocomplete="tel" required>
+      <label for="m">What do you need?</label>
+      <textarea id="m" name="m" placeholder="A dead outlet, new lighting, a line to locate…" required></textarea>
+      <button class="btn" type="submit">Send estimate request</button>
+      <small>Opens your email app with your message ready to send.</small>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><div class="fb">Electrical Services</div>Santa Fe, New Mexico</div>
+    <div><a href="tel:+15059828447">(505) 982-8447</a><br><a href="mailto:electricalservices@att.net">electricalservices@att.net</a><br>339 Rodeo Rd, Santa Fe, NM 87505</div>
+    <div>Preview by <a href="https://ridgelinersites.com">Ridgeliner Sites</a></div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+15059828447">Call Electrical Services · (505) 982-8447</a>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:electricalservices@att.net?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

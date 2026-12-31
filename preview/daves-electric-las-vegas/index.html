@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dave's Electric | Las Vegas Electrician | (702) 419-8341</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6efe3;--ink:#17130f;--red:#d93a24;--red-dk:#b02c1a;--teal:#155e5a;--sun:#f2b134;--grey:#5d554c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif}
+a{color:inherit}
+.preview{background:var(--cream);color:var(--ink);border-bottom:3px solid var(--ink);font-size:14px;line-height:1.4;padding:9px 16px;text-align:center}
+.preview a{font-weight:800;color:var(--red-dk)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.mono{font-family:"Rubik Mono One",sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h1,h2{margin:0}
+
+/* hero */
+.hero{background:var(--ink);color:var(--cream);padding:0 0 60px;position:relative;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:18px 0 0;gap:10px}
+.wordmark{font-family:"Rubik Mono One",sans-serif;font-size:18px;letter-spacing:.02em}
+.wordmark span{display:inline-block;width:12px;height:12px;background:var(--red);border-radius:50%;margin-right:8px;vertical-align:1px}
+.bartel{font-weight:800;text-decoration:none;color:var(--sun);white-space:nowrap}
+.hgrid{display:grid;grid-template-columns:1.35fr .9fr;gap:44px;align-items:center;padding-top:44px}
+.hero h1{font-size:clamp(34px,6vw,76px)}
+.hero h1 .l2{display:block;margin-top:.18em;color:var(--cream);-webkit-text-stroke:0}
+.hero .sub{font-size:19px;color:#d8cfc2;max-width:32em;margin:24px 0 30px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:19px;padding:16px 26px;border:3px solid var(--red)}
+.btn:hover{background:var(--red-dk);border-color:var(--red-dk)}
+.btn svg{width:20px;height:20px}
+.btn2{display:inline-block;font-weight:800;text-decoration:none;padding:16px 22px;border:3px solid var(--cream);margin-left:10px}
+.sign{position:relative;background:var(--teal);padding:34px 26px;text-align:center;border:3px solid var(--cream)}
+.sign:before{content:"";position:absolute;inset:9px;border:6px dotted var(--sun);pointer-events:none}
+.sign .big{font-family:"Rubik Mono One",sans-serif;font-size:96px;line-height:1;color:var(--cream)}
+.sign .st{color:var(--sun);font-size:24px;letter-spacing:5px;margin:6px 0}
+.sign p{margin:0;font-weight:600}
+.sign .own{margin-top:18px;font-size:14px;color:#cfe3df;font-weight:400}
+
+/* ticker strip */
+.strip{background:var(--sun);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);overflow:hidden}
+.strip p{margin:0;padding:14px 0;font-family:"Rubik Mono One",sans-serif;font-size:15px;white-space:nowrap;text-align:center}
+.strip i{font-style:normal;color:var(--red-dk);margin:0 14px}
+
+/* services mosaic */
+.svc{padding:80px 0 70px}
+.svc .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.svc h2{font-size:clamp(28px,4.2vw,52px)}
+.svc .head p{margin:0;color:var(--grey);font-size:18px}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:3px solid var(--ink)}
+.tile{padding:26px 24px;border:1.5px solid var(--ink);min-height:170px;display:flex;flex-direction:column;justify-content:space-between}
+.tile b{font-family:"Rubik Mono One",sans-serif;font-weight:400;font-size:20px;line-height:1.15}
+.tile p{margin:10px 0 0;font-size:15px}
+.t1{grid-column:span 2;background:var(--red);color:#fff}
+.t1 b{font-size:30px}
+.t2{background:var(--cream)}
+.t3{background:var(--ink);color:var(--cream)}
+.t4{background:var(--cream)}
+.t5{background:var(--teal);color:#fff}
+.t6{grid-column:span 2;background:var(--sun)}
+.t7{grid-column:span 4;background:var(--cream);min-height:0;flex-direction:row;align-items:center;gap:18px;flex-wrap:wrap}
+.t7 p{margin:0;font-size:17px}
+
+/* reviews */
+.rv{background:var(--ink);color:var(--cream);padding:80px 0}
+.rv h2{font-size:clamp(26px,3.8vw,46px);max-width:17em}
+.rv .meta{color:#c8bfb2;margin:14px 0 40px}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.r{margin:0;border:3px solid var(--cream);padding:28px;position:relative}
+.r.big{grid-row:span 2;background:var(--red);border-color:var(--red)}
+.r.big p{font-size:23px;font-weight:600}
+.r p{margin:0 0 18px;font-size:19px;line-height:1.5}
+.r cite{font-style:normal;font-family:"Rubik Mono One",sans-serif;font-size:14px}
+.r cite span{font-family:"Public Sans",sans-serif;font-weight:400;opacity:.8}
+.r.t{background:var(--teal);border-color:var(--teal)}
+
+/* estimate */
+.est{padding:80px 0}
+.est .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start}
+.est h2{font-size:clamp(28px,4.2vw,52px)}
+.est .lede{color:var(--grey);font-size:18px}
+.c a{display:block;text-decoration:none;font-weight:800;font-size:22px;margin:6px 0;word-break:break-word}
+.c a.ph{font-family:"Rubik Mono One",sans-serif;font-weight:400;font-size:26px;color:var(--red-dk)}
+.c address{font-style:normal;color:var(--grey);margin-top:12px}
+form{border:3px solid var(--ink);padding:30px;background:#fffaf2;box-shadow:10px 10px 0 var(--ink)}
+label{display:block;font-weight:800;font-size:15px;margin-bottom:6px}
+input,textarea{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--ink);background:#fff;margin-bottom:18px;border-radius:0;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid var(--sun)}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%;justify-content:center;cursor:pointer}
+form small{display:block;margin-top:12px;color:var(--grey);font-size:14px}
+
+footer{background:var(--ink);color:var(--cream);padding:46px 0 110px;font-size:15px;border-top:6px solid var(--red)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer .fb{font-family:"Rubik Mono One",sans-serif;font-size:22px}
+footer a{text-decoration:none;font-weight:800}
+
+.callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--red);color:#fff;text-decoration:none;text-align:center;font-weight:800;font-size:18px;padding:15px 12px calc(15px + env(safe-area-inset-bottom));border-top:3px solid var(--ink)}
+
+@media (max-width:880px){
+  .hgrid,.svc .head,.est .wrap{grid-template-columns:1fr;gap:30px}
+  .hgrid{padding-top:28px}
+  .mosaic{grid-template-columns:1fr 1fr}
+  .t1,.t6,.t7{grid-column:span 2}
+  .rgrid{grid-template-columns:1fr}
+  .r.big{grid-row:auto}
+  .callbar{display:block}
+  .bartel{display:none}
+  .strip p{font-size:12px;white-space:normal;line-height:1.9}
+}
+@media (max-width:420px){
+  body{font-size:16px}
+  .hero .sub{font-size:17px;margin:18px 0 22px}
+  .btn2{margin:12px 0 0;display:block;text-align:center}
+  .btn{width:100%;justify-content:center}
+  .sign .big{font-size:76px}
+  .mosaic{grid-template-columns:1fr}
+  .t1,.t6,.t7{grid-column:auto}
+  .tile{min-height:0}
+  .t1 b{font-size:24px}
+  form{padding:22px;box-shadow:6px 6px 0 var(--ink)}
+  .c a.ph{font-size:22px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Dave's Electric.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <div class="wordmark"><span></span>Dave’s Electric</div>
+      <a class="bartel" href="tel:+17024198341">(702) 419-8341</a>
+    </div>
+    <div class="hgrid">
+      <div>
+        <h1 class="mono">Big jobs, small jobs.<span class="l2">Las Vegas calls Dave’s.</span></h1>
+        <p class="sub">Residential and commercial electrical work across Las Vegas, from a new ceiling fan to a panel repair to a business sign three other companies couldn’t figure out. Call for a free estimate.</p>
+        <a class="btn" href="tel:+17024198341"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (702) 419-8341</a><a class="btn2" href="#estimate">Free estimate</a>
+      </div>
+      <div class="sign" aria-label="Google rating">
+        <div class="big">4.8</div>
+        <div class="st" aria-hidden="true">★★★★★</div>
+        <p>34 Google reviews</p>
+        <p class="own">Identifies as veteran-owned and women-owned on Google</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><p>Residential<i>●</i>Commercial<i>●</i>Free estimates<i>●</i>1535 W Oakey Blvd</p></div>
+
+<section class="svc" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="svc-h" class="mono">No job too big or too small.</h2>
+      <p>That’s their promise on their own site. Here’s the kind of work Las Vegas customers describe in their Google reviews.</p>
+    </div>
+    <div class="mosaic">
+      <div class="tile t1"><b>Electrical panel repair</b><p>“Extremely fast response and thorough repair on our electrical panel.” Brooke W.</p></div>
+      <div class="tile t2"><b>Ceiling fans</b><p>Installed even where no light existed before.</p></div>
+      <div class="tile t3"><b>Dedicated circuits</b><p>Plus “a few other items” on the same visit.</p></div>
+      <div class="tile t4"><b>Wire concealment</b><p>Including fixing another company’s failed install.</p></div>
+      <div class="tile t5"><b>Business signs</b><p>Diagnosed and fixed after three other companies couldn’t.</p></div>
+      <div class="tile t6"><b>Lights and outlets with no power</b><p>Troubleshooting kitchen lights and outlets until the power was restored.</p></div>
+      <div class="tile t7"><b>Residential and commercial</b><p>Friendly, professional and knowledgeable staff, in their words: “so you're in good hands.”</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rv" aria-labelledby="rv-h">
+  <div class="wrap">
+    <h2 id="rv-h" class="mono">4.8 stars from 34 Google reviews.</h2>
+    <p class="meta">Three of them, word for word.</p>
+    <div class="rgrid">
+      <blockquote class="r big">
+        <p>“I was dealing with ongoing issues with my business sign and had 3 different companies come out before, but none of them could figure out the problem. Dave’s electric was able to diagnose and fix it without any hassle.”</p>
+        <cite>Rosalynd A. <span>· Google review</span></cite>
+      </blockquote>
+      <blockquote class="r">
+        <p>“After a failed wire concealment install from an electronics company I reached out to Dave’s. They had someone at the house in less than an hour and completed the job with no hiccups.”</p>
+        <cite>Tyler D. <span>· Google review</span></cite>
+      </blockquote>
+      <blockquote class="r t">
+        <p>“Guillermo was incredibly kind and knowledgeable, and Ronda was very helpful setting everything up with great communication.”</p>
+        <cite>Brooke W. <span>· Google review</span></cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate" aria-labelledby="est-h">
+  <div class="wrap">
+    <div>
+      <h2 id="est-h" class="mono">Get your free estimate.</h2>
+      <p class="lede">Tell Dave’s Electric what you need. The form opens your email app with the message ready to send. Or call or email directly:</p>
+      <div class="c">
+        <a class="ph" href="tel:+17024198341">(702) 419-8341</a>
+        <a href="mailto:daveselectriclv@gmail.com">daveselectriclv@gmail.com</a>
+        <address>1535 W Oakey Blvd, Las Vegas, NV 89102</address>
+      </div>
+    </div>
+    <form id="est">
+      <label for="n">Your name</label>
+      <input id="n" name="n" autocomplete="name" required>
+      <label for="p">Phone</label>
+      <input id="p" name="p" type="tel" autocomplete="tel" required>
+      <label for="m">What do you need?</label>
+      <textarea id="m" name="m" placeholder="Ceiling fan, panel, a dead outlet, a sign that won’t light…" required></textarea>
+      <button class="btn" type="submit">Send estimate request</button>
+      <small>Opens your email app. Nothing is sent until you press send there.</small>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><div class="fb">Dave’s Electric</div>Las Vegas, Nevada</div>
+    <div><a href="tel:+17024198341">(702) 419-8341</a><br><a href="mailto:daveselectriclv@gmail.com">daveselectriclv@gmail.com</a><br>1535 W Oakey Blvd, Las Vegas, NV 89102</div>
+    <div>Preview by <a href="https://ridgelinersites.com">Ridgeliner Sites</a></div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+17024198341">Call Dave’s Electric · (702) 419-8341</a>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\n'+f.m.value;location.href='mailto:daveselectriclv@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

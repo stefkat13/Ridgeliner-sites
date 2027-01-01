@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Garage Door Fix, LLC | Garage Door Repair in Cape Coral, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f7efe1;--sand2:#efe2cb;--gulf:#0d4f56;--deep:#083238;--sea:#1b8b8a;--coral:#e8603f;--sun:#f4a340;--ink:#123033;--muted:#4d6466}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:74px}
+a{color:inherit}
+.preview{background:var(--deep);color:#e8f4f1;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:#ffd9a8;font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.kan{font-family:Kanit,sans-serif}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0 6px}
+.brand{font-family:Kanit;font-weight:700;font-size:21px;line-height:1.05;color:var(--gulf);text-decoration:none;display:flex;gap:10px;align-items:center}
+.brand small{display:block;font-family:Figtree;font-weight:500;font-size:13px;color:var(--muted)}
+.top .tcall{display:none;background:var(--gulf);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
+
+.hero{position:relative;overflow:hidden}
+.hero-in{position:relative;z-index:2;padding-top:26px}
+h1{font-weight:800;font-size:clamp(44px,13vw,96px);line-height:.95;letter-spacing:-.01em;color:var(--gulf);max-width:11ch}
+.lede{margin-top:18px;font-size:19px;max-width:30em;color:#24403f}
+.cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:16px 26px;border-radius:999px;box-shadow:0 6px 0 #b9452a}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #b9452a}
+.link{font-weight:600;color:var(--gulf);text-decoration:none;border-bottom:2px solid var(--sun)}
+.sunset{display:block;width:100%;height:auto;margin-top:26px}
+
+.rating{background:var(--gulf);color:#eaf6f3}
+.rating .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:26px 22px}
+.rating .big{font-family:Kanit;font-weight:800;font-size:64px;line-height:1;color:#ffd9a8}
+.rating .stars{color:var(--sun);font-size:22px;letter-spacing:4px}
+.rating p{font-size:17px;line-height:1.4}
+.rating em{font-style:normal;display:block;color:#9fcac6;font-size:15px}
+
+section{padding:64px 0}
+h2{font-weight:700;font-size:clamp(32px,8.5vw,54px);line-height:1.02;color:var(--gulf);max-width:16ch}
+.sub{margin-top:12px;color:var(--muted);max-width:34em}
+
+/* services as a stack of door panels */
+.door{margin-top:30px;border:6px solid var(--gulf);border-bottom:0;border-radius:14px 14px 0 0;background:var(--gulf);padding:8px 8px 0;max-width:760px}
+.panel{background:var(--sand2);border-radius:6px;margin-bottom:8px;padding:18px 18px 18px 70px;position:relative}
+.panel:nth-child(even){background:#f4e8d3}
+.panel svg{position:absolute;left:16px;top:18px}
+.panel h3{font-weight:700;font-size:23px;line-height:1.15;color:var(--deep)}
+.panel p{font-size:16px;color:#3f5658;margin-top:4px}
+.floor{height:10px;background:repeating-linear-gradient(90deg,var(--sun) 0 18px,var(--coral) 18px 36px);max-width:760px;border-radius:0 0 4px 4px}
+
+/* reviews */
+.reviews{background:var(--sand2);position:relative;overflow:hidden}
+.feature{margin-top:30px;font-family:Kanit;font-weight:500;font-size:clamp(25px,6.6vw,40px);line-height:1.2;color:var(--deep);max-width:24em}
+.feature footer,.q footer{font-family:Figtree;font-size:15px;font-weight:600;color:var(--muted);margin-top:12px}
+.quotes{margin-top:40px;display:grid;gap:22px}
+.q{background:var(--sand);padding:22px 22px 20px;border-left:6px solid var(--coral);border-radius:0 18px 18px 0}
+.q p{font-size:18px}
+.q:nth-child(2){border-left-color:var(--sea)}
+.summary{margin-top:30px;font-size:16px;color:var(--muted)}
+
+/* area */
+.area .wrap{display:grid;gap:26px}
+.pin{display:flex;gap:16px;align-items:flex-start}
+.pin p{max-width:32em}
+
+/* estimate */
+.est{background:var(--deep);color:#eaf6f3;position:relative;overflow:hidden}
+.est h2{color:#fff}
+.est .sub{color:#a9cfcb}
+.est-grid{display:grid;gap:34px}
+form{display:grid;gap:14px;margin-top:22px;max-width:520px}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}
+input,textarea{font:inherit;font-size:17px;padding:14px 14px;border:2px solid #2d6a6d;background:#0f4248;color:#fff;border-radius:12px}
+input:focus,textarea:focus{outline:none;border-color:var(--sun)}
+textarea{min-height:120px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:18px;background:var(--sun);color:var(--deep);border:0;padding:16px 22px;border-radius:999px;cursor:pointer}
+.note{font-size:14px;color:#9fcac6}
+.direct{display:grid;gap:18px;align-content:start}
+.direct .num{font-family:Kanit;font-weight:700;font-size:34px;color:#ffd9a8;text-decoration:none;line-height:1.1}
+.direct p{color:#c7e1de}
+
+footer.site{padding:30px 0 40px;font-size:15px;color:var(--muted)}
+footer.site b{font-family:Kanit;font-weight:700;color:var(--gulf);font-size:19px;display:block}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--sand);padding:10px 14px;box-shadow:0 -4px 18px rgba(8,50,56,.18)}
+.callbar a{display:block;text-align:center;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:14px;border-radius:999px}
+
+@media(min-width:820px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .top .tcall{display:inline-block}
+  .hero-in{padding-top:40px}
+  .sunset{margin-top:-40px}
+  .quotes{grid-template-columns:1fr 1fr}
+  .area .wrap{grid-template-columns:1fr 1fr;align-items:center}
+  .est-grid{grid-template-columns:1.3fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Garage Door Fix, LLC.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 18 20 6l16 12v18H4z" fill="#0d4f56"/><rect x="10" y="20" width="20" height="16" fill="#f7efe1"/><path d="M10 24h20M10 28h20M10 32h20" stroke="#0d4f56" stroke-width="2"/><circle cx="31" cy="9" r="4" fill="#e8603f"/></svg>
+    <span>Garage Door Fix, LLC<small>Cape Coral, Florida</small></span>
+  </a>
+  <a class="tcall" href="tel:+12395732790">(239) 573-2790</a>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap hero-in">
+    <h1>Garage door stuck in Cape Coral? Call Al.</h1>
+    <p class="lede">Garage Door Fix handles broken torsion springs, tired openers, and sensor wiring the rodents got to. Cape Coral customers keep saying the same three things: on time, honest, reasonably priced.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+12395732790"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (239) 573-2790</a>
+      <a class="link" href="#estimate">Or ask for an estimate</a>
+    </div>
+  </div>
+  <svg class="sunset" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><clipPath id="sun"><circle cx="860" cy="230" r="150"/></clipPath></defs>
+    <g clip-path="url(#sun)">
+      <rect x="700" y="80" width="320" height="40" fill="#f4a340"/>
+      <rect x="700" y="124" width="320" height="30" fill="#f08a3e"/>
+      <rect x="700" y="158" width="320" height="24" fill="#ec743f"/>
+      <rect x="700" y="186" width="320" height="18" fill="#e8603f"/>
+      <rect x="700" y="208" width="320" height="12" fill="#d94f36"/>
+    </g>
+    <path d="M0 232c80-10 160-10 240 0s160 10 240 0 160-10 240 0 160 10 240 0 160-10 240 0v68H0z" fill="#1b8b8a"/>
+    <path d="M0 256c80-8 160-8 240 0s160 8 240 0 160-8 240 0 160 8 240 0 160-8 240 0v44H0z" fill="#0d4f56"/>
+    <g stroke="#0d4f56" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M150 232c-4-60 6-110 30-150"/>
+      <path d="M180 82c-30-6-56 4-74 22M180 82c-12-22-34-34-60-32M180 82c8-24 28-38 56-38M180 82c28-6 52 6 66 28M180 82c-2 24-14 42-34 54"/>
+      <path d="M260 232c2-40 10-74 26-100"/>
+      <path d="M286 132c-22-4-40 4-52 18M286 132c-6-18-22-26-40-24M286 132c8-16 24-24 42-20M286 132c20 0 34 12 40 30"/>
+    </g>
+  </svg>
+</section>
+
+<div class="rating">
+  <div class="wrap">
+    <div class="big">4.9</div>
+    <div>
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <p>4.9 stars from 126 Google reviews<em>Reviewers keep coming back to the same things: on time, honest, fairly priced</em></p>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>The work that brings people to Garage Door Fix</h2>
+    <p class="sub">Every job below comes straight from what customers describe in their Google reviews.</p>
+    <div class="door">
+      <div class="panel">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="#e8603f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 19h4l3-8 4 16 4-16 4 16 4-16 3 8h4"/></svg>
+        <h3>Torsion spring replacement</h3>
+        <p>One snapped? They'll replace it, and talk you through whether both should go while the tech is out.</p>
+      </div>
+      <div class="panel">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="#1b8b8a" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="5" y="9" width="28" height="16" rx="3"/><path d="M19 25v8M12 17h14"/></svg>
+        <h3>Opener repair</h3>
+        <p>Openers that stall or quit on you, looked at and repaired.</p>
+      </div>
+      <div class="panel">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="#e8603f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="19" r="4"/><circle cx="30" cy="19" r="4"/><path d="M12 19h2M17 19h2M22 19h2"/></svg>
+        <h3>Sensor and wiring repair</h3>
+        <p>Safety sensors and the wiring behind them, including runs into the attic that rodents have chewed.</p>
+      </div>
+      <div class="panel">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="#1b8b8a" stroke-width="3" stroke-linecap="round" aria-hidden="true"><rect x="12" y="6" width="14" height="26" rx="4"/><circle cx="19" cy="14" r="3"/><path d="M16 23h6"/></svg>
+        <h3>Remote programming</h3>
+        <p>Getting the remotes in your cars talking to the door again.</p>
+      </div>
+      <div class="panel">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="#e8603f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 16 19 6l14 10v16H5z"/><path d="M11 20h16M11 25h16"/></svg>
+        <h3>Everyday garage door repair</h3>
+        <p>Doors that won't open, won't close, or just don't work right. Call and describe it.</p>
+      </div>
+    </div>
+    <div class="floor"></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>What Cape Coral says about them</h2>
+    <blockquote class="feature">
+      “Came out within an hour on a Saturday, no extra charge, fixed my door quickly and has never worked better.”
+      <footer>Jamey · Google review</footer>
+    </blockquote>
+    <div class="quotes">
+      <blockquote class="q">
+        <p>“Tech showed up on time and did a great job repairing my garage door opener for a fraction of the cost another company tried to charge me. Honesty counts and this company has a great reputation!”</p>
+        <footer>Roman · Google review</footer>
+      </blockquote>
+      <blockquote class="q">
+        <p>“My door wasn't working.  They came out in 3 hours and fixed the issue. They also took the time to program the remotes in two of my cars.…”</p>
+        <footer>Robert · Google review</footer>
+      </blockquote>
+    </div>
+    <p class="summary">4.9 stars from 126 Google reviews.</p>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div>
+      <h2>Based in Cape Coral</h2>
+      <p class="sub">Garage Door Fix, LLC works out of Cape Coral, Florida. Not sure they cover your street? One call settles it.</p>
+    </div>
+    <div class="pin">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4c-11 0-20 9-20 20 0 15 20 36 20 36s20-21 20-36C52 13 43 4 32 4z" fill="#e8603f"/><circle cx="32" cy="24" r="8" fill="#f7efe1"/></svg>
+      <p><b class="kan" style="font-size:24px;color:#0d4f56">Cape Coral, FL</b><br>Call <a href="tel:+12395732790">(239) 573-2790</a> to check availability.</p>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Tell them what the door is doing</h2>
+      <p class="sub">Fill this in and your email app opens with a message to Garage Door Fix, ready for you to send. Nothing is sent until you press send in your email.</p>
+      <form id="est">
+        <label>Your name<input name="n" autocomplete="name" required></label>
+        <label>Phone<input name="p" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?<textarea name="m" placeholder="Broken spring, opener won't run, sensors blinking…" required></textarea></label>
+        <button type="submit">Open my email to send this</button>
+        <p class="note">Goes to garagedoorfixfl@gmail.com</p>
+      </form>
+    </div>
+    <div class="direct">
+      <p>Faster by phone:</p>
+      <a class="num" href="tel:+12395732790">(239) 573-2790</a>
+      <a class="btn" href="tel:+12395732790" style="justify-self:start">Call now</a>
+      <p>Email: <a href="mailto:garagedoorfixfl@gmail.com">garagedoorfixfl@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <b>Garage Door Fix, LLC</b>
+    <p>Cape Coral, FL · <a href="tel:+12395732790">(239) 573-2790</a></p>
+    <p style="margin-top:10px">Preview by Ridgeliner Sites. Not yet the official site of Garage Door Fix, LLC.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+12395732790">Call Garage Door Fix · (239) 573-2790</a></div>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\nWhat I need:\n'+f.m.value;
+  location.href='mailto:garagedoorfixfl@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

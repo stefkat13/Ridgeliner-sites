@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>L-E Electric, Inc. | 24/7 Electrician in Las Cruces, NM</title>
+<meta name="description" content="L-E Electric, Inc.: 24/7 full-service electrical contractor in Las Cruces, NM, for residential, commercial and industrial clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f3e7d0;--sand2:#e9d7b6;--clay:#c7643a;--clay-dk:#9e4724;--green:#1d7a45;--green-dk:#0f4d2b;--pine:#0b3320;--ink:#23261f;--muted:#6b6353}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;padding-bottom:78px}
+a{color:inherit}
+a[href^="tel"]{white-space:nowrap}
+.preview{background:var(--pine);color:#e6efe8;font-size:14.5px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:#fff;font-weight:700}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.teko{font-family:Teko,"Arial Narrow",sans-serif;font-weight:500}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .disc{width:44px;height:44px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
+.brand b{font-family:Teko,sans-serif;font-weight:600;font-size:31px;line-height:.9;color:var(--green-dk);letter-spacing:.01em}
+.brand b span{display:block;font-family:Karla,sans-serif;font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:3px}
+.top .tc{display:none;font-weight:700;color:var(--green-dk);text-decoration:none}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#f7eedd 0%,#f0d9b3 62%,#e8c79a 100%);overflow:hidden}
+.hero-in{position:relative;z-index:2;padding:22px 22px 30px}
+h1{font-family:Teko,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(56px,16vw,118px);line-height:.82;color:var(--pine);letter-spacing:.005em;max-width:10ch;padding-top:.08em}
+.lede{margin-top:16px;font-size:19px;max-width:30em;color:#3a3a2f}
+.rating{margin-top:18px;font-weight:700;display:flex;gap:10px;align-items:center}
+.rating .st{color:var(--clay);letter-spacing:1px;font-size:18px}
+.btns{margin-top:22px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;background:var(--green);color:#fff;padding:14px 20px;border-radius:10px;font-weight:700;font-size:18px;line-height:1.2}
+.btn .num{font-family:Teko,sans-serif;font-weight:500;font-size:30px;line-height:1;padding-top:4px}
+.btn.alt{background:var(--pine)}
+.btn small{display:block;font-weight:500;font-size:14px;opacity:.85}
+.ridge{display:block;width:100%;height:110px;margin-top:-10px;position:relative;z-index:1}
+
+/* divisions as strata */
+.strata{background:var(--sand)}
+.stratum{padding:40px 0 44px;position:relative}
+.stratum:nth-child(1){background:#e8c79a}
+.stratum:nth-child(2){background:#dcae7b}
+.stratum:nth-child(3){background:var(--clay);color:#fff8ee}
+.stratum:nth-child(4){background:var(--clay-dk);color:#fff8ee}
+.stratum .grid{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start}
+.stratum svg{width:56px;height:56px}
+.stratum h2{font-family:Teko,sans-serif;font-weight:500;font-size:44px;line-height:.95;padding-top:4px}
+.stratum p{margin-top:8px;font-size:18px;max-width:36em;grid-column:2}
+.stratum:nth-child(1) p,.stratum:nth-child(2) p{color:#3c3325}
+.intro-band{padding:48px 0 30px;background:#e8c79a}
+.intro-band h2{font-family:Teko,sans-serif;font-weight:500;font-size:clamp(44px,11vw,70px);line-height:.9;color:var(--pine)}
+.intro-band p{margin-top:10px;font-size:18px;max-width:34em;color:#3c3325}
+
+/* reviews */
+.reviews{background:var(--pine);color:#eef3ea;padding:64px 0 70px;position:relative;overflow:hidden}
+.reviews .sun{position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,#e7a443 0 45%,transparent 46%),repeating-radial-gradient(circle,transparent 0 14px,rgba(231,164,67,.25) 14px 16px);opacity:.28}
+.tally{display:flex;align-items:flex-end;gap:18px;position:relative}
+.tally .big{font-family:Teko,sans-serif;font-weight:500;font-size:130px;line-height:.75;color:#f0c27a}
+.tally p{font-size:18px;padding-bottom:6px;color:#cfe0d2}
+.tally p b{display:block;color:#fff;font-size:22px}
+.rv{margin-top:40px;display:grid;gap:0;position:relative}
+.rv figure{padding:26px 0;border-top:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:50px 1fr;gap:16px}
+.rv .ini{width:46px;height:46px;border-radius:50%;border:2px solid #f0c27a;display:grid;place-items:center;font-family:Teko,sans-serif;font-size:26px;color:#f0c27a;padding-top:4px}
+.rv blockquote{font-size:18px;line-height:1.55}
+.rv figcaption{margin-top:10px;font-weight:700;color:#f0c27a;font-size:16px}
+.rv figcaption span{font-weight:400;color:#a9c2ae}
+
+/* crew */
+.crew{padding:60px 0 56px}
+.crew h2,.est h2{font-family:Teko,sans-serif;font-weight:500;font-size:clamp(42px,10.5vw,66px);line-height:.92;color:var(--pine)}
+.crew p{margin-top:12px;font-size:18px;max-width:36em}
+.badges{margin-top:26px;display:grid;gap:14px}
+.badge{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;background:#fbf4e6;border-left:5px solid var(--green)}
+.badge:nth-child(2){border-left-color:var(--clay)}
+.badge b{display:block;font-size:18px}
+.badge svg{flex:none;margin-top:2px}
+.area{margin-top:32px;font-size:18px}
+.area b{color:var(--green-dk)}
+
+/* estimate */
+.est{background:var(--sand2);padding:64px 0 74px;position:relative}
+.est-grid{display:grid;gap:30px}
+.est p.l{margin-top:12px;font-size:18px;max-width:30em;color:#3c3325}
+form{background:#fffaf0;padding:24px 20px;border-radius:18px 18px 18px 4px;border:2px solid var(--pine)}
+label{display:block;font-weight:700;margin-bottom:16px;font-size:16px}
+input,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:17px;padding:13px 14px;border:1.5px solid #b9a783;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--green);outline-offset:1px}
+form button{width:100%;font:inherit;font-weight:700;font-size:18px;padding:15px;border:0;border-radius:10px;background:var(--clay);color:#fff;cursor:pointer}
+.fn{font-size:15px;color:var(--muted);margin-top:12px}
+
+footer{background:var(--pine);color:#b9cdbd;padding:30px 0 36px;font-size:15px}
+footer b{color:#fff}
+
+.sticky{position:fixed;bottom:0;left:0;right:0;z-index:30;display:grid;grid-template-columns:1.2fr 1fr;background:var(--pine)}
+.sticky a{text-align:center;text-decoration:none;font-weight:700;padding:11px 6px;font-size:16px;line-height:1.25;color:#fff}
+.sticky a small{display:block;font-weight:500;font-size:13px;opacity:.85}
+.sticky .c{background:var(--green)}
+
+@media(min-width:860px){
+  body{padding-bottom:0}.sticky{display:none}
+  .top .tc{display:inline}
+  .hero-in{padding:50px 22px 20px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end}
+  .btns{margin-top:0}
+  .stratum .grid{grid-template-columns:80px 1fr 1fr;gap:30px}
+  .stratum svg{width:70px;height:70px}
+  .stratum p{grid-column:auto;margin-top:0}
+  .ridge{height:200px}
+  .rv{grid-template-columns:1fr 1fr 1fr;gap:40px}
+  .rv figure{grid-template-columns:1fr}
+  .badges{grid-template-columns:1fr 1fr}
+  .est-grid{grid-template-columns:1fr 1.1fr;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for L-E Electric, Inc.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#top">
+    <span class="disc" aria-hidden="true"><svg width="30" height="20" viewBox="0 0 30 20"><path d="M1 19 9 8l4 5 6-10 10 16z" fill="#f3e7d0"/></svg></span>
+    <b>L-E Electric, Inc.<span>Las Cruces, New Mexico</span></b>
+  </a>
+  <a class="tc" href="tel:+15755268483">(575) 526-8483</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <h1>Las Cruces power, day or night.</h1>
+      <p class="lede">L-E Electric is a 24/7 full-service electrical contractor for homes, businesses and industry across Las Cruces, with licensed crews and in-house engineering for the big jobs.</p>
+      <p class="rating"><span class="st" aria-hidden="true">★★★★★</span> 4.8 stars from 234 Google reviews</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="tel:+15755268483"><span>Call the office<small>Normal service hours</small></span><span class="num">(575) 526-8483</span></a>
+      <a class="btn alt" href="tel:+15756211988"><span>Emergency line<small>24/7 emergency service</small></span><span class="num">(575) 621-1988</span></a>
+    </div>
+  </div>
+  <svg class="ridge" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+    <circle cx="1090" cy="96" r="58" fill="#e7a443" opacity=".75"/>
+    <path d="M0 150 110 96l70 34 120-82 90 70 80-40 140 96 120-76 110 50 160-110 110 74 90-30 160 86 80-22V220H0z" fill="#c7643a" opacity=".55"/>
+    <path d="M0 176 140 124l90 36 150-60 120 68 110-28 170 64 160-84 120 52 170-46 210 54V220H0z" fill="#1d7a45"/>
+    <path d="M0 200 180 170l160 20 220-30 200 34 240-26 200 20 240-14V220H0z" fill="#0f4d2b"/>
+  </svg>
+</section>
+
+<section class="strata" id="services">
+  <div class="intro-band"><div class="wrap">
+    <h2>Residential. Commercial. Industrial.</h2>
+    <p>One team for the outlet that quit, the office that can’t go dark, and the building that doesn’t exist yet.</p>
+  </div></div>
+  <div>
+    <div class="stratum"><div class="wrap grid">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="none" stroke="#0b3320" stroke-width="3"/><path d="M33 10 20 33h10l-3 17 13-24H30z" fill="#0b3320"/></svg>
+      <h2>Service Division</h2>
+      <p>Qualified electricians for repairs and installs: EV chargers, outlets, doorbells, bathroom fans, light fixtures and smoke alarms, to name a few from recent reviews.</p>
+    </div></div>
+    <div class="stratum"><div class="wrap grid">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="none" stroke="#0b3320" stroke-width="3"/><path d="M30 14a11 11 0 0 0-6 20v5h12v-5a11 11 0 0 0-6-20zM25 43h10M27 47h6" fill="none" stroke="#0b3320" stroke-width="3" stroke-linecap="round"/></svg>
+      <h2>Energy Efficiency</h2>
+      <p>Work that cuts energy and maintenance costs for their clients.</p>
+    </div></div>
+    <div class="stratum"><div class="wrap grid">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="none" stroke="#fff8ee" stroke-width="3"/><path d="M16 44V26l14-10 14 10v18M24 44V32h12v12" fill="none" stroke="#fff8ee" stroke-width="3" stroke-linejoin="round"/></svg>
+      <h2>New Construction</h2>
+      <p>With in-house engineering and capable electricians, no project is too big.</p>
+    </div></div>
+    <div class="stratum"><div class="wrap grid">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="none" stroke="#fff8ee" stroke-width="3"/><path d="M30 14v17l10 6" fill="none" stroke="#fff8ee" stroke-width="3.5" stroke-linecap="round"/><text x="30" y="52" text-anchor="middle" font-family="Teko,sans-serif" font-size="11" fill="#fff8ee">24/7</text></svg>
+      <h2>24/7 Emergency Service</h2>
+      <p>Lights out after hours? The emergency line is <a href="tel:+15756211988"><b>(575) 621-1988</b></a>.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="tally"><span class="big">4.8</span><p><b>Out of 5 on Google</b>4.8 stars from 234 Google reviews</p></div>
+    <div class="rv">
+      <figure><span class="ini" aria-hidden="true">K</span><div>
+        <blockquote>“He called when he was 10 minutes out to let me know he was on his way. I had several tasks for him and he was able to fix all 3 issues within an hour. He explained the problem and how he fixed it.”</blockquote>
+        <figcaption>Kathleen <span>· Google review</span></figcaption></div></figure>
+      <figure><span class="ini" aria-hidden="true">S</span><div>
+        <blockquote>“Paul gave us a quote for the work and had Jorge, Kevin and Brett out to complete the work within two days… What a great company and team.”</blockquote>
+        <figcaption>Skip <span>· Google review</span></figcaption></div></figure>
+      <figure><span class="ini" aria-hidden="true">K</span><div>
+        <blockquote>“Joe arrived on time and did a great job. He fixed our doorbell and also replaced 2 old noisy bathroom fans with new, whisper quiet ones.”</blockquote>
+        <figcaption>Ken <span>· Google review</span></figcaption></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="crew">
+  <div class="wrap">
+    <h2>Trained, tested, and on the clock.</h2>
+    <p>Safety and training aren’t an afterthought here. Straight from their own site:</p>
+    <div class="badges">
+      <div class="badge"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 4 6v7c0 6 4.5 10.5 10 13 5.5-2.5 10-7 10-13V6z" fill="#1d7a45"/><path d="m9 14 3.5 3.5L19 11" fill="none" stroke="#fff" stroke-width="2.5"/></svg><div><b>Licensed field crews</b>All field employees are licensed and state accredited, or currently enrolled as apprentices with the Southern New Mexico IEC association.</div></div>
+      <div class="badge"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#c7643a"/><path d="M14 7v8M14 19v2" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><b>Safety through testing</b>They follow OSHA guidelines and hold weekly safety seminars.</div></div>
+    </div>
+    <p class="area"><b>Service area:</b> Las Cruces, New Mexico.</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Tell L-E what you need.</h2>
+      <p class="l">Fill this in and it opens an email to L-E Electric with your details ready to send. For anything urgent, call instead.</p>
+      <div class="btns" style="margin-top:22px">
+        <a class="btn" href="tel:+15755268483"><span>Call the office</span><span class="num">(575) 526-8483</span></a>
+      </div>
+    </div>
+    <form id="quote">
+      <label>Your name<input name="fullname" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What do you need?<textarea name="need" placeholder="EV charger, outlets out, new construction, office lighting…" required></textarea></label>
+      <button type="submit">Email my request</button>
+      <p class="fn">Opens your email app, addressed to le.electric.info@gmail.com. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>L-E Electric, Inc.</b> · Las Cruces, NM · Office <a href="tel:+15755268483">(575) 526-8483</a> · 24/7 <a href="tel:+15756211988">(575) 621-1988</a></p>
+    <p style="margin-top:8px">Preview by Ridgeliner Sites. Not yet the official site of L-E Electric, Inc.</p>
+  </div>
+</footer>
+
+<nav class="sticky" aria-label="Quick contact">
+  <a class="c" href="tel:+15755268483">Call the office<small>(575) 526-8483</small></a>
+  <a href="tel:+15756211988">24/7 emergency<small>(575) 621-1988</small></a>
+</nav>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target.elements;
+  var body='Name: '+f.fullname.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:le.electric.info@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.fullname.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

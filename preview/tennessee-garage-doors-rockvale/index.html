@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tennessee Garage Doors | Rockvale, Murfreesboro and Middle Tennessee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5efe4;--paper2:#ebe1cf;--orange:#e0601a;--orange2:#b94a0f;--bark:#2b2824;--hill:#5a6b3c;--hill2:#3f4d2a;--muted:#6a6158}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--bark);font-family:"Public Sans",system-ui,sans-serif;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+a{color:inherit}
+.preview{background:var(--bark);color:var(--paper);font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:#ffb07c;font-weight:700}
+.wrap{max-width:1100px;margin:0 auto;padding-left:22px;padding-right:22px}
+h1,h2,h3,.an{font-family:Antonio,"Arial Narrow",sans-serif}
+
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;border-bottom:2px solid var(--bark)}
+.logo{text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo b{font-family:Antonio;font-weight:700;font-size:24px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.top .tcall{display:none;font-family:Antonio;font-weight:700;font-size:22px;text-decoration:none;color:var(--orange2)}
+
+.hero{position:relative;overflow:hidden;background:var(--paper)}
+.hero .wrap{position:relative;z-index:2;padding-top:30px}
+h1{font-weight:700;font-size:clamp(50px,15vw,120px);line-height:.98;letter-spacing:-.005em;max-width:10ch}
+.lede{margin-top:18px;font-size:19px;max-width:31em;color:#3e3a34}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:16px 24px;border-radius:2px}
+.btn:hover{background:var(--orange2)}
+.cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.cta .alt{font-weight:700;text-decoration:none;border-bottom:3px solid var(--hill)}
+.hills{display:block;width:100%;height:150px;margin-top:10px}
+
+.rate{background:var(--hill2);color:var(--paper)}
+.rate .wrap{display:flex;gap:16px;align-items:center;padding-top:20px;padding-bottom:22px}
+.rate .n{font-family:Antonio;font-weight:700;font-size:62px;line-height:1;color:#ffb07c}
+.rate p{font-size:17px;line-height:1.35}
+.rate .s{color:#ffb07c;letter-spacing:3px}
+
+section{padding:62px 0}
+h2{font-weight:700;font-size:clamp(38px,11vw,68px);line-height:1;max-width:14ch}
+.sub{margin-top:12px;color:var(--muted);max-width:34em}
+
+/* res / commercial split */
+.split{margin-top:32px;display:grid;gap:0}
+.col{padding:26px 0}
+.col+.col{border-top:4px solid var(--bark)}
+.col h3{font-weight:700;font-size:34px;line-height:1;color:var(--orange2)}
+.col ul{list-style:none;margin-top:16px}
+.col li{padding:12px 0 12px 34px;border-bottom:1px solid #d4c7b1;position:relative}
+.col li:last-child{border-bottom:0}
+.col li b{display:block;font-weight:700;font-size:19px}
+.col li span{color:#4d473f;font-size:16px}
+.col li:before{content:"";position:absolute;left:0;top:19px;width:20px;height:12px;border:2.5px solid var(--hill);border-top-width:5px}
+.family{margin-top:26px;background:var(--paper2);padding:20px 22px;border-left:6px solid var(--hill);max-width:640px}
+.family p{font-size:18px}
+.family small{display:block;margin-top:6px;color:var(--muted);font-size:14px}
+
+/* reviews */
+.rv{background:var(--bark);color:var(--paper)}
+.rv h2{color:var(--paper)}
+.feat{margin-top:30px;font-family:Antonio;font-weight:600;font-size:clamp(32px,9vw,56px);line-height:1.08;color:#ffb07c;max-width:18ch}
+.feat footer,.rv footer{font-family:"Public Sans";font-weight:600;font-size:15px;color:#bdb3a5;margin-top:12px}
+.pair{margin-top:40px;display:grid;gap:28px}
+.pair blockquote{border-top:3px solid var(--orange);padding-top:16px}
+.pair p{font-size:19px;line-height:1.55}
+
+/* towns */
+.towns{margin-top:28px;font-family:Antonio;font-weight:600;font-size:clamp(28px,8vw,44px);line-height:1.2;text-transform:none}
+.towns span{display:inline}
+.towns span:after{content:" · ";color:var(--orange)}
+.towns span:last-child:after{content:""}
+.towns .home{color:var(--hill2);font-weight:700}
+
+/* estimate */
+.est{background:var(--orange);color:#fff}
+.est h2{color:#fff}
+.est .sub{color:#ffe3d1}
+.est-grid{display:grid;gap:34px}
+form{display:grid;gap:16px;margin-top:24px;max-width:540px;background:var(--paper);color:var(--bark);padding:22px}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,textarea{font:inherit;font-size:17px;padding:13px;border:2px solid #cdbfa8;background:#fff;color:var(--bark);border-radius:2px}
+input:focus,textarea:focus{outline:none;border-color:var(--hill)}
+textarea{min-height:120px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:19px;background:var(--bark);color:#fff;border:0;padding:15px;cursor:pointer}
+.note{font-size:14px;color:var(--muted)}
+.direct .num{display:block;font-family:Antonio;font-weight:700;font-size:48px;line-height:1.05;color:#fff;text-decoration:none;margin:6px 0 16px}
+.direct .btn{background:var(--bark)}
+
+footer.site{padding:30px 0 36px;font-size:15px;color:var(--muted)}
+footer.site b{font-family:Antonio;font-weight:700;color:var(--bark);font-size:24px;display:block}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--paper);padding:10px 14px;border-top:3px solid var(--bark)}
+.callbar a{display:block;text-align:center;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:14px}
+
+@media(min-width:820px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .top .tcall{display:inline-block}
+  .hero .wrap{padding-top:56px}
+  .hills{height:220px;margin-top:-30px}
+  .split{grid-template-columns:1fr 1fr;column-gap:50px}
+  .col+.col{border-top:0;border-left:4px solid var(--bark);padding-left:46px}
+  .pair{grid-template-columns:1fr 1fr;gap:40px}
+  .est-grid{grid-template-columns:1.4fr 1fr;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Tennessee Garage Doors.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">
+      <svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path d="M0 40 14 18l8 10 8-14 14 26z" fill="#5a6b3c"/><rect x="14" y="26" width="16" height="14" fill="#e0601a"/><path d="M14 30h16M14 34h16" stroke="#f5efe4" stroke-width="1.5"/></svg>
+      <span><b>Tennessee Garage Doors</b><small>Rockvale, Tennessee</small></span>
+    </a>
+    <a class="tcall" href="tel:+16154281155">615-428-1155</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Rockvale's garage door crew for all of Middle Tennessee</h1>
+    <p class="lede">Broken springs, new steel and carriage house doors, openers, and commercial overhead doors, from Murfreesboro to Franklin and Nashville. Licensed, insured, and, in their words, they treat customers like family.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+16154281155"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 615-428-1155</a>
+      <a class="alt" href="#estimate">Request an estimate</a>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120C150 60 260 70 380 110S620 150 760 90 1040 40 1200 100V220H0z" fill="#ebe1cf"/>
+    <path d="M0 160C120 120 250 110 400 140S700 190 860 140 1080 100 1200 140V220H0z" fill="#5a6b3c"/>
+    <path d="M0 190C180 160 320 170 480 185S820 200 980 175 1120 165 1200 180V220H0z" fill="#3f4d2a"/>
+    <g transform="translate(820 108)"><path d="M0 40V14L22 0l22 14v26z" fill="#2b2824"/><rect x="8" y="18" width="28" height="22" fill="#e0601a"/><path d="M8 24h28M8 30h28M8 35h28" stroke="#2b2824" stroke-width="1.5"/></g>
+  </svg>
+</div>
+
+<div class="rate">
+  <div class="wrap">
+    <span class="n">4.7</span>
+    <p><span class="s" aria-hidden="true">★★★★★</span><br>4.7 stars from 33 Google reviews</p>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Homes on one side, businesses on the other</h2>
+    <p class="sub">Known for residential garage door service, with commercial overhead doors and mini storage doors installed and serviced all over Middle Tennessee.</p>
+    <div class="split">
+      <div class="col">
+        <h3>Residential</h3>
+        <ul>
+          <li><b>Garage door repair</b><span>Broken springs, cables off the drum, doors that won't behave. They install or repair all brands.</span></li>
+          <li><b>Steel garage doors</b><span>A wide selection, including fully insulated steel doors.</span></li>
+          <li><b>Carriage house doors</b><span>For the elegant farmhouse look that changes the whole front of a house.</span></li>
+          <li><b>Garage door openers</b><span>Repaired or replaced, including help setting up the phone app to monitor your door.</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Commercial</h3>
+        <ul>
+          <li><b>Commercial overhead doors</b><span>Built from top quality materials for each application.</span></li>
+          <li><b>Commercial operators</b><span>For the times you need to give access to your business when it isn't convenient.</span></li>
+          <li><b>Mini storage doors</b><span>Installed and serviced across Middle Tennessee.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="family">
+      <p>“The best thing about A Tennessee Garage Doors is that we treat our customers like family.”</p>
+      <small>From Tennessee Garage Doors' current website</small>
+    </div>
+  </div>
+</section>
+
+<section class="rv" id="reviews">
+  <div class="wrap">
+    <h2>What customers say on Google</h2>
+    <blockquote class="feat">
+      “Imagine that, a contractor doing what they said they were going to do!”
+      <footer>Chuck · Google review</footer>
+    </blockquote>
+    <div class="pair">
+      <blockquote>
+        <p>“Called in for service at the end of day Monday for a broken spring. Got a call back quickly and scheduled me for 7:30 tues morning and were right on time and fixed quickly.”</p>
+        <footer>Todd · Google review</footer>
+      </blockquote>
+      <blockquote>
+        <p>“In a total panic when our garage door broke. They came immediately! We were so relieved. Very professional and friendly and the garage door is working like a dream!”</p>
+        <footer>Kacye · Google review</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <h2>Where they work</h2>
+    <p class="sub">Based in Rockvale. These are the service areas listed on their current site.</p>
+    <p class="towns"><span class="home">Rockvale</span><span>Murfreesboro</span><span>Nashville</span><span>Franklin</span><span>Antioch</span><span>Brentwood</span><span>Columbia</span><span>Gallatin</span><span>Hendersonville</span><span>Knoxville</span><span>La Vergne</span><span>Lebanon</span><span>Lewisburg</span><span>Manchester</span><span>McMinnville</span><span>Mt. Juliet</span><span>Shelbyville</span><span>Smyrna</span><span>Spring Hill</span></p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Request an estimate</h2>
+      <p class="sub">Fill this in and your email app opens a message to Tennessee Garage Doors with your details. Nothing is sent until you press send.</p>
+      <form id="est">
+        <label>Your name<input name="n" autocomplete="name" required></label>
+        <label>Phone<input name="p" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?<textarea name="m" placeholder="Broken spring, new door, opener, commercial door…" required></textarea></label>
+        <button type="submit">Open my email to send this</button>
+        <p class="note">Goes to tngaragedoors@hotmail.com</p>
+      </form>
+    </div>
+    <div class="direct">
+      <p>Or call them today:</p>
+      <a class="num" href="tel:+16154281155">615-428-1155</a>
+      <a class="btn" href="tel:+16154281155">Call now</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <b>Tennessee Garage Doors</b>
+    <p>Rockvale, TN · <a href="tel:+16154281155">615-428-1155</a> · <a href="mailto:tngaragedoors@hotmail.com">tngaragedoors@hotmail.com</a></p>
+    <p style="margin-top:10px">Preview by Ridgeliner Sites. Not yet the official site of Tennessee Garage Doors.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+16154281155">Call TN Garage Doors · 615-428-1155</a></div>
+
+<script>
+document.getElementById('est').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.n.value+'\nPhone: '+f.p.value+'\n\nWhat I need:\n'+f.m.value;
+  location.href='mailto:tngaragedoors@hotmail.com?subject='+encodeURIComponent('Estimate request from '+f.n.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A&amp;O Electric | Electrician in Kissimmee &amp; Orlando, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#141233; --night2:#201d4a; --coral:#ff6a45; --coral-d:#e2532f; --sand:#fbf3e6; --sand2:#f3e4cc;
+  --teal:#1f8a86; --ink:#1b1a2e; --muted:#5d5a72;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:0}
+a{color:inherit}
+.preview{background:#fff;color:var(--ink);font-size:14px;text-align:center;padding:9px 16px;line-height:1.4;border-bottom:3px solid var(--coral)}
+.preview a{font-weight:700;color:var(--coral-d)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.disp{font-family:"Saira Condensed",sans-serif;font-weight:800;line-height:.95;letter-spacing:-.005em}
+
+/* hero */
+.hero{background:var(--night);color:#fff;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 46px),0 100%)}
+.sun{position:absolute;right:-170px;top:60px;width:400px;height:400px;pointer-events:none;opacity:.32}
+.top{display:flex;align-items:center;justify-content:space-between;padding:20px 0;position:relative}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark .badge{width:46px;height:46px;border:2.5px solid var(--coral);display:grid;place-items:center;font-family:"Saira Condensed";font-weight:800;font-size:22px;color:var(--coral);transform:skewX(-10deg)}
+.mark .badge span{transform:skewX(10deg)}
+.mark b{font-family:"Saira Condensed";font-weight:700;font-size:24px;letter-spacing:.02em;display:block;line-height:1}
+.mark small{font-size:13px;color:#b9b6d8;display:block;margin-top:3px}
+.top-call{display:none;color:#fff;text-decoration:none;font-weight:600;border-bottom:2px solid var(--coral);padding-bottom:2px}
+.hero-in{position:relative;padding:26px 0 110px}
+h1{font-size:clamp(50px,14.5vw,118px);max-width:10ch}
+.lede{margin-top:22px;font-size:18px;color:#dcd9f2;max-width:33em}
+.cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#1b0c06;text-decoration:none;font-weight:700;font-size:19px;padding:16px 24px;border-radius:2px;transform:skewX(-8deg)}
+.btn > *{transform:skewX(8deg)}
+.btn svg{flex:none}
+.ghost{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.35);padding-bottom:2px}
+.rating{margin-top:38px;display:flex;align-items:center;gap:16px}
+.rating .big{font-family:"Saira Condensed";font-weight:800;font-size:64px;line-height:.8;color:var(--coral)}
+.rating .stars{color:var(--coral);font-size:20px;letter-spacing:3px}
+.rating p{font-size:15px;color:#cfcbe8;line-height:1.35}
+
+/* promise strip */
+.promise{padding:46px 0 10px}
+.promise p.big{font-family:"Saira Condensed";font-weight:700;font-size:clamp(30px,7.6vw,52px);line-height:1.02;max-width:20ch;color:var(--night)}
+.promise .small{margin-top:16px;color:var(--muted);max-width:36em}
+.checks{margin-top:26px;list-style:none;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.checks svg{flex:none;margin-top:3px}
+
+section{padding:60px 0}
+h2{font-family:"Saira Condensed";font-weight:800;font-size:clamp(38px,10vw,64px);line-height:.95;color:var(--night);max-width:16ch}
+
+/* services: stacked slanted bars */
+.svc{margin-top:34px;display:grid;gap:18px}
+.bar{position:relative;background:#fff;padding:24px 22px 24px 86px;border-left:6px solid var(--coral);box-shadow:0 1px 0 var(--sand2)}
+.bar:nth-child(2){border-left-color:var(--teal)}
+.bar:nth-child(3){border-left-color:var(--night)}
+.bar .ic{position:absolute;left:20px;top:24px}
+.bar h3{font-family:"Saira Condensed";font-weight:700;font-size:28px;line-height:1.05;color:var(--night)}
+.bar p{margin-top:6px;color:#45425c}
+.also{margin-top:30px;background:var(--night2);color:#fff;padding:26px 22px;clip-path:polygon(0 0,100% 10px,100% 100%,0 100%)}
+.also h3{font-family:"Saira Condensed";font-weight:700;font-size:26px;line-height:1.1;margin-bottom:14px}
+.also ul{list-style:none;display:grid;gap:8px}
+.also li{padding-left:22px;position:relative;color:#e4e1f7}
+.also li:before{content:"";position:absolute;left:0;top:.7em;width:12px;height:3px;background:var(--coral)}
+.also .note{margin-top:14px;font-size:14px;color:#a9a5cc}
+
+/* reviews */
+.reviews{background:var(--coral);color:#1b0c06;position:relative;overflow:hidden}
+.reviews h2{color:#1b0c06}
+.reviews .sub{margin-top:12px;font-weight:600;font-size:18px}
+.q{margin-top:34px;display:grid;gap:22px}
+.q blockquote{background:var(--sand);padding:26px 22px 22px;position:relative}
+.q blockquote:nth-child(2){margin-left:18px;background:#fff}
+.q blockquote:nth-child(3){margin-right:18px}
+.q blockquote:before{content:"\201C";position:absolute;top:-18px;left:16px;font-family:"Saira Condensed";font-weight:800;font-size:90px;line-height:1;color:var(--night)}
+.q p{font-size:19px;line-height:1.5}
+.q footer{margin-top:12px;font-size:15px;color:var(--muted)}
+.q footer b{color:var(--night)}
+
+/* areas */
+.areas .list{margin-top:26px;font-family:"Saira Condensed";font-weight:700;font-size:clamp(30px,8.4vw,54px);line-height:1.12;color:var(--night)}
+.areas .list span{white-space:nowrap}
+.areas .list i{font-style:normal;color:var(--coral);padding:0 .22em}
+.areas .small{margin-top:16px;color:var(--muted)}
+
+/* estimate */
+.est{background:var(--night);color:#fff;clip-path:polygon(0 46px,100% 0,100% 100%,0 100%);padding-top:100px}
+.est h2{color:#fff}
+.est .sub{margin-top:14px;color:#cfcbe8;max-width:34em}
+.est-grid{display:grid;gap:34px}
+form{margin-top:26px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600;color:#e4e1f7}
+input,textarea{font:inherit;font-weight:400;color:var(--ink);background:#fff;border:0;border-radius:2px;padding:14px;width:100%}
+input:focus,textarea:focus{outline:3px solid var(--coral);outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:18px;background:var(--coral);color:#1b0c06;border:0;border-radius:2px;padding:16px;cursor:pointer}
+.fine{font-size:14px;color:#a9a5cc}
+.direct{display:grid;gap:20px;align-content:start}
+.direct .lab{font-size:14px;color:#a9a5cc}
+.direct a{text-decoration:none}
+.direct .num{font-family:"Saira Condensed";font-weight:800;font-size:clamp(40px,11vw,60px);color:var(--coral);line-height:1}
+.direct .mail{font-size:18px;border-bottom:2px solid var(--coral);word-break:break-all}
+
+footer.site{background:var(--night);color:#a9a5cc;padding:10px 0 100px;font-size:15px}
+footer.site .wrap{border-top:1px solid #2f2b63;padding-top:26px}
+footer.site b{color:#fff}
+footer.site a{text-decoration:none;color:#fff}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--coral)}
+.callbar a{display:flex;justify-content:center;align-items:center;gap:10px;text-decoration:none;color:#1b0c06;font-weight:700;font-size:18px;padding:16px}
+
+@media (min-width:860px){
+  footer.site{padding-bottom:40px}
+  .callbar{display:none}
+  .top-call{display:inline-block}
+  .hero-in{padding:50px 0 140px;display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:end}
+  .sun{right:-40px;top:20px;width:560px;height:560px;opacity:1}
+  .rating{flex-direction:column;align-items:flex-start;background:rgba(20,18,51,.75);padding:22px;border-left:4px solid var(--coral)}
+  .rating .big{font-size:96px}
+  .promise .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:start}
+  .checks{margin-top:8px}
+  .svc{grid-template-columns:1fr}
+  .bar{padding-left:110px}
+  .bar .ic{left:30px}
+  .q{grid-template-columns:1.3fr 1fr;align-items:start}
+  .q blockquote:first-child{grid-row:span 2}
+  .q blockquote:first-child p{font-size:25px}
+  .q blockquote:nth-child(2),.q blockquote:nth-child(3){margin:0}
+  .est-grid{grid-template-columns:1.3fr 1fr;gap:60px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for A&amp;O Electric.</div>
+
+<header class="hero">
+  <svg class="sun" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="150" fill="none" stroke="#ff6a45" stroke-opacity=".28" stroke-width="2"/>
+    <g stroke="#ff6a45" stroke-opacity=".5" stroke-width="3">
+      <line x1="60" y1="160" x2="340" y2="160"/><line x1="55" y1="190" x2="345" y2="190" stroke-opacity=".4"/><line x1="58" y1="220" x2="342" y2="220" stroke-opacity=".3"/><line x1="66" y1="250" x2="334" y2="250" stroke-opacity=".22"/><line x1="80" y1="280" x2="320" y2="280" stroke-opacity=".15"/>
+    </g>
+    <path d="M214 40 170 190h42l-30 160 86-196h-46l32-114z" fill="#ff6a45" fill-opacity=".9"/>
+  </svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="#"><span class="badge"><span>A&amp;O</span></span><span><b>A&amp;O ELECTRIC</b><small>Kissimmee / Orlando area</small></span></a>
+      <a class="top-call" href="tel:+14077524561">(407) 752-4561</a>
+    </div>
+    <div class="hero-in">
+      <div>
+        <h1 class="disp">Kissimmee electrical work, priced straight.</h1>
+        <p class="lede">Panels, lighting, repairs and troubleshooting for homes and businesses around Kissimmee and Orlando, from a licensed crew that does it right the first time, with no shortcuts.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+14077524561"><span style="display:inline-flex;align-items:center;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (407) 752-4561</span></a>
+          <a class="ghost" href="#estimate">Ask for an estimate</a>
+        </div>
+      </div>
+      <div class="rating" aria-label="Google rating">
+        <div class="big">5.0</div>
+        <div><div class="stars" aria-hidden="true">★★★★★</div><p>5.0 stars from 32 Google reviews</p></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="promise">
+  <div class="wrap">
+    <div>
+      <p class="big">Done right the first time. No shortcuts, no compromises.</p>
+      <p class="small">That's how A&amp;O Electric describes its own work, and it's what customers keep writing about: honest pricing on only the work that's actually needed, and a clean job site when it's done.</p>
+    </div>
+    <ul class="checks">
+      <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5" fill="none" stroke="#ff6a45" stroke-width="3"/></svg>Fully licensed electricians, over 10 years of experience</li>
+      <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5" fill="none" stroke="#ff6a45" stroke-width="3"/></svg>Strong understanding of electrical codes (NEC and local codes)</li>
+      <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 11.5 8.5 17 19 5" fill="none" stroke="#ff6a45" stroke-width="3"/></svg>Residential and commercial projects</li>
+    </ul>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What A&amp;O Electric handles</h2>
+    <div class="svc">
+      <div class="bar">
+        <svg class="ic" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="4" width="28" height="36" fill="none" stroke="#ff6a45" stroke-width="2.5"/><g stroke="#141233" stroke-width="2.5"><line x1="14" y1="12" x2="20" y2="12"/><line x1="24" y1="12" x2="30" y2="12"/><line x1="14" y1="19" x2="20" y2="19"/><line x1="24" y1="19" x2="30" y2="19"/><line x1="14" y1="26" x2="20" y2="26"/><line x1="24" y1="26" x2="30" y2="26"/></g></svg>
+        <h3>Electrical panel services</h3>
+        <p>Upgrade, label or replace your electrical panel, done with safety and reliability in mind.</p>
+      </div>
+      <div class="bar">
+        <svg class="ic" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><line x1="22" y1="3" x2="22" y2="12" stroke="#141233" stroke-width="2.5"/><path d="M6 18h32M22 12v6" stroke="#1f8a86" stroke-width="2.5" fill="none"/><ellipse cx="22" cy="22" rx="6" ry="4" fill="none" stroke="#141233" stroke-width="2.5"/><path d="M14 34l8-6 8 6" fill="none" stroke="#1f8a86" stroke-width="2.5"/></svg>
+        <h3>Lighting installation</h3>
+        <p>Ceiling fans and outdoor lighting, installed professionally.</p>
+      </div>
+      <div class="bar">
+        <svg class="ic" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M25 4 12 24h9l-3 16 14-22h-9l3-14z" fill="none" stroke="#141233" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <h3>Repair and troubleshooting</h3>
+        <p>Fast, effective repairs for residential and commercial electrical issues, plus safety inspections and emergency service.</p>
+      </div>
+    </div>
+    <div class="also">
+      <h3>Jobs customers have hired them for</h3>
+      <ul>
+        <li>New lighting and outlets for an office</li>
+        <li>Running new Ethernet lines and wiring Ethernet keystones</li>
+        <li>Installing an electric car charger in a garage</li>
+      </ul>
+      <p class="note">As described in customer reviews.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>Straight pricing, in their customers' words</h2>
+    <p class="sub">5.0 stars from 32 Google reviews</p>
+    <div class="q">
+      <blockquote>
+        <p>“Where everybody over bid on items that were not necessary, Matt came in with straight forward pricing on items that were required. Honest, hardworking and professional!”</p>
+        <footer><b>Lindsey</b> · Google review</footer>
+      </blockquote>
+      <blockquote>
+        <p>“They always do such nice work, clean up afterwards. I have used them many times and never disappointed.”</p>
+        <footer><b>Jennifer</b> · Google review</footer>
+      </blockquote>
+      <blockquote>
+        <p>“Matt was courteous, respectful, and the install job was done quickly. … he was done in just about 2 hours and cleaned up everything after himself.”</p>
+        <footer><b>Nic</b> · Google review</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <h2>Serving Kissimmee and nearby</h2>
+    <p class="list"><span>Kissimmee</span><i>/</i> <span>Orlando</span><i>/</i> <span>St. Cloud</span><i>/</i> <span>Haines City</span><i>/</i> <span>Winter Garden</span><i>/</i> <span>Winter Park</span></p>
+    <p class="small">Not sure if you're in range? Call and ask.</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Get your estimate started</h2>
+      <p class="sub">Fill this in and your phone's email app opens a message to A&amp;O Electric with your details filled in. Nothing is sent until you hit send there.</p>
+      <form id="quote">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?<textarea name="need" placeholder="Panel upgrade, ceiling fan, outdoor lighting, a repair…" required></textarea></label>
+        <button type="submit">Open email with my request</button>
+      </form>
+    </div>
+    <div class="direct">
+      <div><p class="lab">Rather talk it through?</p><a class="num" href="tel:+14077524561">(407) 752-4561</a></div>
+      <div><p class="lab">Email</p><a class="mail" href="mailto:aoelectric.cs@gmail.com">aoelectric.cs@gmail.com</a></div>
+      <div><p class="lab">Area</p><p>Kissimmee, Orlando and nearby Florida communities</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <p><b>A&amp;O Electric</b> · <a href="tel:+14077524561">(407) 752-4561</a> · Kissimmee / Orlando, FL</p>
+    <p style="margin-top:8px">Preview by Ridgeliner Sites. Not yet the official site of A&amp;O Electric.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+14077524561"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call A&amp;O Electric</a></div>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:aoelectric.cs@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

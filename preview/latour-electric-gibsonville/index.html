@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LaTour Electric, Inc. | Electrical and Heating &amp; Air in Gibsonville, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1546a8; --blue-d:#0c2c6e; --navy:#0a1a3d; --red:#d92b2b; --red-d:#b51f1f; --sky:#e9effa; --white:#fff;
+  --ink:#121a2e; --muted:#56607a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;padding-bottom:0}
+a{color:inherit}
+.preview{background:var(--navy);color:#dfe6f5;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:#fff;font-weight:700}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.blk{font-family:"Archivo Black",Impact,sans-serif;font-weight:400}
+
+/* header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .mk{width:44px;height:44px;background:var(--blue);display:grid;place-items:center;border-bottom:5px solid var(--red)}
+.logo b{font-family:"Archivo Black";font-weight:400;font-size:21px;line-height:1;color:var(--blue);display:block}
+.logo small{font-size:13px;color:var(--muted);display:block;margin-top:3px}
+.top-call{display:none;text-decoration:none;font-weight:700;color:var(--blue)}
+
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:var(--red)}
+.hero-in{position:relative;padding:40px 0 64px;z-index:1}
+.hero .plate{display:none;position:absolute;height:auto;pointer-events:none}
+h1{font-family:"Archivo Black";font-weight:400;font-size:clamp(40px,11vw,86px);line-height:1;letter-spacing:-.01em;max-width:12ch}
+.lede{margin-top:20px;font-size:19px;color:#dbe4fa;max-width:33em}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:16px 24px;border-radius:4px}
+.ghost{color:#fff;font-weight:600;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.5);padding-bottom:1px}
+.facts{margin-top:34px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;border-top:1px solid rgba(255,255,255,.25)}
+.facts > div{padding-top:16px}
+.facts .v{font-family:"Archivo Black";font-size:30px;line-height:1}
+.facts .st{color:#ffd24a;font-size:15px;letter-spacing:2px}
+.facts .l{font-size:14px;line-height:1.35;color:#c6d3f2;margin-top:6px}
+
+section{padding:66px 0}
+h2{font-family:"Archivo Black";font-weight:400;font-size:clamp(32px,8.6vw,54px);line-height:1.04;color:var(--navy);max-width:17ch}
+.sub{margin-top:14px;color:var(--muted);max-width:36em}
+
+/* split trades */
+.split{margin-top:34px;display:grid;gap:0}
+.trade{padding:30px 24px 32px;position:relative}
+.trade.el{background:var(--sky)}
+.trade.hv{background:var(--navy);color:#e6ecf9}
+.trade h3{font-family:"Archivo Black";font-weight:400;font-size:30px;line-height:1.05;display:flex;align-items:center;gap:14px}
+.trade.el h3{color:var(--blue)}
+.trade.hv h3{color:#fff}
+.trade p{margin-top:12px;max-width:32em}
+.trade ul{list-style:none;margin-top:16px;display:grid;gap:9px}
+.trade li{padding-left:22px;position:relative}
+.trade li:before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--red)}
+.trade .src{margin-top:16px;font-size:14px;opacity:.75}
+
+/* veteran / guarantee band */
+.band{background:var(--red);color:#fff}
+.band .wrap{display:grid;gap:22px;padding:38px 22px}
+.band p.big{font-family:"Archivo Black";font-size:clamp(28px,7.4vw,44px);line-height:1.08}
+.band p{font-size:17px;max-width:38em}
+.band .pts{list-style:none;display:grid;gap:10px;font-weight:600}
+.band .pts li{display:flex;gap:10px;align-items:flex-start}
+.band .pts svg{flex:none;margin-top:3px}
+
+/* reviews */
+.rev-grid{margin-top:34px;display:grid;gap:26px}
+.rev{border-top:6px solid var(--blue);padding-top:20px}
+.rev:nth-child(2){border-top-color:var(--red)}
+.rev:nth-child(3){border-top-color:var(--navy)}
+.rev p{font-size:19px;line-height:1.52}
+.rev .who{margin-top:12px;font-size:15px;color:var(--muted)}
+.rev .who b{color:var(--navy)}
+.rev.lead p:not(.who){font-family:"Archivo Black";font-weight:400;font-size:clamp(22px,5.6vw,30px);line-height:1.25;color:var(--blue)}
+
+/* area */
+.area{background:var(--sky)}
+.area .wrap{display:grid;gap:26px;align-items:center}
+.area svg{max-width:280px;width:100%;height:auto}
+
+/* estimate */
+.est-grid{display:grid;gap:34px}
+form{margin-top:24px;display:grid;gap:16px;border:3px solid var(--navy);padding:24px;box-shadow:10px 10px 0 var(--blue)}
+label{display:grid;gap:6px;font-weight:700;font-size:15px;color:var(--navy)}
+input,textarea{font:inherit;font-weight:400;color:var(--ink);background:#fff;border:2px solid #c5cfe4;border-radius:3px;padding:13px;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--blue)}
+textarea{min-height:120px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:18px;background:var(--blue);color:#fff;border:0;border-radius:3px;padding:16px;cursor:pointer}
+.direct{display:grid;gap:18px;align-content:start}
+.direct .lab{font-size:14px;color:var(--muted)}
+.direct a{text-decoration:none}
+.direct .num{font-family:"Archivo Black";font-size:clamp(34px,9.4vw,48px);color:var(--red);line-height:1}
+.direct .mail{font-size:17px;border-bottom:2px solid var(--blue);word-break:break-all}
+
+footer.site{background:var(--navy);color:#b9c5e3;padding:30px 0 100px;font-size:15px}
+footer.site b{color:#fff}
+footer.site a{text-decoration:none;color:#fff}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--red)}
+.callbar a{display:flex;justify-content:center;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:18px;padding:16px}
+
+@media (min-width:860px){
+  footer.site{padding-bottom:40px}
+  .callbar{display:none}
+  .top-call{display:inline-block}
+  .hero-in{padding:70px 0 90px;max-width:760px}
+  .facts{grid-template-columns:repeat(3,auto);justify-content:start;gap:14px 48px}
+  .hero .plate{display:block;right:4%;top:40px;width:400px}
+  .split{grid-template-columns:1fr 1fr}
+  .trade{padding:40px 40px 44px}
+  .band .wrap{grid-template-columns:1.2fr 1fr;align-items:center;gap:50px}
+  .rev-grid{grid-template-columns:1fr 1fr;gap:34px 48px}
+  .rev.lead{grid-column:1/-1}
+  .area .wrap{grid-template-columns:1fr 280px}
+  .est-grid{grid-template-columns:1.3fr 1fr;gap:60px}
+  .direct{margin-top:110px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for LaTour Electric, Inc.</div>
+
+<div class="wrap top">
+  <a class="logo" href="#">
+    <span class="mk"><svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path d="M14 1 3 15h7l-3 10 12-15h-7l2-9z" fill="#fff"/></svg></span>
+    <span><b>LaTour Electric</b><small>Gibsonville, NC</small></span>
+  </a>
+  <a class="top-call" href="tel:+13366752256">336-675-2256</a>
+</div>
+
+<header class="hero">
+  <svg class="plate" viewBox="0 0 400 400" aria-hidden="true">
+    <rect x="90" y="40" width="220" height="320" rx="18" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="10"/>
+    <rect x="145" y="110" width="110" height="70" rx="10" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="8"/>
+    <rect x="145" y="220" width="110" height="70" rx="10" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="8"/>
+    <circle cx="200" cy="75" r="6" fill="#fff" fill-opacity=".25"/><circle cx="200" cy="325" r="6" fill="#fff" fill-opacity=".25"/>
+    <path d="M40 200h40M320 200h60" stroke="#d92b2b" stroke-width="8"/>
+  </svg>
+  <div class="wrap"><div class="hero-in">
+    <h1>Power and comfort for Gibsonville and Alamance County.</h1>
+    <p class="lede">LaTour Electric is an electrical and heating &amp; air contractor serving residential and commercial customers, whether the job is wiring a ceiling fan or installing a rooftop HVAC unit for a large office.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+13366752256"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call 336-675-2256</a>
+      <a class="ghost" href="#estimate">Request a free estimate</a>
+    </div>
+    <div class="facts">
+      <div><div class="v">4.8</div><div class="l"><span class="st" aria-hidden="true">★★★★★</span><br>4.8 stars from 64 Google reviews</div></div>
+      <div><div class="v">NC</div><div class="l">Licensed and fully insured</div></div>
+      <div><div class="v">Vet</div><div class="l">Veteran-owned</div></div>
+    </div>
+  </div></div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Two trades, one call</h2>
+    <p class="sub">Electricians and HVAC technicians under the same roof, for homes and businesses.</p>
+    <div class="split">
+      <div class="trade el">
+        <h3><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M20 2 7 19h9l-3 13 14-18h-9l2-12z" fill="#1546a8"/></svg>Electrical</h3>
+        <p>From wiring a single ceiling fan to bigger residential and commercial electrical work.</p>
+        <ul>
+          <li>Ceiling fans and bathroom exhaust fans</li>
+          <li>Whole house generator installation</li>
+          <li>Generator transfer switches for portable generators</li>
+          <li>Electrical work for businesses and trade partners</li>
+        </ul>
+      </div>
+      <div class="trade hv">
+        <h3><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="14" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M17 17c0-6 3-9 7-8M17 17c5 3 6 7 3 10M17 17c-5 3-9 2-10-2" fill="none" stroke="#d92b2b" stroke-width="2.8" stroke-linecap="round"/><circle cx="17" cy="17" r="2.5" fill="#fff"/></svg>Heating &amp; air</h3>
+        <p>HVAC technicians for homes and commercial buildings, up to rooftop units for large offices.</p>
+        <ul>
+          <li>New HVAC units</li>
+          <li>New ductwork</li>
+          <li>Rooftop HVAC units for commercial buildings</li>
+          <li>Heating and air repair service</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sub" style="font-size:15px">Services drawn from LaTour Electric's site and the jobs customers describe in their Google reviews.</p>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div>
+      <p class="big">“Our Work Is Guaranteed!”</p>
+      <p style="margin-top:12px">That's LaTour Electric's own promise. Their commitment to safety, quality and integrity has kept them growing through referrals from satisfied customers.</p>
+    </div>
+    <ul class="pts">
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5 8 15.5 17 5" fill="none" stroke="#fff" stroke-width="3"/></svg>Licensed and fully insured in North Carolina</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5 8 15.5 17 5" fill="none" stroke="#fff" stroke-width="3"/></svg>Veteran-owned, as identified on their Google listing</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5 8 15.5 17 5" fill="none" stroke="#fff" stroke-width="3"/></svg>Residential and commercial customers</li>
+    </ul>
+  </div>
+</div>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>4.8 stars from 64 Google reviews</h2>
+    <p class="sub">Customers mention owner Jon LaTour by name, along with the crews who do the work.</p>
+    <div class="rev-grid">
+      <div class="rev lead">
+        <p>“… We had LaTour install a whole house generator a few months back and they did an outstanding job for us.  From start to finish, I could not be happier.”</p>
+        <p class="who"><b>Randall</b> · Google review</p>
+      </div>
+      <div class="rev">
+        <p>“LaTour came out and installed a generator, new HVAC unit, and all new ductwork for us. They are easily one of the best companies I have ever worked with. The owner called me personally to ensure things were going well …”</p>
+        <p class="who"><b>Alex &amp; Alexis</b> · Google review</p>
+      </div>
+      <div class="rev">
+        <p>“… LaTour was easy to work with, responded quickly, accurate estimate (which was a very fair price) and did the work quickly. Would highly recommend.”</p>
+        <p class="who"><b>Derek</b> · Google review</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div>
+      <h2>Based in Gibsonville</h2>
+      <p class="sub">Serving residential and commercial customers in Alamance County, NC and surrounding areas.</p>
+    </div>
+    <svg viewBox="0 0 280 200" aria-hidden="true">
+      <circle cx="140" cy="100" r="90" fill="none" stroke="#1546a8" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 8"/>
+      <circle cx="140" cy="100" r="58" fill="none" stroke="#1546a8" stroke-opacity=".45" stroke-width="2"/>
+      <circle cx="140" cy="100" r="26" fill="#1546a8"/>
+      <path d="M144 86 132 103h8l-3 12 12-17h-8l3-12z" fill="#fff"/>
+      <rect x="196" y="40" width="12" height="12" fill="#d92b2b"/><rect x="58" y="140" width="12" height="12" fill="#d92b2b"/>
+    </svg>
+  </div>
+</section>
+
+<section id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Ask for a free estimate</h2>
+      <p class="sub">Fill this in and your email app opens a message to LaTour Electric with your details in it, ready to send.</p>
+      <form id="quote">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?<textarea name="need" placeholder="Generator, ceiling fan, HVAC unit, electrical repair…" required></textarea></label>
+        <button type="submit">Open email with my request</button>
+      </form>
+    </div>
+    <div class="direct">
+      <div><p class="lab">Call for a free estimate</p><a class="num" href="tel:+13366752256">336-675-2256</a></div>
+      <div><p class="lab">Email</p><a class="mail" href="mailto:latourelectric@gmail.com">latourelectric@gmail.com</a></div>
+      <div><p class="lab">Based in</p><p>Gibsonville, NC</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <p><b>LaTour Electric, Inc.</b> · <a href="tel:+13366752256">336-675-2256</a> · Gibsonville, NC</p>
+    <p style="margin-top:8px">Preview by Ridgeliner Sites. Not yet the official site of LaTour Electric, Inc.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+13366752256"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call LaTour Electric</a></div>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:latourelectric@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

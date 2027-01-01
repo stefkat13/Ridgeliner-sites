@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Klock's Electric | Austin Electrician Since 1985</title>
+<meta name="description" content="Klock's Electric: family owned, licensed and insured Austin electrician since 1985. Service calls, panel upgrades, LED recessed lighting, inspection report repairs and remodels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf1dc;--paper:#fffaf0;--red:#c8232c;--red-dk:#8f1219;--mustard:#f2b628;--ink:#22170f;--brown:#5b4636;--muted:#7a6656}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:"Work Sans",system-ui,sans-serif;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+a{color:inherit}
+.preview{background:var(--ink);color:#f5e9d2;font-size:14.5px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:var(--mustard);font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.bowl{font-family:"Bowlby One",Impact,sans-serif;font-weight:400}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 22px}
+.brand{font-family:"Bowlby One",Impact,sans-serif;font-size:24px;color:var(--red);text-decoration:none;line-height:1}
+.top .tc{display:none;font-weight:700;text-decoration:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:10px 0 56px}
+.burst{position:absolute;left:50%;top:230px;width:900px;height:900px;transform:translateX(-50%);pointer-events:none;opacity:.9}
+.hero-in{position:relative;text-align:center}
+.since{display:inline-grid;place-items:center;width:118px;height:118px;border-radius:50%;background:var(--red);color:var(--cream);border:5px solid var(--ink);box-shadow:0 0 0 6px var(--cream),0 0 0 9px var(--ink);transform:rotate(-8deg);margin:10px auto 20px}
+.since span{font-size:13px;font-weight:700;line-height:1;display:block}
+.since b{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:29px;line-height:1;display:block;margin-top:4px}
+h1{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:clamp(34px,9.6vw,68px);line-height:1.02;color:var(--ink);max-width:16ch;margin:0 auto;letter-spacing:-.005em}
+.lede{margin:16px auto 0;font-size:18px;max-width:30em;color:var(--brown)}
+.rate{display:inline-block;margin-top:18px;background:var(--paper);border:2px solid var(--ink);padding:8px 16px;border-radius:999px;font-weight:600}
+.rate .st{color:var(--red);letter-spacing:1px}
+.cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;background:var(--red);color:#fff;font-weight:700;font-size:19px;padding:16px 26px;border:3px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink)}
+.btn.y{background:var(--mustard);color:var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+
+/* marquee band */
+.band{background:var(--mustard);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:14px 0;overflow:hidden;white-space:nowrap;transform:rotate(-1.5deg);margin:0 -10px}
+.band p{display:inline-block;font-family:"Bowlby One",Impact,sans-serif;font-size:22px;color:var(--ink);animation:slide 28s linear infinite}
+.band p i{font-style:normal;color:var(--red);margin:0 14px}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.band p{animation:none}}
+
+/* family */
+.family{padding:70px 0 40px}
+.family .g{display:grid;gap:26px}
+h2{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:clamp(32px,8.5vw,54px);line-height:1.04;color:var(--red)}
+.family p{font-size:18px;color:var(--brown);margin-top:12px}
+.sig{margin-top:18px;font-weight:700;font-size:19px;color:var(--ink);border-top:2px dashed var(--brown);padding-top:14px}
+.facts{display:grid;gap:10px;font-weight:600}
+.facts li{list-style:none;display:flex;gap:12px;align-items:center;padding:12px 16px;background:var(--paper);border:2px solid var(--ink);border-radius:10px;font-size:17px}
+.facts li:nth-child(2){margin-left:18px}.facts li:nth-child(3){margin-left:36px}
+
+/* services: menu board */
+.board{background:var(--ink);color:var(--cream);padding:66px 0 70px;position:relative;border-radius:36px 36px 0 0;margin-top:30px}
+.board h2{color:var(--mustard)}
+.board .intro{margin-top:10px;color:#d9c9ae;font-size:18px;max-width:32em}
+.menu{margin-top:30px;list-style:none}
+.menu li{padding:20px 0;border-bottom:2px dotted #6b5646}
+.menu li h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:23px;line-height:1.15;color:#fff}
+.menu li h3 svg{flex:none}
+.menu li p{margin-top:6px;color:#d9c9ae;font-size:17px}
+.menu li p a{color:var(--mustard);font-weight:600}
+
+/* reviews: ticket stubs */
+.reviews{padding:70px 0 60px}
+.rv-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.score{display:inline-grid;place-items:center;width:110px;height:110px;border-radius:50%;background:var(--mustard);border:3px solid var(--ink);font-family:"Bowlby One",Impact,sans-serif;font-size:36px;line-height:1;transform:rotate(6deg)}
+.rv-head p{font-weight:600;font-size:18px}
+.stubs{margin-top:34px;display:grid;gap:28px}
+.stub{position:relative;background:var(--paper);border:3px solid var(--ink);padding:24px 22px 20px;border-radius:6px}
+.stub:nth-child(1){transform:rotate(-1deg)}
+.stub:nth-child(2){transform:rotate(.8deg);background:#fde9b8}
+.stub:nth-child(3){transform:rotate(-.6deg)}
+.stub::before,.stub::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--cream);border:3px solid var(--ink);transform:translateY(-50%)}
+.stub::before{left:-13px;clip-path:inset(0 0 0 50%)}
+.stub::after{right:-13px;clip-path:inset(0 50% 0 0)}
+.stub blockquote{font-size:18px;line-height:1.55}
+.stub cite{display:block;margin-top:12px;font-style:normal;font-weight:700;color:var(--red)}
+.stub cite span{color:var(--muted);font-weight:500}
+
+/* estimate */
+.estimate{background:var(--red);color:#fff;padding:66px 0 74px;position:relative;overflow:hidden}
+.estimate h2{color:var(--cream)}
+.estimate .l{margin-top:12px;font-size:18px;max-width:30em;color:#ffe3dc}
+.est{display:grid;gap:30px}
+form{background:var(--cream);color:var(--ink);padding:24px 20px;border:3px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink)}
+label{display:block;font-weight:700;margin-bottom:16px;font-size:16px}
+input,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:17px;padding:13px 14px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--mustard);outline-offset:1px}
+form button{width:100%;font:inherit;font-weight:700;font-size:18px;padding:15px;border:3px solid var(--ink);border-radius:10px;background:var(--mustard);color:var(--ink);cursor:pointer}
+.fn{font-size:15px;color:var(--muted);margin-top:12px}
+.est .cta{justify-content:flex-start}
+
+footer{padding:30px 0 36px;font-size:15px;color:var(--muted)}
+footer b{color:var(--ink)}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink)}
+.sticky a{text-align:center;text-decoration:none;font-weight:700;font-size:18px;padding:15px 6px}
+.sticky .c{background:var(--red);color:#fff}
+.sticky .t{background:var(--mustard);color:var(--ink);border-left:3px solid var(--ink)}
+
+@media(min-width:860px){
+  body{padding-bottom:0}.sticky{display:none}
+  .top .tc{display:inline}
+  .since{width:150px;height:150px}.since b{font-size:38px}.since span{font-size:15px}
+  .lede{font-size:19px}
+  .burst{top:120px;width:1400px;height:1400px}
+  .family .g{grid-template-columns:1.3fr 1fr;gap:60px;align-items:center}
+  .menu{display:grid;grid-template-columns:1fr 1fr;column-gap:50px}
+  .stubs{grid-template-columns:repeat(3,1fr)}
+  .est{grid-template-columns:1fr 1.1fr;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Klock's Electric.</div>
+
+<header class="wrap top">
+  <a class="brand" href="#top">Klock’s Electric</a>
+  <a class="tc" href="tel:+15128374704">(512) 837-4704</a>
+</header>
+
+<section class="hero" id="top">
+  <svg class="burst" viewBox="-100 -100 200 200" aria-hidden="true">
+    <g fill="#f2b628" opacity=".38">
+      <path d="M0 0 L-6 -100 L6 -100Z"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(20)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(40)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(60)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(80)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(100)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(120)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(140)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(160)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(180)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(200)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(220)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(240)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(260)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(280)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(300)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(320)"/><path d="M0 0 L-6 -100 L6 -100Z" transform="rotate(340)"/>
+    </g>
+  </svg>
+  <div class="wrap hero-in">
+    <div class="since"><div><span>Serving Austin</span><b>since 1985</b></div></div>
+    <h1>Austin’s family‑owned electricians. Prompt, friendly, fair.</h1>
+    <p class="lede">Klock’s Electric is a family owned, licensed and insured Austin electrical contractor. Prompt, friendly service at reasonable rates, for homes and commercial businesses alike.</p>
+    <div class="rate"><span class="st" aria-hidden="true">★★★★★</span> 4.7 stars from 72 Google reviews</div>
+    <div class="cta">
+      <a class="btn" href="tel:+15128374704"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (512) 837-4704</a>
+      <a class="btn y" href="sms:+15128374704">Text us</a>
+    </div>
+  </div>
+</section>
+
+<div style="overflow:hidden;padding:12px 0"><div class="band" aria-hidden="true"><p>Service calls<i>✦</i>Panel upgrades<i>✦</i>LED recess lighting<i>✦</i>Inspection reports<i>✦</i>Remodels<i>✦</i>Service calls<i>✦</i>Panel upgrades<i>✦</i>LED recess lighting<i>✦</i>Inspection reports<i>✦</i>Remodels<i>✦</i></p></div></div>
+
+<section class="family">
+  <div class="wrap g">
+    <div>
+      <h2>Rooted in Austin.</h2>
+      <p>Since 1985 Klock’s has provided a broad range of electrical services to homes and commercial businesses, with practical and economic solutions to your electrical needs. In their words: “Most importantly, we appreciate your business!”</p>
+      <p class="sig">Gregory and Michael Klock</p>
+    </div>
+    <ul class="facts">
+      <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#c8232c"/><path d="m6 11 3.5 3.5L16 8" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Family owned</li>
+      <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#c8232c"/><path d="m6 11 3.5 3.5L16 8" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Licensed &amp; insured</li>
+      <li><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#c8232c"/><path d="m6 11 3.5 3.5L16 8" stroke="#fff" stroke-width="2.4" fill="none"/></svg>Call or text</li>
+    </ul>
+  </div>
+</section>
+
+<section class="board" id="services">
+  <div class="wrap">
+    <h2>What Klock’s takes care of.</h2>
+    <p class="intro">From a tripped AC breaker to a kitchen update.</p>
+    <ul class="menu">
+      <li><h3>Service calls <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M15 2 5 15h7l-2 9 11-14h-7z" fill="#f2b628"/></svg></h3><p>Troubleshooting, component replacement or installation of new systems, right at your home.</p></li>
+      <li><h3>Panel upgrades <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="5" y="2" width="16" height="22" rx="2" fill="none" stroke="#f2b628" stroke-width="2.5"/><path d="M9 8h8M9 13h8M9 18h8" stroke="#f2b628" stroke-width="2.5"/></svg></h3><p>Permitted and inspected panel replacements and upgrades, plus GFCI and Arc-Fault protection where needed to meet NEC code.</p></li>
+      <li><h3>LED recess lighting <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="#f2b628" stroke-width="2.5"/><circle cx="13" cy="13" r="4" fill="#f2b628"/></svg></h3><p>4" or 6" LED recess lights with a variety of trims, or upgrades to your existing outdated incandescent cans.</p></li>
+      <li><h3>Inspection report repairs <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M6 2h10l5 5v17H6z" fill="none" stroke="#f2b628" stroke-width="2.5" stroke-linejoin="round"/><path d="m9 15 3 3 6-6" stroke="#f2b628" stroke-width="2.5" fill="none"/></svg></h3><p>Buying or selling? Send the home inspection report to <a href="mailto:klockola@aol.com">klockola@aol.com</a> for a prompt quote on the electrical items. FPE panels, aluminum branch wiring: they’ve seen it all.</p></li>
+      <li><h3>Remodels &amp; build outs <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 23 14 12M14 12l3-8 5 5-8 3z" stroke="#f2b628" stroke-width="2.5" fill="none" stroke-linejoin="round"/></svg></h3><p>Kitchen updates to storefront build outs, with advice on lighting, device placement and code.</p></li>
+      <li><h3>EV chargers &amp; more <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="12" height="18" rx="2" fill="none" stroke="#f2b628" stroke-width="2.5"/><path d="M16 10h3v7a2 2 0 0 0 4 0V8" stroke="#f2b628" stroke-width="2.5" fill="none"/></svg></h3><p>Customers mention EV chargers, extra outlets, ceiling fans and smoke detectors.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="rv-head"><span class="score">4.7</span><p>4.7 stars from 72 Google reviews.<br>A few of them:</p></div>
+    <div class="stubs">
+      <div class="stub"><blockquote>“Today, we had an issue with the breaker for our AC. They came within 30 minutes and had us back up and running. They’re friendly, honest and professional.”</blockquote><cite>Talia <span>· Google review</span></cite></div>
+      <div class="stub"><blockquote>“Very professional, timely and efficient. Described very well our electric problems and the options that we had to resolve it. Reasonably price, with price transparency”</blockquote><cite>Rafael <span>· Google review</span></cite></div>
+      <div class="stub"><blockquote>“Itzel recently came to my home to install a ceiling fan, replace some outlets and install two smoke detectors. She was fantastic and displayed knowledge and experience beyond her age.”</blockquote><cite>Marilyn <span>· Google review</span></cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="estimate" id="estimate">
+  <div class="wrap est">
+    <div>
+      <h2>Got electrical woes? Let’s talk.</h2>
+      <p class="l">Fill this in and it opens an email to Klock’s with your details ready to send. Or call or text the shop directly. Service area: Austin, TX.</p>
+      <div class="cta"><a class="btn y" href="tel:+15128374704">Call (512) 837-4704</a></div>
+    </div>
+    <form id="quote">
+      <label>Your name<input name="fullname" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What do you need?<textarea name="need" placeholder="Panel upgrade, recess lighting, inspection report items, breaker tripping…" required></textarea></label>
+      <button type="submit">Email my request</button>
+      <p class="fn">Opens your email app, addressed to klockola@aol.com. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Klock’s Electric</b> · Austin, TX · <a href="tel:+15128374704">(512) 837-4704</a></p>
+    <p style="margin-top:8px">Preview by Ridgeliner Sites. Not yet the official site of Klock's Electric.</p>
+  </div>
+</footer>
+
+<nav class="sticky" aria-label="Quick contact"><a class="c" href="tel:+15128374704">Call now</a><a class="t" href="sms:+15128374704">Text us</a></nav>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target.elements;
+  var body='Name: '+f.fullname.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:klockola@aol.com?subject='+encodeURIComponent('Estimate request from '+f.fullname.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

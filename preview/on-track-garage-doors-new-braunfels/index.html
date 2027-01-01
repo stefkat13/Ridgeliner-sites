@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>On Track Garage Doors | Garage Door Repair, New Braunfels &amp; San Antonio TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2a52;--navy2:#173a6e;--seam:#0a1f3e;--steel:#e8edf3;--steel2:#cdd6e2;--orange:#ff7a1a;--ink:#0d1b30;--muted:#51607a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--steel);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,.fj{font-family:"Fjalla One",Impact,sans-serif;font-weight:400}
+.preview{background:#fff;color:var(--navy);font-size:14px;text-align:center;padding:9px 16px;line-height:1.4;border-bottom:3px solid var(--orange)}
+.preview a{font-weight:700}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* hero is a garage door: stacked panels between two tracks */
+.door{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.door:before,.door:after{content:"";position:absolute;top:0;bottom:0;width:10px;background:repeating-linear-gradient(#8ea3c4 0 3px,#5b7296 3px 14px);opacity:.55}
+.door:before{left:0}.door:after{right:0}
+.panels{position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 118px,rgba(10,31,62,.7) 118px 123px,rgba(31,70,127,.7) 123px 125px);pointer-events:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:"Fjalla One",sans-serif;font-weight:400;font-size:23px;letter-spacing:.02em}
+.top .tel{display:none;text-decoration:none;font-weight:700;color:var(--orange)}
+.hero-in{position:relative;padding:26px 0 52px}
+h1{font-size:clamp(40px,11.5vw,84px);line-height:1.02;letter-spacing:.005em;max-width:13ch}
+.lede{margin-top:18px;font-size:19px;color:#d4deee;max-width:31em}
+.cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:#1b0f02;text-decoration:none;font-weight:700;font-size:20px;padding:16px 24px;border-radius:4px}
+.ghost{color:#fff;text-decoration:none;font-weight:600;border-bottom:2px solid var(--orange);padding-bottom:2px}
+.handle{margin-top:36px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.handle .bar-h{width:84px;height:12px;border-radius:6px;background:#c9d3e3;box-shadow:inset 0 -3px 0 #8ea3c4}
+.rate{font-size:16px;color:#d4deee}
+.rate b{color:#fff}
+.rate .st{color:var(--orange);letter-spacing:2px}
+
+/* quick facts strip */
+.strip{background:#fff;border-bottom:1px solid var(--steel2)}
+.strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.strip .wrap>div{padding:18px 8px 18px 0;border-bottom:1px solid var(--steel2)}
+.strip .wrap>div:nth-last-child(-n+2){border-bottom:0}
+.strip b{display:block;font-family:"Fjalla One",sans-serif;font-weight:400;font-size:21px;color:var(--navy)}
+.strip span{font-size:15px;color:var(--muted)}
+
+section{padding:62px 0}
+h2{font-size:clamp(32px,8.6vw,54px);line-height:1.05;color:var(--navy)}
+.sub{margin-top:10px;color:var(--muted);max-width:34em}
+
+/* services: rail with stops */
+.rail{margin-top:34px;display:grid;gap:34px}
+.grp{position:relative;padding-left:30px}
+.grp:before{content:"";position:absolute;left:8px;top:6px;bottom:0;width:4px;background:var(--navy);border-radius:2px}
+.grp:after{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:var(--steel);border:4px solid var(--orange)}
+.grp h3{font-size:26px;color:var(--navy);line-height:1.1}
+.grp ul{list-style:none;margin-top:10px}
+.grp li{padding:7px 0;border-bottom:1px dashed var(--steel2);font-size:17px}
+.grp li:last-child{border-bottom:0}
+
+/* tony */
+.tony{background:var(--navy2);color:#fff;position:relative;overflow:hidden}
+.tony h2{color:#fff}
+.tony p{color:#d4deee;max-width:34em;margin-top:14px;font-size:18px}
+.tony svg{position:absolute;right:-20px;bottom:-10px;width:230px;opacity:.13}
+.tony .wrap{position:relative;z-index:1}
+
+/* reviews as a stack of panels */
+.revs{margin-top:30px;display:grid;gap:0;border:3px solid var(--navy);background:#fff}
+.revs figure{padding:22px 20px;border-bottom:3px solid var(--navy)}
+.revs figure:last-child{border-bottom:0}
+.revs p{font-size:18px}
+.revs figcaption{margin-top:10px;font-weight:600;color:var(--navy)}
+.revs figcaption span{color:var(--orange);letter-spacing:2px;margin-right:6px}
+
+.area{background:#fff;border-top:1px solid var(--steel2);border-bottom:1px solid var(--steel2)}
+.towns{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.towns span{font-family:"Fjalla One",sans-serif;font-size:22px;color:var(--navy);padding:6px 14px;border:2px solid var(--navy)}
+.towns span:first-child{background:var(--navy);color:#fff}
+
+.est-grid{display:grid;gap:28px}
+form{display:grid;gap:15px;background:var(--navy);padding:24px 20px;border-radius:4px;color:#fff}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,textarea{font:inherit;font-size:17px;padding:13px 12px;border-radius:3px;border:2px solid #31517f;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid var(--orange);outline-offset:0}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:19px;padding:15px;border:0;border-radius:4px;background:var(--orange);color:#1b0f02;cursor:pointer}
+.small{font-size:14px;color:#b6c4da}
+
+footer{background:var(--seam);color:#a9b7cf;font-size:14px;padding:26px 0 100px}
+footer a{color:#fff}
+footer p+p{margin-top:6px}
+
+.cbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--navy);padding:10px 14px;display:flex;gap:10px;align-items:center;border-top:3px solid var(--orange)}
+.cbar span{flex:1;color:#d4deee;font-size:14px;line-height:1.25}
+.cbar a{background:var(--orange);color:#1b0f02;text-decoration:none;font-weight:700;font-size:17px;padding:13px 18px;border-radius:4px;white-space:nowrap}
+
+@media(min-width:840px){
+  footer{padding-bottom:30px}.cbar{display:none}.top .tel{display:inline}
+  .panels{background:repeating-linear-gradient(180deg,transparent 0 150px,var(--seam) 150px 157px,#1f467f 157px 159px)}
+  .hero-in{padding:50px 0 80px}
+  .strip .wrap{grid-template-columns:repeat(4,1fr)}
+  .strip .wrap>div{border-bottom:0;padding:22px 10px 22px 0}
+  .rail{grid-template-columns:1fr 1fr;gap:40px 60px}
+  .revs{grid-template-columns:repeat(3,1fr)}
+  .revs figure{border-bottom:0;border-right:3px solid var(--navy)}
+  .revs figure:last-child{border-right:0}
+  .est-grid{grid-template-columns:1fr 1fr;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for On Track Garage Doors.</div>
+
+<header class="door">
+  <div class="panels" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="#">
+        <svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true"><path d="M2 12 L17 2 L32 12 V28 H2 Z" fill="none" stroke="#ff7a1a" stroke-width="2.5" stroke-linejoin="round"/><g stroke="#fff" stroke-width="2"><line x1="8" y1="15" x2="26" y2="15"/><line x1="8" y1="19.5" x2="26" y2="19.5"/><line x1="8" y1="24" x2="26" y2="24"/></g></svg>
+        <b>On Track Garage Doors</b></a>
+      <a class="tel" href="tel:+12105373382">(210) 537-3382</a>
+    </div>
+    <div class="hero-in">
+      <h1>Garage door off its track? Tony fixes it across New Braunfels, San Antonio and Austin.</h1>
+      <p class="lede">Broken springs, tired openers, squeaky doors and brand new installs. Owner-operator Tony Rubino is the name in nearly every review, and same-day service is available for urgent repairs.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+12105373382">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (210) 537-3382</a>
+        <a class="ghost" href="#estimate">Free on-site estimate</a>
+      </div>
+      <div class="handle"><span class="bar-h" aria-hidden="true"></span><p class="rate"><span class="st" aria-hidden="true">★★★★★</span> <b>5.0 stars</b> from 60 Google reviews</p></div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b>Same-day service</b><span>for urgent repairs</span></div>
+    <div><b>24/7 emergency</b><span>garage door repair</span></div>
+    <div><b>Free estimates</b><span>on-site</span></div>
+    <div><b>Mon to Sat</b><span>7am to 5pm</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Repair, service, installation</h2>
+    <p class="sub">Residential and commercial. This is the list from On Track's own site, grouped the way Tony groups it.</p>
+    <div class="rail">
+      <div class="grp"><h3>Repair</h3><ul>
+        <li>Spring repair and replacement</li><li>Cable repair and replacement</li><li>Garage door opener repair</li><li>Track repair or alignment</li><li>Panel replacement and replacement doors</li><li>Roller replacement</li><li>Sensor alignment and repair</li><li>Remote and keypad repair or replacement</li></ul></div>
+      <div class="grp"><h3>Installation</h3><ul>
+        <li>New garage door installation</li><li>Garage door opener installation</li><li>Custom garage door designing</li><li>Smart garage door integration</li><li>Weather sealing</li></ul></div>
+      <div class="grp"><h3>Maintenance</h3><ul>
+        <li>Tune-up and lubrication</li><li>Alignment and balance check</li><li>Consultation and inspection</li><li>Safety and compliance</li><li>Preventive maintenance plans and garage door contracts</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="tony">
+  <div class="wrap">
+    <h2>One owner, on the job</h2>
+    <p>On Track is run by owner-operator Tony Rubino, with over 10 years of experience. The goal on his own site is simple: quality craftsmanship, reliable service, and being 100% transparent from the inside out.</p>
+  </div>
+  <svg viewBox="0 0 230 90" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><line x1="0" y1="45" x2="230" y2="45"/><path d="M30 20 q8 25 0 50 M48 20 q8 25 0 50 M66 20 q8 25 0 50 M84 20 q8 25 0 50 M102 20 q8 25 0 50 M120 20 q8 25 0 50 M138 20 q8 25 0 50 M156 20 q8 25 0 50 M174 20 q8 25 0 50"/><circle cx="205" cy="45" r="18"/></g></svg>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What customers say about Tony</h2>
+    <div class="revs">
+      <figure><p>"Tony came out same day service and changed out my torsion spring. He did an amazing job and I will always call on track garage doors in the future"</p><figcaption><span aria-hidden="true">★★★★★</span>Hunter, Google review</figcaption></figure>
+      <figure><p>"Thorough, efficient, friendly service. Tony diagnosed many issues with my garage door, which hasn’t been serviced in 15 years. Runs like a champ now…"</p><figcaption><span aria-hidden="true">★★★★★</span>Jim, Google review</figcaption></figure>
+      <figure><p>"Tony is a rock star. He adjusted and lubed the garage door, … at a very reasonable price. I highly recommend his company!"</p><figcaption><span aria-hidden="true">★★★★★</span>Rob, Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <h2>Where On Track works</h2>
+    <p class="sub">Serving the New Braunfels, San Antonio and Austin areas. Not sure you're in range? Call and ask.</p>
+    <div class="towns"><span>New Braunfels</span><span>San Antonio</span><span>Austin area</span></div>
+  </div>
+</section>
+
+<section id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Get a free on-site estimate</h2>
+      <p class="sub">Fill this out and your phone's email app opens a message to ontracktxdoors@gmail.com with everything filled in. It only sends when you press send.</p>
+      <div class="cta"><a class="btn" href="tel:+12105373382">Call (210) 537-3382</a></div>
+    </div>
+    <form id="q">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What's going on with your door?<textarea name="need" placeholder="e.g. spring snapped, door won't open" required></textarea></label>
+      <button type="submit">Open email with my request</button>
+      <p class="small">Preview form: it prepares an email on your device.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>On Track Garage Doors · New Braunfels, San Antonio &amp; Austin areas · <a href="tel:+12105373382">(210) 537-3382</a> · <a href="mailto:ontracktxdoors@gmail.com">ontracktxdoors@gmail.com</a></p>
+    <p>Preview by Ridgeliner Sites. Not yet the official site of On Track Garage Doors.</p>
+  </div>
+</footer>
+
+<div class="cbar"><span>On Track Garage Doors<br>5.0 · 60 Google reviews</span><a href="tel:+12105373382">Call Tony</a></div>
+
+<script>
+document.getElementById('q').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:ontracktxdoors@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

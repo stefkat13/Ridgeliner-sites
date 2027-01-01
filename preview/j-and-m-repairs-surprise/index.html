@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>J &amp; M Repairs | Electrician in Surprise, AZ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crete+Round&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f6ecdc; --sand2:#ecdcc2; --clay:#b4532e; --clay-d:#8e3d1f; --sage:#56704f; --sage-d:#3c5037;
+  --dusk:#3a2637; --ink:#2b1f1a; --muted:#6e5d50; --gold:#e6a64a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Karla,system-ui,sans-serif;font-size:17.5px;line-height:1.62;-webkit-font-smoothing:antialiased;padding-bottom:72px}
+a{color:inherit}
+.preview{background:var(--dusk);color:#f6ecdc;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:var(--gold);font-weight:700}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.serif{font-family:"Crete Round",Georgia,serif;font-weight:400}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#f9d9a8 0%,#f3c08a 55%,#eaa877 100%);overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;position:relative;z-index:2}
+.name{display:flex;align-items:center;gap:12px;text-decoration:none}
+.name .seal{width:48px;height:48px;border-radius:50%;background:var(--clay);color:#fff;display:grid;place-items:center;font-family:"Crete Round";font-size:18px;letter-spacing:.02em}
+.name b{font-family:"Crete Round";font-weight:400;font-size:23px;line-height:1;display:block}
+.name small{font-size:14px;color:var(--clay-d);display:block;margin-top:3px}
+.top-call{display:none;text-decoration:none;font-weight:700;color:var(--clay-d)}
+.hero-in{position:relative;z-index:2;padding:22px 0 0}
+h1{font-size:clamp(40px,11vw,82px);line-height:1.02;color:var(--dusk);max-width:13ch}
+.lede{margin-top:18px;font-size:19px;max-width:32em;color:#4a2f26}
+.cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--dusk);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:16px 26px;border-radius:999px}
+.link{font-weight:700;color:var(--dusk);text-decoration:none;border-bottom:2px solid var(--clay);padding-bottom:1px}
+.desert{display:block;width:100%;height:auto;margin-top:26px;position:relative;z-index:1}
+.sunring{position:absolute;right:-60px;top:70px;width:300px;height:300px;z-index:0}
+
+/* rating ribbon */
+.ribbon{background:var(--sage-d);color:#f4eadb}
+.ribbon .wrap{display:flex;flex-direction:column;gap:6px;padding:20px 22px}
+.ribbon p{font-size:16px;font-weight:700}
+.ribbon p{display:flex;align-items:center;gap:12px}
+.ribbon p:before{content:"";flex:none;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.rate{margin-top:16px;font-weight:700;color:var(--dusk);font-size:17px}
+.rate span{color:var(--clay);letter-spacing:2px;margin-right:6px}
+
+section{padding:64px 0}
+h2{font-size:clamp(32px,8.4vw,52px);line-height:1.08;color:var(--dusk);max-width:18ch}
+.sub{margin-top:12px;color:var(--muted);max-width:36em}
+
+/* story */
+.story-grid{display:grid;gap:36px}
+.story p{margin-top:16px;max-width:36em}
+.timeline{list-style:none;position:relative;padding-left:34px}
+.timeline:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;background:repeating-linear-gradient(var(--clay) 0 8px,transparent 8px 14px)}
+.timeline li{position:relative;padding:0 0 26px}
+.timeline li:before{content:"";position:absolute;left:-31px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--sand);border:3px solid var(--clay)}
+.timeline li:last-child:before{background:var(--clay)}
+.timeline .yr{font-family:"Crete Round";font-size:28px;line-height:1.1;color:var(--clay-d)}
+.timeline p{margin-top:4px}
+.promise{margin-top:6px;background:#fff;border-radius:18px 18px 18px 0;padding:22px;border:2px solid var(--sand2)}
+.promise h3{font-size:24px;color:var(--sage-d)}
+.promise ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.promise li{display:flex;gap:10px}
+.promise li:before{content:"";flex:none;width:10px;height:10px;margin-top:.55em;background:var(--clay);transform:rotate(45deg)}
+
+/* services menu */
+.menu{background:var(--sage-d);color:#f4eadb;border-radius:0 80px 0 0}
+.menu h2{color:#fff}
+.menu .sub{color:#d9d1bf}
+.cols{margin-top:34px;display:grid;gap:34px}
+.col h3{font-size:27px;color:var(--gold);padding-bottom:8px;border-bottom:2px dotted rgba(230,166,74,.6);display:flex;align-items:center;gap:12px}
+.col ul{list-style:none;margin-top:12px;display:grid;gap:7px}
+.col li{padding-left:18px;position:relative}
+.col li:before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.fanbox{margin-top:40px;background:var(--clay);color:#fff;border-radius:22px;padding:26px 24px;display:grid;gap:16px;align-items:center}
+.fanbox h3{font-size:30px;line-height:1.1}
+.fanbox p{color:#fbe6d8}
+
+/* reviews */
+.reviews{position:relative}
+.rv{margin-top:34px;display:grid;gap:30px}
+.rv figure{position:relative;padding-left:22px;border-left:4px solid var(--clay)}
+.rv figure:nth-child(2){border-color:var(--sage)}
+.rv figure:nth-child(3){border-color:var(--gold)}
+.rv blockquote{font-family:"Crete Round";font-size:clamp(20px,5vw,25px);line-height:1.42;color:var(--dusk)}
+.rv figcaption{margin-top:10px;font-size:15px;color:var(--muted)}
+.rv figcaption b{color:var(--ink)}
+
+/* area */
+.area{background:var(--sand2);border-radius:0 0 0 80px;padding:46px 0}
+.area .wrap{display:grid;gap:18px;align-items:center}
+.area p.big{font-family:"Crete Round";font-size:clamp(28px,7vw,42px);line-height:1.12;color:var(--dusk)}
+
+/* estimate */
+.est-grid{display:grid;gap:34px}
+form{margin-top:24px;display:grid;gap:16px;background:#fff;border-radius:22px;padding:24px;border:2px solid var(--sand2)}
+label{display:grid;gap:6px;font-weight:700;font-size:15px;color:var(--dusk)}
+input,textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--sand);border:2px solid var(--sand2);border-radius:12px;padding:13px 14px;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--clay)}
+textarea{min-height:120px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:18px;background:var(--clay);color:#fff;border:0;border-radius:999px;padding:16px;cursor:pointer}
+.callcard{background:var(--dusk);color:#f6ecdc;border-radius:22px;padding:28px 24px;display:grid;gap:16px;align-content:start}
+.callcard .lab{font-size:15px;color:#cdb9c4}
+.callcard a{text-decoration:none}
+.callcard .num{font-family:"Crete Round";font-size:clamp(34px,9vw,46px);color:var(--gold);line-height:1.05}
+.callcard .mail{border-bottom:2px solid var(--gold);word-break:break-all}
+
+footer.site{border-top:2px solid var(--sand2);padding:30px 0 40px;font-size:15px;color:var(--muted)}
+footer.site b{color:var(--dusk)}
+footer.site a{text-decoration:none;color:var(--ink)}
+
+.callbar{position:fixed;left:12px;right:12px;bottom:10px;z-index:20}
+.callbar a{display:flex;justify-content:center;align-items:center;gap:10px;background:var(--clay);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px;border-radius:999px;box-shadow:0 6px 20px rgba(58,38,55,.35)}
+
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .top-call{display:inline-block}
+  .hero-in{padding-top:40px}
+  .sunring{right:6%;top:60px;width:380px;height:380px}
+  .ribbon .wrap{flex-direction:row;gap:36px}
+  .story-grid{grid-template-columns:1.2fr 1fr;gap:60px}
+  .cols{grid-template-columns:repeat(4,1fr);gap:30px}
+  .fanbox{grid-template-columns:1fr 1.4fr}
+  .rv{grid-template-columns:1.4fr 1fr;align-items:start}
+  .rv figure:first-child{grid-row:span 2}
+  .area .wrap{grid-template-columns:1.3fr 1fr}
+  .est-grid{grid-template-columns:1.4fr 1fr;gap:50px;align-items:start}
+  .callcard{margin-top:90px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for J &amp; M Repairs.</div>
+
+<header class="hero">
+  <svg class="sunring" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="110" fill="#fbe3b5" fill-opacity=".8"/><circle cx="150" cy="150" r="140" fill="none" stroke="#b4532e" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 10"/></svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="name" href="#"><span class="seal">J&amp;M</span><span><b>J &amp; M Repairs</b><small>Electrical · Surprise, AZ</small></span></a>
+      <a class="top-call" href="tel:+16239799751">(623) 979-9751</a>
+    </div>
+    <div class="hero-in">
+      <h1>Surprise electricians who leave no trace but the light.</h1>
+      <p class="rate"><span aria-hidden="true">★★★★★</span> 5.0 stars from 28 Google reviews</p>
+      <p class="lede">Ceiling fans, lighting, panels and troubleshooting for homes and businesses, from a licensed, bonded and insured company founded by a husband and wife in 2004.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+16239799751"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call (623) 979-9751</a>
+        <a class="link" href="#estimate">Request an estimate</a>
+      </div>
+    </div>
+  </div>
+  <svg class="desert" viewBox="0 0 1200 190" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110 L140 70 L210 92 L330 40 L420 60 L470 52 L560 88 L700 66 L820 96 L930 50 L1040 78 L1200 58 V190 H0Z" fill="#c9785a" fill-opacity=".55"/>
+    <path d="M0 140 L120 120 L260 136 L360 104 L520 132 L640 112 L780 138 L900 118 L1060 136 L1200 120 V190 H0Z" fill="#8e3d1f" fill-opacity=".55"/>
+    <g fill="#3c5037">
+      <path d="M880 190V96a10 10 0 0 1 20 0v94z"/><path d="M880 136h-16a8 8 0 0 1-8-8v-18a6 6 0 0 1 12 0v14h12z"/><path d="M900 124h14v-20a6 6 0 0 1 12 0v24a8 8 0 0 1-8 8h-18z"/>
+      <path d="M220 190v-52a7 7 0 0 1 14 0v52z"/><path d="M234 160h10v-12a5 5 0 0 1 10 0v16a6 6 0 0 1-6 6h-14z"/>
+    </g>
+    <path d="M0 168 C300 150 500 184 800 166 C980 156 1100 176 1200 164 V190 H0Z" fill="#f6ecdc"/>
+  </svg>
+</header>
+
+<div class="ribbon">
+  <div class="wrap">
+    <p>Licensed, bonded and insured</p>
+    <p>Two-year workmanship warranty</p>
+    <p>Residential and commercial</p>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap story-grid">
+    <div class="story">
+      <h2>A husband and wife shop that grew into a team</h2>
+      <p>The founder started doing electrical work at 16 and has been dedicated to the trade for over 32 years. After finishing the four-year IECA electrical program, he and his wife Maria founded J and M Repairs in 2004.</p>
+      <p>Today it's a team of skilled, background-checked electrical technicians serving residential and commercial customers. Every property is treated with care: a clean work area, and a thorough clean-up after every job.</p>
+      <div class="promise" style="margin-top:26px">
+        <h3>What they stand behind</h3>
+        <ul>
+          <li>Licensed, bonded and insured</li>
+          <li>A two-year workmanship warranty</li>
+          <li>Honest service, professionalism and fair pricing</li>
+        </ul>
+      </div>
+    </div>
+    <ol class="timeline" aria-label="J and M Repairs history">
+      <li><div class="yr">Age 16</div><p>First electrical work, and the discovery that solving electrical problems is rewarding.</p></li>
+      <li><div class="yr">2002</div><p>Graduated from the four-year IECA electrical program.</p></li>
+      <li><div class="yr">2004</div><p>J and M Repairs founded with his wife, Maria.</p></li>
+      <li><div class="yr">Today</div><p>A trusted team of carefully selected technicians, residential and commercial.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="menu" id="services">
+  <div class="wrap">
+    <h2>All of your electrical needs, commercial and residential</h2>
+    <p class="sub">The full list, straight from J &amp; M's own service menu.</p>
+    <div class="cols">
+      <div class="col">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2v5M6 11a7 7 0 0 1 14 0v3H6z" fill="none" stroke="#e6a64a" stroke-width="2.4"/><path d="M10 18h6M11 22h4" stroke="#e6a64a" stroke-width="2.4"/></svg>Lighting</h3>
+        <ul><li>Wiring for any type of lighting</li><li>Outdoor and landscape lighting</li><li>Lighting design</li><li>Tech lighting</li><li>Recessed and track lighting</li></ul>
+      </div>
+      <div class="col">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="2.6" fill="#e6a64a"/><path d="M13 10C12 5 14 2 18 3M16 14.5c4.5 1.5 6.5 4.5 4 7.5M10 14.5c-4.5 1.5-7 .5-7.5-3" fill="none" stroke="#e6a64a" stroke-width="2.4" stroke-linecap="round"/></svg>Ceiling fans</h3>
+        <ul><li>Wiring for ceiling fans</li><li>Ceiling, attic and exhaust fan installation</li><li>High ceiling installations</li><li>Fan balancing</li></ul>
+      </div>
+      <div class="col">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="5" y="2.5" width="16" height="21" rx="1.5" fill="none" stroke="#e6a64a" stroke-width="2.4"/><path d="M9 8h3M14 8h3M9 13h3M14 13h3M9 18h3M14 18h3" stroke="#e6a64a" stroke-width="2"/></svg>Panels</h3>
+        <ul><li>Upgraded panel change</li><li>Oven and microwave electrical runs</li><li>Circuit breakers</li></ul>
+      </div>
+      <div class="col">
+        <h3><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M15 2 6 15h6l-2 9 10-14h-6z" fill="none" stroke="#e6a64a" stroke-width="2.2" stroke-linejoin="round"/></svg>And more</h3>
+        <ul><li>Electrical inspections</li><li>Pool, spa and Jacuzzi wiring</li><li>Old house wiring</li><li>Outlets and switches</li><li>Troubleshooting</li><li>Commercial tenant improvement</li><li>Remodels</li></ul>
+      </div>
+    </div>
+    <div class="fanbox">
+      <h3>Ceiling fans are a big part of the work.</h3>
+      <p>High ceilings and outdoor patios included. Customers also describe new dedicated circuits run through the attic, and power routed to retractable awnings with no wiring in sight.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>What customers say on Google</h2>
+    <p class="sub">5.0 stars from 28 Google reviews.</p>
+    <div class="rv">
+      <figure>
+        <blockquote>“… J &amp; M came up with a smart, clean solution — routing the line from a ceiling fan inside the house, up through the attic, and out to the awnings completely out of sight. You would never know the wiring is even there.”</blockquote>
+        <figcaption><b>Chelly</b> · Google review</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“… Arrived on time, were very polite, and completed the worked quickly and professionally. Plus provide a 2-year warranty on their work!”</blockquote>
+        <figcaption><b>Larry</b> · Google review</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“… We have used J and M Repairs three times now and they are amazing!! They are extremely knowledgeable, easy to work with and their pricing is definitely fair and honest.”</blockquote>
+        <figcaption><b>Linda</b> · Google review</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="area">
+  <div class="wrap">
+    <p class="big">Based in Surprise, Arizona.</p>
+    <p>Serving residential and commercial customers. Give them a call to check whether your job is in their service area.</p>
+  </div>
+</div>
+
+<section id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Tell J &amp; M about your project</h2>
+      <p class="sub">Filling this in opens your email app with a message to J &amp; M Repairs, ready for you to send.</p>
+      <form id="quote">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?<textarea name="need" placeholder="Ceiling fan install, new lighting, panel upgrade, troubleshooting…" required></textarea></label>
+        <button type="submit">Open email with my request</button>
+      </form>
+    </div>
+    <div class="callcard">
+      <p class="lab">Call</p>
+      <a class="num" href="tel:+16239799751">(623) 979-9751</a>
+      <p class="lab">Email</p>
+      <a class="mail" href="mailto:jandmrepairsllc@gmail.com">jandmrepairsllc@gmail.com</a>
+      <p class="lab">Based in</p>
+      <p>Surprise, AZ</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <p><b>J &amp; M Repairs, LLC</b> · <a href="tel:+16239799751">(623) 979-9751</a> · Surprise, AZ</p>
+    <p style="margin-top:8px">Preview by Ridgeliner Sites. Not yet the official site of J &amp; M Repairs.</p>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:+16239799751"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call J &amp; M Repairs</a></div>
+
+<script>
+document.getElementById('quote').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:jandmrepairsllc@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

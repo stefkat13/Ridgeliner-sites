@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Justin Vance Electric LLC | Electrician in Wake Forest, NC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213d;--navy2:#22335a;--gold:#c99a2e;--gold-lt:#e9c76b;--paper:#ffffff;--warm:#faf7f0;--line:#e7e1d2;--muted:#5b6478}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--navy);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.preview{background:var(--navy);color:#fff;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:var(--gold-lt);font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,.gl{font-family:Gloock,Georgia,serif;font-weight:400}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{width:44px;height:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:Gloock,serif;color:var(--gold);font-size:18px;background:#fff}
+.mark b{font-family:Gloock,serif;font-weight:400;font-size:19px;line-height:1.1;display:block}
+.mark small{font-size:13px;color:var(--muted)}
+.top .tel{display:none;font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
+
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:10px;padding-top:30px;padding-bottom:48px}
+.pendant{position:absolute;right:0;top:0;width:86px;height:160px;pointer-events:none}
+h1{font-size:clamp(40px,11vw,80px);line-height:1.02;letter-spacing:-.01em;max-width:11ch;position:relative;padding-right:56px}
+.tag{font-family:Gloock,serif;font-size:21px;color:var(--gold);margin-top:16px}
+.lede{margin-top:14px;font-size:18px;color:var(--muted);max-width:30em}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:19px;padding:16px 24px;border-radius:2px;border-bottom:4px solid var(--gold)}
+.link{font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.facts{margin-top:28px;font-size:15px;color:var(--muted)}
+.facts span{white-space:nowrap}
+
+.count{background:var(--warm);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.count .wrap{display:grid;gap:6px 30px;padding-top:34px;padding-bottom:34px;align-items:center}
+.num{font-family:Gloock,serif;font-size:clamp(84px,26vw,150px);line-height:.9;color:transparent;-webkit-text-stroke:2px var(--gold)}
+.count p{font-size:19px;max-width:22em}
+.count b{font-weight:700}
+.starrow{color:var(--gold);letter-spacing:4px;font-size:20px}
+
+section{padding:66px 0}
+h2{font-size:clamp(32px,8vw,52px);line-height:1.05;max-width:16ch}
+.sub{color:var(--muted);margin-top:12px;max-width:34em}
+
+.svc{margin-top:34px;display:grid;border-top:2px solid var(--navy)}
+.svc div{display:grid;grid-template-columns:1fr auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.svc h3{font-size:19px;font-weight:600}
+.svc span{font-size:14px;color:var(--muted);text-align:right}
+
+.words{background:var(--navy);color:#eef0f6}
+.words h2{color:#fff}
+.lead-q{margin-top:34px;font-family:Gloock,serif;font-size:clamp(25px,6.4vw,40px);line-height:1.2;max-width:24ch;color:#fff}
+.who{margin-top:14px;color:var(--gold-lt);font-size:15px}
+.duo{margin-top:46px;display:grid;gap:30px}
+.duo figure{border-top:1px solid #3a4a72;padding-top:18px}
+.duo p{font-size:17px;color:#d9deea}
+.duo figcaption{margin-top:10px;color:var(--gold-lt);font-size:15px}
+
+.people{display:grid;gap:22px}
+.people p{max-width:34em;color:var(--muted)}
+.people p.names{color:var(--navy)}
+.names{font-family:Gloock,serif;font-size:clamp(28px,7vw,44px);line-height:1.15}
+
+.est{background:var(--warm);border-top:1px solid var(--line)}
+.est-grid{display:grid;gap:30px}
+form{display:grid;gap:16px;background:#fff;border:1px solid var(--line);padding:24px 20px;box-shadow:12px 12px 0 var(--gold-lt)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,textarea{font:inherit;font-size:17px;padding:13px 12px;border:1px solid #cfc7b3;border-radius:2px;background:#fff;color:var(--navy)}
+input:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;font-weight:600;font-size:18px;padding:15px;background:var(--navy);color:#fff;border:0;border-bottom:4px solid var(--gold);border-radius:2px;cursor:pointer}
+.note{font-size:14px;color:var(--muted)}
+
+footer{border-top:1px solid var(--line);padding:26px 0 100px;font-size:14px;color:var(--muted)}
+footer p+p{margin-top:6px}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:2px solid var(--gold);padding:10px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 -6px 20px rgba(20,33,61,.08)}
+.bar span{flex:1;font-size:14px;line-height:1.25;color:var(--muted)}
+.bar span b{color:var(--navy)}
+.bar a{background:var(--navy);color:#fff;text-decoration:none;font-weight:600;padding:13px 18px;border-radius:2px;font-size:17px;white-space:nowrap}
+
+@media(min-width:840px){
+  footer{padding-bottom:30px}.bar{display:none}.top .tel{display:inline}
+  .pendant{right:6%;width:230px;height:400px}
+  .hero-grid{padding-top:60px;padding-bottom:70px}
+  h1{padding-right:0}
+  .count .wrap{grid-template-columns:auto 1fr}
+  .svc{grid-template-columns:1fr 1fr;column-gap:50px}
+  .duo{grid-template-columns:1fr 1fr;gap:50px}
+  .people{grid-template-columns:1fr 1fr;align-items:end}
+  .est-grid{grid-template-columns:1fr 1.1fr;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Justin Vance Electric LLC.</div>
+
+<div class="wrap">
+  <div class="top">
+    <a class="mark" href="#"><span class="mono" aria-hidden="true">JV</span><span><b>Justin Vance Electric</b><small>Wake Forest, NC</small></span></a>
+    <a class="tel" href="tel:+19196412995">(919) 641-2995</a>
+  </div>
+</div>
+
+<header class="hero">
+  <svg class="pendant" viewBox="0 0 150 260" aria-hidden="true">
+    <line x1="95" y1="0" x2="95" y2="120" stroke="#14213d" stroke-width="1.5"/>
+    <path d="M60 160 Q95 112 130 160 Z" fill="none" stroke="#14213d" stroke-width="2"/>
+    <rect x="89" y="118" width="12" height="12" fill="#14213d"/>
+    <circle cx="95" cy="170" r="9" fill="#e9c76b"/>
+    <path d="M40 180 L12 250 M95 184 L95 258 M150 180 L178 250" stroke="#e9c76b" stroke-width="1.5" opacity=".8"/>
+    <line x1="35" y1="0" x2="35" y2="60" stroke="#c99a2e" stroke-width="1.2"/>
+    <path d="M22 84 Q35 64 48 84 Z" fill="none" stroke="#c99a2e" stroke-width="1.5"/>
+    <circle cx="35" cy="89" r="5" fill="#e9c76b"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Your Wake Forest home, wired the way you pictured it.</h1>
+      <p class="tag">Bringing your vision to light.</p>
+      <p class="lede">Chandeliers, ceiling fans, EV chargers, switches moved to where they make sense. Justin Vance Electric is a locally family owned electrician that shows up on time and leaves the room looking like nobody was there.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+19196412995">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (919) 641-2995</a>
+        <a class="link" href="#estimate">Request an estimate</a>
+      </div>
+      <p class="facts"><span>Licensed and insured</span> · <span>Family owned and operated</span> · <span>Financing available</span></p>
+    </div>
+  </div>
+</header>
+
+<div class="count">
+  <div class="wrap">
+    <div class="num" aria-hidden="true">519</div>
+    <div>
+      <div class="starrow" aria-hidden="true">★★★★★</div>
+      <p><b>5.0 stars from 519 Google reviews.</b> Wake Forest neighbors keep writing them, and they keep mentioning the clean-up.</p>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What customers have had them install</h2>
+    <p class="sub">Every item here comes from what Justin Vance Electric customers describe in their reviews.</p>
+    <div class="svc">
+      <div><h3>Chandelier installation</h3><span>lighting</span></div>
+      <div><h3>Ceiling fans and fan lights</h3><span>lighting</span></div>
+      <div><h3>Light switch relocation and replacement</h3><span>switches</span></div>
+      <div><h3>Recessed receptacles</h3><span>outlets</span></div>
+      <div><h3>EV chargers at home</h3><span>garage</span></div>
+      <div><h3>Hard-wired smoke and CO detectors</h3><span>safety</span></div>
+      <div><h3>Renovation wiring and lighting</h3><span>whole house</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="words">
+  <div class="wrap">
+    <h2>They protect the room, then clean it</h2>
+    <p class="lead-q">"They protected the spaces where they worked, answered all our questions, and gave us options that worked very well for us."</p>
+    <p class="who">Jacquelyn, Google review</p>
+    <div class="duo">
+      <figure><p>"Justin installed an EV charger at my home and it looks great and works very well. From start to finish Nicki was in constant communication with me and answered all of my questions. Very reasonably priced for the job and very happy with the result."</p><figcaption>Ben, Google review</figcaption></figure>
+      <figure><p>"They arrived early and were very competent as well as friendly. In addition, Anthony showed us how to unstick pull chain switches on ceiling light fans so the fan and light worked! They hadn't worked in years."</p><figcaption>George, Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap people">
+    <p class="names">Justin &amp; Anthony on the job, Nicki keeping you posted.</p>
+    <p>Those are the names customers bring up again and again in reviews. Based in Wake Forest, North Carolina. Call to confirm they cover your address.</p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Tell them what you're picturing</h2>
+      <p class="sub">Fill this in and it opens an email from your own device to justin919vance@gmail.com with your details ready to go. Nothing sends until you press send in your email app.</p>
+      <div class="cta"><a class="btn" href="tel:+19196412995">Call (919) 641-2995</a></div>
+    </div>
+    <form id="q">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What do you need?<textarea name="need" placeholder="e.g. hang a chandelier in the dining room" required></textarea></label>
+      <button type="submit">Open email with my request</button>
+      <p class="note">Preview form: it prepares an email, it doesn't submit anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Justin Vance Electric LLC · Wake Forest, NC · <a href="tel:+19196412995">(919) 641-2995</a> · <a href="mailto:justin919vance@gmail.com">justin919vance@gmail.com</a></p>
+    <p>Preview by Ridgeliner Sites. Not yet the official site of Justin Vance Electric LLC.</p>
+  </div>
+</footer>
+
+<div class="bar"><span><b>Justin Vance Electric</b><br>5.0 · 519 Google reviews</span><a href="tel:+19196412995">Call now</a></div>
+
+<script>
+document.getElementById('q').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:justin919vance@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

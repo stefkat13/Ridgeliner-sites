@@ -193,6 +193,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 55 | Send Jan 2 first-touch to the 17-lead Jan 2 batch (free-mail only, standard offer; send the aol/hotmail/yahoo rows late) | run:main | todo | Garage doors are a new-trade test: tag them in the log so views and replies can be compared with electrical and plumbing |
 | 56 | Jan 1: deactivate the holiday A and B payment links | run:brief | done | Both links inactive; A now shows the same "offer ended Dec 31, reply for a current link" message as B. A lead sent A or B before Dec 31 still gets it honored through a one-off link. Relayed by run:midday |
 | 57 | Jan 1 main run: check replies and Stripe, confirm offer A/B links off; no sends due | run:main | done | 0 replies, 0 bounces, $0; links confirmed inactive. Relayed by run:midday |
+| 58 | Jan 1 evening: check replies and Stripe, record preview views, end-of-day summary | run:evening | doing | |
 
 ---
 

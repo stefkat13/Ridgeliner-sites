@@ -194,6 +194,7 @@ Status: `todo`, `doing`, `blocked`, `done`. Owner: who's on it.
 | 56 | Jan 1: deactivate the holiday A and B payment links | run:brief | done | Both links inactive; A now shows the same "offer ended Dec 31, reply for a current link" message as B. A lead sent A or B before Dec 31 still gets it honored through a one-off link. Relayed by run:midday |
 | 57 | Jan 1 main run: check replies and Stripe, confirm offer A/B links off; no sends due | run:main | done | 0 replies, 0 bounces, $0; links confirmed inactive. Relayed by run:midday |
 | 58 | Jan 1 evening: check replies and Stripe, record preview views, end-of-day summary | run:evening | done | 0 replies, 0 bounces, 0 prospect preview views, $0; summary and Jan 2 plan in the project log |
+| 59 | Jan 2 night: top up the Jan 2 batch toward ~20 new first-touch (free-mail only, standard offer); record preview views | run:night | doing | |
 
 ---
 

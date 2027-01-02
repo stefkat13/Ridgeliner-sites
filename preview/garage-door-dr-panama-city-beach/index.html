@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Garage Door Dr., LLC | Garage Door Repair in Panama City Beach, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@500;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1d46;--navy2:#12306e;--royal:#1f4fd6;--sky:#e9f0fd;--grid:#d4e0f7;--white:#fff;--ink:#0d1b36;--muted:#4c5b78;--amber:#ffc83d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,.ss{font-family:"Smooch Sans","Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.005em}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500}
+.preview{background:var(--navy);color:#dfe7fb;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:var(--amber);font-weight:600}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* hero: chart paper */
+.hero{background-color:#fff;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px;background-position:-1px -1px;border-bottom:6px solid var(--royal);position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;background:#fff;padding-right:6px}
+.logo b{font-family:"Smooch Sans",sans-serif;font-weight:900;font-size:32px;line-height:.9;color:var(--navy);display:block}
+.logo small{font-size:12.5px;color:var(--muted);display:block}
+.top .tel{display:none;font-weight:700;text-decoration:none;color:var(--royal);background:#fff;padding:6px 4px}
+.hero-grid{display:grid;gap:24px;padding:8px 0 36px}
+h1{font-size:clamp(48px,13.4vw,104px);line-height:.88;color:var(--navy)}
+h1 .br:first-child{max-width:11ch}
+h1 .br{display:block}
+h1 .sm{font-size:.62em;line-height:.98;margin-top:.22em;color:var(--navy2);font-weight:700;max-width:19ch}
+.lede{margin-top:14px;font-size:17px;color:var(--muted);max-width:30em;background:rgba(255,255,255,.88)}
+.vitals{margin-top:14px;display:inline-flex;align-items:center;gap:12px;background:var(--navy);color:#fff;padding:9px 14px 9px 10px;border-radius:4px}
+.vitals .score{font-family:"Smooch Sans",sans-serif;font-weight:900;font-size:36px;line-height:1;color:var(--amber)}
+.vitals .stars{display:flex;gap:1px}
+.vitals small{display:block;font-size:14px;color:#c9d6f5;line-height:1.2}
+.cta{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--royal);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 22px;border-radius:4px;border:2px solid var(--navy);box-shadow:0 4px 0 var(--navy)}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--navy)}
+.link{font-weight:700;color:var(--royal);text-decoration:none;border-bottom:2px solid var(--royal);background:#fff}
+.chart{display:none}
+
+/* who we work with ticker */
+.who{background:var(--navy);color:#e3eafc;padding:16px 0}
+.who p{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:16px}
+.who b{color:#fff}
+
+section{padding:64px 0}
+h2{font-size:clamp(44px,12vw,80px);line-height:.9;color:var(--navy);max-width:14ch}
+.sub{margin-top:14px;color:var(--muted);max-width:36em}
+
+/* symptom chart */
+.sx{margin-top:34px;border-top:3px solid var(--navy)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:20px 0;border-bottom:1px solid var(--grid)}
+.row .n{font-size:14px;color:var(--royal);padding-top:6px}
+.row h3{font-size:34px;line-height:.95;color:var(--navy);font-weight:800}
+.row .fix{grid-column:2;display:flex;gap:10px;align-items:flex-start;color:var(--ink)}
+.row .fix svg{flex:none;margin-top:4px}
+.row .fix span b{color:var(--royal)}
+.disclaim{margin-top:22px;font-size:15px;color:var(--muted);max-width:40em}
+
+/* kyle */
+.kyle{background:var(--sky);position:relative;overflow:hidden}
+.kyle-grid{display:grid;gap:30px}
+.kyle .big{font-family:"Smooch Sans",sans-serif;font-weight:800;font-size:clamp(38px,10vw,64px);line-height:.92;color:var(--navy)}
+.kyle p.body{max-width:32em;color:var(--ink)}
+.steps{list-style:none;margin-top:6px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:12px 0 12px 46px;border-bottom:1px dashed #b9cbef}
+.steps li:before{content:counter(s);position:absolute;left:0;top:10px;width:32px;height:32px;border:2px solid var(--royal);border-radius:50%;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-size:14px;color:var(--royal);background:#fff}
+
+/* reviews as case notes */
+.reviews{background:var(--navy);color:#fff}
+.reviews h2{color:#fff}
+.reviews .sub{color:#c1cff0}
+.cases{margin-top:34px;display:grid;gap:0}
+.case{padding:26px 0;border-top:1px solid #2d4a8a;display:grid;gap:12px}
+.case .tag{font-size:13.5px;color:var(--amber)}
+.case p{font-size:19px;line-height:1.55;color:#f1f5ff}
+.case cite{font-style:normal;font-weight:600;color:#c9d6f5;font-size:15.5px}
+.case.lead p{font-family:"Smooch Sans",sans-serif;font-weight:700;font-size:clamp(34px,8.6vw,54px);line-height:1;color:#fff}
+
+/* area */
+.area-grid{display:grid;gap:28px;align-items:center}
+.addr{margin-top:20px;padding-left:16px;border-left:4px solid var(--royal)}
+.addr b{display:block}
+.map{width:100%;max-width:460px;height:auto}
+
+/* estimate */
+.est{background-color:var(--sky);background-image:linear-gradient(#d7e3fa 1px,transparent 1px),linear-gradient(90deg,#d7e3fa 1px,transparent 1px);background-size:26px 26px;border-top:6px solid var(--royal)}
+.est-grid{display:grid;gap:28px}
+form{display:grid;gap:15px;background:#fff;border:2px solid var(--navy);border-radius:6px;padding:0 0 22px;box-shadow:8px 8px 0 var(--navy)}
+.fhead{background:var(--navy);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.fhead b{font-family:"Smooch Sans",sans-serif;font-weight:800;font-size:26px;line-height:1}
+form label,form .fld{margin:0 18px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,textarea,select{font:inherit;font-size:17px;padding:12px 13px;border-radius:4px;border:2px solid #c2d1ee;background:#fff;color:var(--ink);width:100%}
+input:focus,textarea:focus,select:focus{outline:3px solid var(--amber);outline-offset:0;border-color:var(--royal)}
+textarea{min-height:100px;resize:vertical}
+button{margin:4px 18px 0;font:inherit;font-weight:700;font-size:19px;padding:15px;border:2px solid var(--navy);border-radius:4px;background:var(--royal);color:#fff;cursor:pointer;box-shadow:0 4px 0 var(--navy)}
+.small{margin:0 18px;font-size:14px;color:var(--muted)}
+
+footer{background:var(--navy);color:#c1cff0;font-size:14px;padding:26px 0 104px}
+footer a{color:#fff}
+footer p+p{margin-top:8px}
+
+.cbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--navy);padding:10px 14px;display:flex;gap:10px;align-items:center;border-top:3px solid var(--amber)}
+.cbar span{flex:1;font-size:14px;line-height:1.25;color:#c9d6f5}
+.cbar span b{color:#fff}
+.cbar a{background:var(--amber);color:var(--navy);text-decoration:none;font-weight:700;font-size:17px;padding:12px 18px;border-radius:4px;white-space:nowrap}
+
+@media(min-width:860px){
+  footer{padding-bottom:30px}.cbar{display:none}
+  .top .tel{display:inline}
+  .hero-grid{grid-template-columns:1.2fr .8fr;align-items:center;padding:30px 0 60px;gap:50px}
+  .chart{display:block;width:100%;max-width:400px;height:auto;justify-self:end}
+  .row{grid-template-columns:70px 1.05fr 1.2fr;gap:24px;align-items:baseline;padding:24px 0}
+  .row .fix{grid-column:auto}
+  .row h3{font-size:42px}
+  .kyle-grid{grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .cases{grid-template-columns:1.3fr 1fr;column-gap:60px}
+  .case.lead{grid-row:span 2;border-top:1px solid #2d4a8a}
+  .area-grid{grid-template-columns:1fr 1fr;gap:60px}
+  .est-grid{grid-template-columns:1fr 1fr;align-items:start;gap:60px}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Garage Door Dr., LLC.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="#">
+        <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="4" fill="#1f4fd6"/><path d="M9 14h22v18H9z" fill="#fff"/><path d="M9 20h22M9 26h22" stroke="#1f4fd6" stroke-width="2"/><circle cx="27" cy="13" r="6.5" fill="none" stroke="#ffc83d" stroke-width="3"/><path d="M31.5 17.5l4 4" stroke="#ffc83d" stroke-width="3.4" stroke-linecap="round"/></svg>
+        <span><b>Garage Door Dr.</b><small>Panama City Beach, FL</small></span>
+      </a>
+      <a class="tel" href="tel:+18502421555">(850) 242-1555</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1><span class="br">Loud? Stuck? Won't close?</span> <span class="br sm">Panama City Beach's Garage Door Dr. finds out why.</span></h1>
+        <div class="vitals">
+          <span class="score">4.9</span>
+          <span>
+            <span class="stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#ffc83d"/></svg><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#ffc83d"/></svg><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#ffc83d"/></svg><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#ffc83d"/></svg><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#ffc83d"/></svg></span>
+            <small>67 Google reviews</small>
+          </span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="tel:+18502421555">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (850) 242-1555</a>
+          <a class="link" href="#estimate">Free online quote</a>
+        </div>
+        <p class="lede">Garage Door Dr. handles garage door service, sales and repairs from Panama City Beach, for Bay, South Walton and surrounding areas.</p>
+      </div>
+      <svg class="chart" viewBox="0 0 400 440" role="img" aria-label="A garage door drawn on a diagnostic chart">
+        <rect x="20" y="30" width="360" height="400" rx="8" fill="#fff" stroke="#0a1d46" stroke-width="4"/>
+        <rect x="140" y="14" width="120" height="34" rx="6" fill="#0a1d46"/>
+        <rect x="170" y="24" width="60" height="12" rx="3" fill="#ffc83d"/>
+        <rect x="70" y="90" width="260" height="190" fill="#e9f0fd" stroke="#0a1d46" stroke-width="4"/>
+        <g stroke="#1f4fd6" stroke-width="3"><path d="M70 128h260M70 166h260M70 204h260M70 242h260"/></g>
+        <g fill="#0a1d46"><circle cx="70" cy="109" r="5"/><circle cx="70" cy="147" r="5"/><circle cx="70" cy="185" r="5"/><circle cx="70" cy="223" r="5"/><circle cx="330" cy="109" r="5"/><circle cx="330" cy="147" r="5"/><circle cx="330" cy="185" r="5"/><circle cx="330" cy="223" r="5"/></g>
+        <g stroke="#4c5b78" stroke-width="2"><path d="M50 90v190M44 90h12M44 280h12M44 128h8M44 166h8M44 204h8M44 242h8"/></g>
+        <circle cx="290" cy="150" r="46" fill="none" stroke="#ffc83d" stroke-width="8"/>
+        <path d="M322 184l34 36" stroke="#ffc83d" stroke-width="12" stroke-linecap="round"/>
+        <g stroke="#c2d1ee" stroke-width="6" stroke-linecap="round"><path d="M70 320h200M70 350h260M70 380h150"/></g>
+        <path d="M290 318l10 10 20-22" fill="none" stroke="#1f4fd6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="who">
+  <div class="wrap"><p><span><b>Service, sales and repairs</b></span><span>for homeowners, contractors and builders</span></p></div>
+</div>
+
+<section id="symptoms">
+  <div class="wrap">
+    <h2>Symptom chart</h2>
+    <p class="sub">Find what your door is doing, then see where the fix can start. Every repair listed here is a service Garage Door Dr. offers.</p>
+    <div class="sx">
+      <div class="row"><span class="n mono">01</span><h3>It's loud every time it moves</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>Rollers and a tune-up.</b> Or upgrade to quieter rollers or an ultra-quiet DC belt-driven motor, even if the door still works fine.</span></p></div>
+      <div class="row"><span class="n mono">02</span><h3>It won't open or close</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>Springs and openers.</b> Broken spring repair and opener repair.</span></p></div>
+      <div class="row"><span class="n mono">03</span><h3>The remote or keypad quit</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>Program remotes and keyless entry.</b> Or a new opener, if that's the better option.</span></p></div>
+      <div class="row"><span class="n mono">04</span><h3>The tracks look bent or worn</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>Damaged, worn track repair.</b></span></p></div>
+      <div class="row"><span class="n mono">05</span><h3>Gaps along the bottom seal</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>Weather seal.</b></span></p></div>
+      <div class="row"><span class="n mono">06</span><h3>Nothing's wrong, yet</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>Tune-ups and preventative maintenance.</b></span></p></div>
+      <div class="row"><span class="n mono">07</span><h3>It's time for a new door</h3>
+        <p class="fix"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><b>New garage doors and sales.</b></span></p></div>
+    </div>
+    <p class="disclaim">This chart is a starting point, not a diagnosis. The real answer comes from someone looking at your door in person.</p>
+  </div>
+</section>
+
+<section class="kyle">
+  <div class="wrap kyle-grid">
+    <div>
+      <p class="big">The name reviewers keep writing: Kyle.</p>
+    </div>
+    <div>
+      <p class="body">Kyle is the technician named in many of their Google reviews, and the reviews describe visits like this:</p>
+      <ol class="steps">
+        <li>He looks at everything thoroughly.</li>
+        <li>He explains what the problem is and why it could have happened.</li>
+        <li>He lays out the options, then fixes it efficiently.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <h2>Case notes from Google reviews</h2>
+    <p class="sub">4.9 stars across 67 Google reviews. Three of them, word for word.</p>
+    <div class="cases">
+      <figure class="case lead">
+        <span class="tag mono">Google review</span>
+        <blockquote><p>“Kyle did an excellent job with communication and execution.”</p></blockquote>
+        <cite>Google review summary</cite>
+      </figure>
+      <figure class="case">
+        <span class="tag mono">Google review</span>
+        <blockquote><p>“What a great job! Kyle showed up promptly; looked at everything thoroughly and then provided me 2 different options.He educated me on what the problem was and why it could have happened.”</p></blockquote>
+        <cite>K O., Local Guide</cite>
+      </figure>
+      <figure class="case">
+        <span class="tag mono">Google review</span>
+        <blockquote><p>“Excellent service. Technician (Kyle) explained everything needed to repair my garage door and proceeded to fix it efficiently. I was very impressed!  Also, company was very quick to arrive to complete my job.”</p></blockquote>
+        <cite>Bob P.</cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap area-grid">
+    <div>
+      <h2>Bay County and South Walton</h2>
+      <p class="sub">Based in Panama City Beach and serving Bay, South Walton and surrounding areas. Call to confirm your address is covered.</p>
+      <p class="addr"><b>Garage Door Dr., LLC</b>17618 Ashley Dr Unit C-103<br>Panama City Beach, FL 32413<br><a href="tel:+18502421555">(850) 242-1555</a></p>
+    </div>
+    <svg class="map" viewBox="0 0 460 220" aria-hidden="true">
+      <path d="M0 150c60-8 120-24 180-20s120 26 180 20 80-14 100-18v88H0z" fill="#e9f0fd"/>
+      <path d="M0 150c60-8 120-24 180-20s120 26 180 20 80-14 100-18" fill="none" stroke="#1f4fd6" stroke-width="4"/>
+      <path d="M40 180c30-8 60-8 90 0M180 190c30-8 60-8 90 0M320 178c30-8 60-8 90 0" fill="none" stroke="#1f4fd6" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+      <g fill="#0a1d46"><circle cx="150" cy="118" r="9"/><circle cx="330" cy="118" r="9"/></g>
+      <path d="M150 118h180" fill="none" stroke="#0a1d46" stroke-width="3" stroke-dasharray="6 8"/>
+      <text x="150" y="96" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="18" font-weight="600" fill="#0a1d46">South Walton</text>
+      <text x="330" y="96" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="18" font-weight="600" fill="#0a1d46">Bay</text>
+    </svg>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Free online quote</h2>
+      <p class="sub">Pick the symptom, add a few details, and this form opens an email on your device to garagedoordoctorflorida@yahoo.com with everything filled in. It only prepares the email and sends nothing itself; nothing goes out until you press send.</p>
+      <div class="cta"><a class="btn" href="tel:+18502421555">Call (850) 242-1555</a></div>
+    </div>
+    <form id="q">
+      <div class="fhead"><b>Intake</b><span class="mono">Garage Door Dr.</span></div>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Main symptom
+        <select name="sym">
+          <option>It's loud every time it moves</option>
+          <option>It won't open or close</option>
+          <option>The remote or keypad quit</option>
+          <option>The tracks look bent or worn</option>
+          <option>Gaps along the bottom seal</option>
+          <option>Tune-up or maintenance</option>
+          <option>Looking at a new door</option>
+          <option>Something else</option>
+        </select></label>
+      <label>Anything else we should know?<textarea name="need" placeholder="e.g. the opener hums but the door doesn't move"></textarea></label>
+      <button type="submit">Open email with my request</button>
+      <p class="small">Preview form: it prepares an email, it doesn't submit anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Garage Door Dr., LLC · 17618 Ashley Dr Unit C-103, Panama City Beach, FL 32413 · <a href="tel:+18502421555">(850) 242-1555</a> · <a href="mailto:garagedoordoctorflorida@yahoo.com">garagedoordoctorflorida@yahoo.com</a></p>
+    <p>Preview by Ridgeliner Sites. Not yet the official site of Garage Door Dr., LLC.</p>
+  </div>
+</footer>
+
+<div class="cbar"><span><b>Garage Door Dr.</b><br>4.9 · 67 Google reviews</span><a href="tel:+18502421555">Call now</a></div>
+
+<script>
+document.getElementById('q').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nMain symptom: '+f.sym.value+'\n\nDetails:\n'+f.need.value;
+  location.href='mailto:garagedoordoctorflorida@yahoo.com?subject='+encodeURIComponent('Quote request: '+f.sym.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

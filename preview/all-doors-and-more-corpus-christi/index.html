@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>All Doors and More, LLC | Garage Doors in Corpus Christi, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bigshot+One&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--brown:#804015;--brown-dk:#5a2c0e;--espresso:#2e180b;--cream:#f8f4f1;--sand:#efe2d3;--sun:#e0863f;--gulf:#2f6e70;--ink:#2a1a10;--muted:#6e5646}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Karla",system-ui,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,.bs{font-family:"Bigshot One",Georgia,serif;font-weight:400;letter-spacing:.005em}
+.preview{background:var(--espresso);color:#f3e6da;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:#ffc58f;font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* hero: a postcard from the neighborhood */
+.hero{position:relative;overflow:hidden;background:var(--cream)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 8%,#f6dcc2 0,rgba(246,220,194,0) 46%);pointer-events:none}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 10px;border-bottom:2px solid var(--brown)}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark svg{flex:none}
+.mark b{font-family:"Bigshot One",serif;font-weight:400;font-size:21px;line-height:1;color:var(--brown-dk);display:block}
+.mark small{font-size:13.5px;color:var(--muted);display:block;margin-top:3px}
+.top .tel{display:none;font-weight:700;text-decoration:none;color:var(--brown-dk);border-bottom:2px solid var(--sun)}
+.hero-grid{position:relative;display:grid;gap:10px;padding:22px 0 0}
+h1{font-size:clamp(33px,9.4vw,68px);line-height:1.04;color:var(--brown-dk);max-width:15ch}
+.rate{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:17px;color:var(--ink)}
+.rate .stars{display:flex;gap:2px;flex:none}
+.rate b{font-size:19px}
+.cta{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--brown);color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:15px 22px;border-radius:6px 22px 6px 22px;box-shadow:4px 4px 0 var(--espresso)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--espresso)}
+.link{font-weight:700;color:var(--brown-dk);text-decoration:none;border-bottom:2px solid var(--sun);padding-bottom:1px}
+.lede{margin-top:18px;font-size:18px;color:var(--muted);max-width:30em}
+.scene{width:100%;max-width:520px;height:auto;display:block;margin:26px auto 0}
+
+/* the "is it doing this" strip */
+.symptoms{background:var(--espresso);color:#f7ebe0;padding:46px 0 50px}
+.symptoms p.intro{font-size:17px;color:#d9c3b1;margin-bottom:14px}
+.said{font-family:"Bigshot One",serif;font-size:clamp(27px,7.2vw,50px);line-height:1.18;color:#fff5ea}
+.said span{white-space:nowrap}
+.said i{font-style:normal;color:var(--sun);padding:0 .18em}
+.symptoms p.after{margin-top:20px;max-width:34em;color:#e6d4c4}
+
+section{padding:62px 0}
+h2{font-size:clamp(31px,8.2vw,54px);line-height:1.06;color:var(--brown-dk);max-width:20ch}
+.sub{margin-top:12px;color:var(--muted);max-width:34em}
+
+/* services as a ledger with dotted leaders */
+.ledger{margin-top:30px;display:grid;gap:34px}
+.ledger h3{font-size:24px;color:var(--brown);line-height:1.1;margin-bottom:8px}
+.ledger ul{list-style:none}
+.ledger li{display:flex;align-items:baseline;gap:8px;padding:9px 0;font-weight:600;font-size:18px}
+.ledger li:after{content:"";flex:1;order:1;border-bottom:2px dotted #c9ab92;transform:translateY(-4px)}
+.ledger li em{order:2;font-style:normal;font-weight:500;font-size:15px;color:var(--muted);white-space:nowrap}
+.note{margin-top:26px;font-size:15px;color:var(--muted);max-width:40em}
+
+/* neighbors band */
+.neighbors{background:var(--sand);position:relative;overflow:hidden}
+.nb{display:grid;gap:26px}
+.nb .big{font-family:"Bigshot One",serif;font-size:clamp(26px,6.6vw,40px);line-height:1.15;color:var(--brown-dk)}
+.nb p{max-width:32em}
+.nb p+p{margin-top:14px}
+.motto{display:inline-block;margin-top:20px;font-family:"Bigshot One",serif;font-size:22px;color:var(--brown);padding:8px 16px;border:2px solid var(--brown);border-radius:999px;transform:rotate(-2deg)}
+
+/* reviews: a letter, then two notes */
+.reviews h2{max-width:none}
+.letter{margin-top:30px;position:relative;padding-top:34px}
+.letter:before{content:"\201C";position:absolute;top:-30px;left:-6px;font-family:"Bigshot One",serif;font-size:130px;line-height:1;color:var(--sun)}
+.letter blockquote p{font-size:clamp(21px,5.4vw,30px);line-height:1.38;color:var(--ink);max-width:30em}
+.who{margin-top:14px;font-weight:700;color:var(--brown);font-size:16px}
+.who span{font-weight:500;color:var(--muted)}
+.notes{margin-top:40px;display:grid;gap:0;border-top:2px solid var(--brown)}
+.notes figure{padding:24px 0;border-bottom:1px solid #dcc6b2}
+.notes p{font-size:19px}
+
+/* area */
+.area{background:var(--gulf);color:#eaf4f3;position:relative;overflow:hidden}
+.area h2{color:#fff}
+.area .sub{color:#cfe4e2}
+.addr{margin-top:22px;font-size:18px;line-height:1.5}
+.addr b{display:block;color:#fff}
+.area a{color:#fff}
+.waves{position:absolute;right:-40px;bottom:-10px;width:340px;opacity:.22;pointer-events:none}
+
+/* estimate */
+.est{background:var(--brown);color:#fbefe4}
+.est h2{color:#fff}
+.est .sub{color:#f1d9c4}
+.est-grid{display:grid;gap:30px}
+form{display:grid;gap:16px;background:var(--cream);color:var(--ink);padding:24px 20px;border-radius:4px 28px 4px 28px;box-shadow:6px 6px 0 var(--espresso)}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,textarea{font:inherit;font-size:17px;padding:12px 13px;border-radius:8px;border:2px solid #d8c2ae;background:#fff;color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:3px solid var(--sun);outline-offset:0;border-color:var(--brown)}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;display:grid;gap:8px}
+legend{font-weight:700;font-size:16px;margin-bottom:6px}
+.pick{display:flex;gap:10px;flex-wrap:wrap}
+.pick label{display:flex;align-items:center;gap:8px;font-weight:600;padding:9px 14px;border:2px solid #d8c2ae;border-radius:999px;background:#fff;cursor:pointer}
+.pick input{width:auto;accent-color:var(--brown)}
+button{font:inherit;font-weight:700;font-size:19px;padding:15px;border:0;border-radius:6px 22px 6px 22px;background:var(--brown);color:#fff;cursor:pointer;box-shadow:4px 4px 0 var(--espresso)}
+.small{font-size:14.5px;color:var(--muted)}
+.est .cta .btn{background:var(--cream);color:var(--brown-dk)}
+
+footer{background:var(--espresso);color:#d9c3b1;font-size:14.5px;padding:28px 0 110px}
+footer a{color:#fff}
+footer p+p{margin-top:8px}
+
+.cbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--cream);border-top:3px solid var(--brown);padding:10px 12px;display:flex;gap:8px;align-items:center;box-shadow:0 -6px 18px rgba(46,24,11,.12)}
+.cbar span{flex:1;font-size:14px;line-height:1.25;color:var(--muted)}
+.cbar span b{color:var(--ink)}
+.cbar a{text-decoration:none;font-weight:700;font-size:16px;padding:12px 15px;border-radius:6px 16px 6px 16px;white-space:nowrap}
+.cbar .c{background:var(--brown);color:#fff}
+.cbar .t{border:2px solid var(--brown);color:var(--brown-dk);padding:10px 13px}
+
+@media(min-width:860px){
+  footer{padding-bottom:30px}.cbar{display:none}
+  .top .tel{display:inline}
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding:56px 0 50px}
+  .scene{margin:0}
+  .ledger{grid-template-columns:1fr 1fr;gap:60px}
+  .nb{grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .notes{grid-template-columns:1fr 1fr}
+  .notes figure+figure{border-left:1px solid #dcc6b2;padding-left:32px}
+  .notes figure:first-child{padding-right:32px}
+  .est-grid{grid-template-columns:.9fr 1.1fr;align-items:start;gap:60px}
+  .waves{width:520px;opacity:.28}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for All Doors and More, LLC.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="#">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 18 20 6l16 12v18H4z" fill="#804015"/><rect x="10" y="20" width="20" height="16" fill="#f8f4f1"/><path d="M10 24h20M10 28h20M10 32h20" stroke="#804015" stroke-width="1.6"/></svg>
+        <span><b>All Doors and More</b><small>Corpus Christi, TX</small></span>
+      </a>
+      <a class="tel" href="tel:+13612492895">(361) 249-2895</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Fixing Corpus Christi garage doors like a neighbor would, since 2008.</h1>
+        <div class="rate">
+          <span class="stars" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#e0863f"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#e0863f"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#e0863f"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#e0863f"/></svg><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.2 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#e0863f"/></svg>
+          </span>
+          <span><b>4.9</b> from 201 Google reviews</span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="tel:+13612492895">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (361) 249-2895</a>
+          <a class="link" href="sms:+13612492895">or text for faster service</a>
+        </div>
+        <p class="lede">A locally owned garage door contractor built on honest work, dependable service, and satisfaction above everything else.</p>
+      </div>
+      <svg class="scene" viewBox="0 0 520 330" role="img" aria-label="A garage door under a setting sun by the water">
+        <circle cx="390" cy="120" r="78" fill="#e0863f" opacity=".9"/>
+        <circle cx="390" cy="120" r="104" fill="none" stroke="#e0863f" stroke-width="2" opacity=".35"/>
+        <path d="M0 214h520" stroke="#2f6e70" stroke-width="3"/>
+        <path d="M250 236c22-10 44-10 66 0s44 10 66 0 44-10 66 0 44 10 72 0" fill="none" stroke="#2f6e70" stroke-width="3" stroke-linecap="round"/>
+        <path d="M290 262c22-10 44-10 66 0s44 10 66 0 44-10 66 0" fill="none" stroke="#2f6e70" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+        <path d="M330 288c22-10 44-10 66 0s44 10 66 0" fill="none" stroke="#2f6e70" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+        <path d="M20 150 150 70l130 80v164H20z" fill="#804015"/>
+        <path d="M20 150 150 70l130 80" fill="none" stroke="#2e180b" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="58" y="172" width="184" height="142" fill="#f8f4f1"/>
+        <g stroke="#804015" stroke-width="3"><path d="M58 200h184M58 228h184M58 256h184M58 284h184"/></g>
+        <g fill="#efe2d3"><rect x="74" y="180" width="30" height="13" rx="2"/><rect x="117" y="180" width="30" height="13" rx="2"/><rect x="160" y="180" width="30" height="13" rx="2"/><rect x="203" y="180" width="30" height="13" rx="2"/></g>
+        <rect x="136" y="300" width="28" height="5" rx="2" fill="#2e180b"/>
+        <path d="M0 314h520" stroke="#2e180b" stroke-width="4"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="symptoms">
+  <div class="wrap">
+    <p class="intro">Is your garage door starting to</p>
+    <p class="said"><span>hesitate</span><i>/</i> <span>grind</span><i>/</i> <span>struggle to open or close</span><i>/</i> <span>move unevenly</span><i>/</i> <span>reverse unexpectedly</span><i>/</i> <span>or not close completely?</span></p>
+    <p class="after">Those are the exact problems All Doors and More lists for garage door repair. A garage door is one of the most important parts of your home's safety, so call or text and get it looked at.</p>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>The work Corpus Christi neighbors call them for</h2>
+    <p class="sub">Garage door repair first, plus the jobs customers bring up in their Google reviews.</p>
+    <div class="ledger">
+      <div>
+        <h3>Repairs</h3>
+        <ul>
+          <li>Garage door repair</li>
+          <li>Quick repairs</li>
+          <li>Springs replaced</li>
+          <li>Bottom plate fixed</li>
+          <li>Weather stripping replaced</li>
+          <li>Garage entry door fixes</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Comfort and quiet</h3>
+        <ul>
+          <li>Garage door sealing</li>
+          <li>Garage insulation</li>
+          <li>A quieter garage door</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Not sure which one you need? Describe what the door is doing in the quote form below, or just call or text.</p>
+  </div>
+</section>
+
+<section class="neighbors">
+  <div class="wrap nb">
+    <div>
+      <p class="big">Locally owned, women-owned, and the kind of company people ask for by name.</p>
+      <span class="motto">Satisfaction Guaranteed</span>
+    </div>
+    <div>
+      <p>Reviews name David (Dave Summa) and Michelle. Customers write about replies that come quickly, even on a Sunday, and about David and his staff being outstanding each time.</p>
+      <p>All Doors and More has been working on garage doors in the Corpus Christi area since starting in 2008, and says it plainly: they take pride in serving the community like a neighbor.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <h2>What 201 Google reviews sound like</h2>
+    <figure class="letter">
+      <blockquote><p>I highly recommend David and his crew. He’s worked on my garage door replacing springs and also fixing the bottom plate and replacing the weather stripping. Each time David and his staff have been outstanding.</p></blockquote>
+      <figcaption class="who">Orlando N. <span>· Google review</span></figcaption>
+    </figure>
+    <div class="notes">
+      <figure>
+        <blockquote><p>“Absolutely a company that cares about their customers. I reached out on a Sunday and got a reply an hour or so later from Dave Summa.”</p></blockquote>
+        <figcaption class="who">Candy H. <span>· Google review</span></figcaption>
+      </figure>
+      <figure>
+        <blockquote><p>“Great price, fast service, a first-class quality job and stellar staff.”</p></blockquote>
+        <figcaption class="who">Google review</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <svg class="waves" viewBox="0 0 400 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M0 40c33-16 66-16 100 0s66 16 100 0 66-16 100 0 66 16 100 0"/><path d="M0 90c33-16 66-16 100 0s66 16 100 0 66-16 100 0 66 16 100 0"/><path d="M0 140c33-16 66-16 100 0s66 16 100 0 66-16 100 0 66 16 100 0"/><path d="M0 190c33-16 66-16 100 0s66 16 100 0 66-16 100 0 66 16 100 0"/></g></svg>
+  <div class="wrap">
+    <h2>Serving the Corpus Christi area</h2>
+    <p class="sub">A local Coastal Bend business. Call or text to check they cover your street.</p>
+    <p class="addr"><b>All Doors and More, LLC</b>7522 Bichon Dr #110<br>Corpus Christi, TX 78414<br><a href="tel:+13612492895">(361) 249-2895</a></p>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Get a quote</h2>
+      <p class="sub">Fill this in and it opens an email on your device to alldoorsandmore41@gmail.com with your details ready to go. This form prepares the email and sends nothing itself; nothing goes out until you press send.</p>
+      <div class="cta"><a class="btn" href="tel:+13612492895">Call (361) 249-2895</a></div>
+    </div>
+    <form id="q">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <fieldset>
+        <legend>Best way to reach you</legend>
+        <div class="pick">
+          <label><input type="radio" name="via" value="Call" checked> Call</label>
+          <label><input type="radio" name="via" value="Text"> Text</label>
+        </div>
+      </fieldset>
+      <label>What is the door doing?<textarea name="need" placeholder="e.g. it grinds and stops halfway down" required></textarea></label>
+      <button type="submit">Open email with my request</button>
+      <p class="small">Preview form: it prepares an email, it doesn't submit anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>All Doors and More, LLC · 7522 Bichon Dr #110, Corpus Christi, TX 78414 · <a href="tel:+13612492895">(361) 249-2895</a> · <a href="mailto:alldoorsandmore41@gmail.com">alldoorsandmore41@gmail.com</a></p>
+    <p>Preview by Ridgeliner Sites. Not yet the official site of All Doors and More, LLC.</p>
+  </div>
+</footer>
+
+<div class="cbar"><span><b>All Doors and More</b><br>4.9 · 201 Google reviews</span><a class="t" href="sms:+13612492895">Text</a><a class="c" href="tel:+13612492895">Call now</a></div>
+
+<script>
+document.getElementById('q').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\nBest way to reach me: '+f.via.value+'\n\nWhat the door is doing:\n'+f.need.value;
+  location.href='mailto:alldoorsandmore41@gmail.com?subject='+encodeURIComponent('Quote request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

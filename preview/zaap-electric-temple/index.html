@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zaap Electric | Electrician in Temple, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bayon&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#15120f;--coal-2:#231e1a;--coal-3:#3a332d;--orange:#f7921e;--orange-dk:#c96a05;--bone:#f4eee5;--ink:#15120f;--muted:#5e554c;--dim:#b9ada0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--bone);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,.bay{font-family:Bayon,Impact,sans-serif;font-weight:400;letter-spacing:.01em}
+.preview{background:#000;color:#e9e2d8;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:var(--orange);font-weight:700}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* hero: dark with angled orange slab */
+.hero{background:var(--coal);color:var(--bone);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:0;bottom:0;width:100%;height:96px;background:var(--orange);clip-path:polygon(0 100%,100% 18%,100% 100%)}
+.gear{position:absolute;right:-90px;top:40px;width:300px;height:300px;opacity:.16;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:Bayon,sans-serif;font-weight:400;font-size:30px;line-height:1;letter-spacing:.02em}
+.top .tel{display:none;text-decoration:none;font-weight:700;color:var(--orange)}
+.hero-in{position:relative;z-index:1;padding:2px 0 110px}
+.where{font-weight:600;color:var(--orange);font-size:16px;line-height:1.35}
+.mrate{display:block;color:var(--bone);font-weight:500;font-size:15px;margin-top:2px}
+.mrate span{color:var(--orange);letter-spacing:1px}
+.rate{display:none!important}
+h1{font-size:clamp(50px,14.4vw,150px);line-height:.88;margin-top:6px}
+h1 span{display:block}
+h1 .o{color:var(--orange)}
+.lede{margin-top:12px;font-size:17px;color:#ddd3c6;max-width:32em}
+.act{margin-top:16px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.call{display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:var(--coal);text-decoration:none;font-weight:700;font-size:20px;padding:15px 22px;clip-path:polygon(0 0,100% 0,94% 100%,0 100%);padding-right:34px}
+.rate{display:flex;align-items:center;gap:12px;line-height:1.25}
+.rate .n{font-family:Bayon,sans-serif;font-size:50px;line-height:1;color:var(--bone)}
+.rate .st{color:var(--orange);letter-spacing:2px}
+.rate small{display:block;font-size:15px;color:#ddd3c6}
+
+section{padding:64px 0}
+h2{font-size:clamp(44px,12vw,88px);line-height:.92}
+.sub{margin-top:12px;font-size:18px;color:var(--muted);max-width:34em}
+
+/* promise strip */
+.promise{background:var(--orange);color:var(--coal);padding:8px 0 50px}
+.promise-grid{display:grid;gap:26px}
+.promise h3{font-size:34px;line-height:1}
+.promise p{font-size:17px;margin-top:6px;color:#2a1a08}
+
+/* panel services */
+.svc-grid{display:grid;gap:34px;align-items:start}
+.panel{background:var(--coal);color:var(--bone);padding:18px;border-radius:6px;box-shadow:inset 0 0 0 3px var(--coal-3),10px 10px 0 var(--orange)}
+.panel .lbl{display:flex;justify-content:space-between;font-size:14px;color:var(--dim);padding:2px 4px 12px}
+.panel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.panel li{display:flex;align-items:center;gap:10px;background:var(--coal-2);border:1px solid var(--coal-3);padding:10px 10px;font-weight:600;font-size:16px;line-height:1.2}
+.tog{flex:none;width:14px;height:26px;background:#0b0907;border-radius:2px;position:relative}
+.tog:after{content:"";position:absolute;left:2px;right:2px;top:2px;height:11px;background:var(--orange);border-radius:1px}
+.panel li.more{color:var(--orange)}
+.both{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--coal)}
+.both div{padding:14px 0}
+.both div+div{padding-left:16px;border-left:3px solid var(--coal)}
+.both h3{font-size:30px;line-height:1}
+.both p{font-size:15px;color:var(--muted)}
+.seen{margin-top:26px}
+.seen h3{font-size:28px;line-height:1}
+.seen ul{list-style:none;margin-top:8px}
+.seen li{padding:8px 0 8px 26px;border-bottom:1px solid #ddd2c2;position:relative}
+.seen li:before{content:"";position:absolute;left:0;top:.62em;width:12px;height:16px;background:var(--orange);clip-path:polygon(60% 0,0 60%,45% 60%,35% 100%,100% 38%,55% 38%)}
+
+/* reviews: angled dark band */
+.rev{background:var(--coal);color:var(--bone);position:relative;padding-top:90px;clip-path:polygon(0 40px,100% 0,100% 100%,0 100%)}
+.rev-head h2{max-width:11ch}
+.rev-head{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:flex-end;justify-content:space-between}
+.big5{display:flex;align-items:baseline;gap:12px}
+.big5 .n{font-family:Bayon,sans-serif;font-size:96px;line-height:.8;color:var(--orange)}
+.big5 p{font-size:16px;color:#ddd3c6;line-height:1.3}
+.big5 b{display:block;color:var(--bone);font-size:18px}
+.qs{margin-top:40px;display:grid;gap:30px}
+.qs figure{position:relative;padding-top:26px}
+.qs figure:before{content:"\201C";position:absolute;top:-22px;left:-4px;font-family:Bayon,sans-serif;font-size:90px;line-height:1;color:var(--orange)}
+.qs blockquote{font-size:19px;line-height:1.55}
+.qs figure.hl blockquote{font-family:Bayon,sans-serif;font-size:34px;line-height:1.05;color:var(--orange)}
+.qs figcaption{margin-top:10px;font-size:15px;color:var(--dim)}
+.qs figcaption b{color:var(--bone)}
+
+/* area */
+.area-grid{display:grid;gap:26px;align-items:center}
+.pin{width:100%;max-width:440px;height:auto}
+.area p{margin-top:14px;font-size:18px;color:var(--muted)}
+.area p b{color:var(--ink)}
+
+/* estimate split */
+.est{background:var(--coal-2);color:var(--bone)}
+.est .sub{color:#d6ccbf}
+.est-grid{display:grid;gap:30px}
+.est h2 .o{color:var(--orange)}
+form{display:grid;gap:15px;background:var(--bone);color:var(--ink);padding:24px 20px;border-top:8px solid var(--orange)}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,textarea{font:inherit;font-size:17px;padding:12px 13px;border:2px solid #cdbfae;border-radius:2px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid var(--orange);outline-offset:0}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:19px;padding:15px;border:0;background:var(--coal);color:var(--orange);cursor:pointer}
+.small{font-size:14px;color:var(--muted)}
+
+footer{background:#000;color:#b9ada0;font-size:14px;padding:26px 0 104px}
+footer a{color:var(--bone)}
+footer p+p{margin-top:6px}
+
+.cbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--coal);border-top:4px solid var(--orange);padding:10px 14px;display:flex;gap:10px;align-items:center}
+.cbar span{flex:1;font-size:14px;line-height:1.25;color:var(--dim)}
+.cbar span b{color:var(--bone)}
+.cbar a{background:var(--orange);color:var(--coal);text-decoration:none;font-weight:700;font-size:17px;padding:12px 18px;white-space:nowrap}
+
+@media(min-width:840px){
+  .top .tel{display:inline}
+  .rate{display:flex!important}.mrate{display:none}
+  .gear{right:6%;top:60px;width:440px;height:440px;opacity:.2}
+  .hero-in{padding:40px 0 150px}
+  .hero:after{height:150px}
+  .lede{font-size:20px}
+  .promise-grid{grid-template-columns:repeat(3,1fr);gap:40px}
+  .svc-grid{grid-template-columns:1fr 1fr;gap:70px}
+  .panel ul{gap:10px}
+  .rev{padding-top:120px;clip-path:polygon(0 80px,100% 0,100% 100%,0 100%)}
+  .qs{grid-template-columns:1fr 1.3fr 1.3fr;gap:44px}
+  .area-grid{grid-template-columns:1fr 1fr;gap:60px}
+  .est-grid{grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+  footer{padding-bottom:30px}.cbar{display:none}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for Zaap Electric.</div>
+
+<header class="hero">
+  <svg class="gear" viewBox="0 0 200 200" aria-hidden="true">
+    <g fill="#f7921e">
+      <path d="M100 20a80 80 0 1 0 0.1 0zM100 52a48 48 0 1 1-0.1 0z" fill-rule="evenodd"/>
+      <g id="t"><rect x="88" y="2" width="24" height="26" rx="2"/></g>
+      <use href="#t" transform="rotate(45 100 100)"/><use href="#t" transform="rotate(90 100 100)"/><use href="#t" transform="rotate(135 100 100)"/>
+      <use href="#t" transform="rotate(180 100 100)"/><use href="#t" transform="rotate(225 100 100)"/><use href="#t" transform="rotate(270 100 100)"/><use href="#t" transform="rotate(315 100 100)"/>
+      <path d="M108 60 80 108h18l-8 34 32-50h-19l9-32z"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#f7921e" stroke-width="4" stroke-dasharray="6 3.4"/><path d="M23 7 12 22h7l-3 11 12-16h-7l3-10z" fill="#f7921e"/></svg>
+        <b>Zaap Electric</b>
+      </a>
+      <a class="tel" href="tel:+12547272199">(254) 727-2199</a>
+    </div>
+    <div class="hero-in">
+      <p class="where">Temple, Texas electricians <span class="mrate"><span aria-hidden="true">★★★★★</span> 5.0 from 55 Google reviews</span></p>
+      <h1><span>Upfront prices.</span><span>Shows up as promised.</span></h1>
+      <p class="lede">Switches, outlets, breakers, main panels, ceiling fans and lighting for homes and businesses in Temple and the surrounding area.</p>
+      <div class="act">
+        <a class="call" href="tel:+12547272199"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (254) 727-2199</a>
+        <div class="rate"><span class="n">5.0</span><span><span class="st" aria-hidden="true">★★★★★</span><small>55 Google reviews</small></span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="promise">
+  <div class="wrap promise-grid">
+    <div><h3>Price first</h3><p>Reviewers say their prices are quoted upfront and very affordable, so you know the number going in.</p></div>
+    <div><h3>On time</h3><p>Reviewers say he shows up as promised, and customers mention Gustavo by name for being prompt and polite.</p></div>
+    <div><h3>Home or business</h3><p>A Texas-based company doing residential and commercial electrical work.</p></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap svc-grid">
+    <div>
+      <h2>What they install</h2>
+      <p class="sub">Straight from Zaap's own list, for houses and for commercial spaces.</p>
+      <div class="both">
+        <div><h3>Residential</h3><p>Homes in Temple and nearby</p></div>
+        <div><h3>Commercial</h3><p>Commercial electrical services</p></div>
+      </div>
+      <div class="seen">
+        <h3>Jobs in their Google reviews</h3>
+        <ul>
+          <li>Ceiling fan removal</li>
+          <li>A panel issue</li>
+          <li>A wired doorbell install</li>
+          <li>A quote for a Tesla wall charger</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel" aria-label="Services">
+      <div class="lbl"><span>Zaap Electric</span><span>Temple, TX</span></div>
+      <ul>
+        <li><span class="tog"></span>Switches</li>
+        <li><span class="tog"></span>Plugs and outlets</li>
+        <li><span class="tog"></span>Breakers</li>
+        <li><span class="tog"></span>Main panels</li>
+        <li><span class="tog"></span>Ceiling fans</li>
+        <li><span class="tog"></span>LED lights</li>
+        <li><span class="tog"></span>Can lights</li>
+        <li class="more"><span class="tog"></span>And more</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="wrap">
+    <div class="rev-head">
+      <h2>What Temple says after the job</h2>
+      <div class="big5"><span class="n">5.0</span><p><b>55 Google reviews</b>Fast, affordable, friendly</p></div>
+    </div>
+    <div class="qs">
+      <figure class="hl"><blockquote>"He shows up as promised and I am pleased with his work and fair prices."</blockquote><figcaption><b>Google review summary</b></figcaption></figure>
+      <figure><blockquote>"I highly recommend Zaap Electric. Our usual electrician was unavailable so, based on Google reviews we gave Zaap a try. We couldn't be happier. Gustavo was very prompt, polite and informative."</blockquote><figcaption><b>Anita G.</b> · Google review</figcaption></figure>
+      <figure><blockquote>"Fantastic experience with Zaap Electrical! They were fast, affordable, and communicated great throughout the whole process. Very friendly and professional, and they made everything easy. I’d definitely recommend them to anyone needing electrical work!"</blockquote><figcaption><b>Alan S.</b> · Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap area-grid">
+    <svg class="pin" viewBox="0 0 440 200" aria-hidden="true">
+      <g stroke="#15120f" stroke-width="2" opacity=".18">
+        <line x1="0" y1="50" x2="440" y2="50"/><line x1="0" y1="100" x2="440" y2="100"/><line x1="0" y1="150" x2="440" y2="150"/>
+        <line x1="110" y1="0" x2="110" y2="200"/><line x1="220" y1="0" x2="220" y2="200"/><line x1="330" y1="0" x2="330" y2="200"/>
+      </g>
+      <circle cx="220" cy="100" r="80" fill="none" stroke="#f7921e" stroke-width="3" stroke-dasharray="10 8"/>
+      <circle cx="220" cy="100" r="40" fill="#f7921e" opacity=".25"/>
+      <path d="M226 64 204 104h14l-6 30 24-42h-15l7-28z" fill="#15120f"/>
+    </svg>
+    <div class="area">
+      <h2>Temple and the surrounding area</h2>
+      <p>Zaap Electric is at <b>1205 S 5th St, Temple, TX 76504</b>. If you're nearby and not sure they cover your street, call and ask.</p>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Get your price upfront</h2>
+      <p class="sub">Tell Zaap what you need. This form opens an email on your device to zaapelectrictx@gmail.com with your details filled in. The page sends nothing itself; you press send.</p>
+      <p class="sub">Rather talk? <a href="tel:+12547272199"><b>(254) 727-2199</b></a></p>
+    </div>
+    <form id="q">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What needs doing?<textarea name="need" placeholder="e.g. swap a ceiling fan, add can lights, quote for a wall charger" required></textarea></label>
+      <button type="submit">Open email with my request</button>
+      <p class="small">Preview form: it prepares an email, it doesn't submit anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Zaap Electric · 1205 S 5th St, Temple, TX 76504 · <a href="tel:+12547272199">(254) 727-2199</a> · <a href="mailto:zaapelectrictx@gmail.com">zaapelectrictx@gmail.com</a></p>
+    <p>Preview by Ridgeliner Sites. Not yet the official site of Zaap Electric.</p>
+  </div>
+</footer>
+
+<div class="cbar"><span><b>Zaap Electric</b><br>5.0 · 55 Google reviews</span><a href="tel:+12547272199">Call now</a></div>
+
+<script>
+document.getElementById('q').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat needs doing:\n'+f.need.value;
+  location.href='mailto:zaapelectrictx@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>

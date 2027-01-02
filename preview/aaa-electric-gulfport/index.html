@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AAA Electric | Electrician in Gulfport, MS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ff4b39;--red-dk:#c92a1a;--slate:#20303c;--slate-2:#2c4152;--cream:#faf7e8;--ink:#1a252e;--muted:#55636d;--line:#e6e0c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,.cb{font-family:Chonburi,Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.preview{background:var(--slate);color:#e9eef2;font-size:14px;text-align:center;padding:9px 16px;line-height:1.4}
+.preview a{color:#ffb2a8;font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0 4px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:46px;height:46px;flex:none}
+.brand b{font-family:Chonburi,serif;font-weight:400;font-size:22px;line-height:1;display:block;color:var(--slate)}
+.brand small{font-size:14px;color:var(--muted);font-style:italic}
+.top .tel{display:none;font-weight:700;text-decoration:none;color:var(--slate);border-bottom:3px solid var(--red)}
+
+/* hero poster */
+.hero{position:relative;overflow:hidden;padding:18px 0 0}
+.hero .bolt{position:absolute;right:-70px;top:-10px;width:260px;height:auto;opacity:.09;pointer-events:none}
+h1{font-size:clamp(34px,9.6vw,78px);line-height:1.08;color:var(--slate);max-width:13ch;position:relative}
+.lede{margin-top:12px;font-size:17px;color:var(--muted);max-width:32em;position:relative}
+.act{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;position:relative}
+.call{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:15px 22px;border-radius:6px;box-shadow:5px 5px 0 var(--slate)}
+.call svg{flex:none}
+.rate{display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.3;color:var(--slate)}
+.rate .n{font-family:Chonburi,serif;font-size:34px;line-height:1}
+.stars{color:var(--red);letter-spacing:2px;font-size:17px}
+.alt{font-size:15px;color:var(--muted);margin-top:12px;position:relative}
+.alt a{font-weight:700;color:var(--slate)}
+
+/* motto band */
+.motto{margin-top:38px;background:var(--red);color:#fff;position:relative}
+.motto:before{content:"";position:absolute;left:0;right:0;top:-22px;height:23px;background:var(--red);clip-path:polygon(0 100%,100% 0,100% 100%)}
+.motto .wrap{padding-top:26px;padding-bottom:30px;display:flex;align-items:center;gap:18px}
+.motto p{font-family:Chonburi,serif;font-size:clamp(26px,7vw,52px);line-height:1.1}
+.motto svg{flex:none;width:44px;height:64px}
+.motto small{display:block;font-family:Karla,sans-serif;font-size:14px;margin-top:6px;color:#ffe2dd}
+
+section{padding:64px 0}
+h2{font-size:clamp(30px,8vw,54px);line-height:1.1;color:var(--slate)}
+.sub{margin-top:12px;color:var(--muted);font-size:18px;max-width:34em}
+
+/* story */
+.story{background:var(--slate);color:#e6ecf0}
+.story h2{color:#fff}
+.story-grid{display:grid;gap:34px}
+.story p{font-size:18px;max-width:34em}
+.story p+p{margin-top:14px}
+.story em{color:#fff;font-style:normal;font-weight:700}
+.facts{list-style:none;border-top:2px solid var(--slate-2)}
+.facts li{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:2px solid var(--slate-2)}
+.facts .big{font-family:Chonburi,serif;font-size:34px;line-height:1;color:var(--red);min-width:3.4ch}
+.facts span:last-child{font-size:17px}
+
+/* services poster list */
+.jobs{margin-top:30px;list-style:none;counter-reset:j}
+.jobs li{counter-increment:j;display:grid;grid-template-columns:auto 1fr;gap:4px 18px;padding:20px 0;border-bottom:3px solid var(--slate)}
+.jobs li:first-child{border-top:3px solid var(--slate)}
+.jobs li:before{content:counter(j,decimal-leading-zero);grid-row:span 2;font-family:Chonburi,serif;font-size:30px;line-height:1.1;color:var(--red)}
+.jobs h3{font-size:24px;line-height:1.2;color:var(--slate)}
+.jobs p{color:var(--muted);font-size:17px}
+.mention{margin-top:28px;background:#fff;border-left:8px solid var(--red);padding:18px 20px}
+.mention p{font-size:17px}
+.mention b{color:var(--slate)}
+
+/* reviews */
+.rev{background:#fff;border-top:3px solid var(--slate);border-bottom:3px solid var(--slate)}
+.quotes{margin-top:34px;display:grid;gap:34px}
+.quotes figure{position:relative;padding-left:22px;border-left:4px solid var(--red)}
+.quotes figure:nth-child(2){border-left-color:var(--slate)}
+.quotes blockquote{font-size:19px;line-height:1.55;color:var(--ink)}
+.quotes figcaption{margin-top:10px;font-weight:700;color:var(--slate);font-size:15px}
+.quotes figcaption span{font-weight:400;color:var(--muted)}
+.rev .head{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:flex-end;justify-content:space-between}
+.score{display:flex;align-items:center;gap:12px}
+.score .n{font-family:Chonburi,serif;font-size:56px;line-height:1;color:var(--red)}
+.score p{font-size:15px;line-height:1.35;color:var(--muted)}
+.score b{color:var(--slate);display:block;font-size:17px}
+
+/* area */
+.area-grid{display:grid;gap:26px;align-items:center}
+.coast{width:100%;height:auto;max-width:520px}
+.area p{margin-top:14px;font-size:18px;color:var(--muted);max-width:30em}
+.area p b{color:var(--slate)}
+
+/* estimate */
+.est{background:var(--slate);color:#e6ecf0}
+.est h2{color:#fff}
+.est .sub{color:#c7d2da}
+.est-grid{display:grid;gap:30px}
+.contact{margin-top:22px;list-style:none;font-size:17px}
+.contact li{padding:10px 0;border-bottom:1px solid var(--slate-2)}
+.contact a{color:#fff;font-weight:700}
+form{display:grid;gap:15px;background:var(--cream);color:var(--ink);padding:24px 20px;border-radius:4px;box-shadow:8px 8px 0 var(--red)}
+label{display:grid;gap:6px;font-weight:700;font-size:15px;color:var(--slate)}
+input,textarea{font:inherit;font-size:17px;padding:12px 13px;border:2px solid #cfc9ad;border-radius:4px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid var(--red);outline-offset:0}
+textarea{min-height:110px;resize:vertical}
+button{font:inherit;font-weight:700;font-size:19px;padding:15px;border:0;border-radius:4px;background:var(--red);color:#fff;cursor:pointer}
+.small{font-size:14px;color:var(--muted)}
+
+footer{background:#142029;color:#b9c6cf;font-size:14px;padding:26px 0 104px}
+footer a{color:#fff}
+footer p+p{margin-top:6px}
+
+.cbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--slate);padding:10px 14px;display:flex;gap:10px;align-items:center;border-top:4px solid var(--red)}
+.cbar span{flex:1;font-size:14px;line-height:1.25;color:#c7d2da}
+.cbar span b{color:#fff}
+.cbar a{background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:12px 18px;border-radius:4px;white-space:nowrap}
+
+@media(min-width:840px){
+  .top .tel{display:inline}
+  .hero{padding-top:40px}
+  .hero .bolt{right:4%;top:10px;width:380px;opacity:.13}
+  .lede{font-size:20px}
+  .story-grid{grid-template-columns:1.2fr 1fr;gap:70px;align-items:start}
+  .jobs{display:grid;grid-template-columns:1fr 1fr;column-gap:60px}
+  .jobs li:nth-child(2){border-top:3px solid var(--slate)}
+  .quotes{grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+  .area-grid{grid-template-columns:1fr 1fr;gap:60px}
+  .est-grid{grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+  footer{padding-bottom:30px}.cbar{display:none}
+}
+</style>
+</head>
+<body>
+<div class="preview">This is a free preview made by <a href="https://ridgelinersites.com">Ridgeliner Sites</a> for AAA Electric.</div>
+
+<header class="hero">
+  <svg class="bolt" viewBox="0 0 100 160" aria-hidden="true"><path d="M62 0 10 92h34L30 160l60-100H54L70 0z" fill="#ff4b39"/></svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="3" fill="#ff4b39"/><path d="M28 6 13 27h9l-4 15 17-22h-9l5-14z" fill="#fff"/></svg>
+        <span><b>AAA Electric</b><small>Accurate And Affordable</small></span>
+      </a>
+      <a class="tel" href="tel:+12286099079">(228) 609-9079</a>
+    </div>
+    <h1 style="margin-top:14px">After Katrina, we vowed to help our coast rebuild.</h1>
+    <p class="lede">Family owned and operated in Gulfport, with over 35 years of combined electrical expertise. Master Electrical license, fully insured, open 24 hours.</p>
+    <div class="act">
+      <a class="call" href="tel:+12286099079"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (228) 609-9079</a>
+      <div class="rate"><span class="n">4.6</span><span><span class="stars" aria-hidden="true">★</span> stars on Google<br>from 20 reviews</span></div>
+    </div>
+    <p class="alt">Rather text? Their other line, <a href="sms:+12283047672">228-304-7672</a>, takes calls and texts.</p>
+  </div>
+  <div class="motto">
+    <div class="wrap">
+      <svg viewBox="0 0 44 64" aria-hidden="true"><path d="M28 0 4 38h14L12 64l28-40H25L32 0z" fill="#fff"/></svg>
+      <p>Customer 1st. Safety always.<small>From AAA Electric's reply to a Google review</small></p>
+    </div>
+  </div>
+</header>
+
+<section class="story">
+  <div class="wrap story-grid">
+    <div>
+      <h2>The scoop about AAA</h2>
+      <p style="margin-top:18px">They have been working in the electrical community since the 1990s. Then Hurricane Katrina ravaged the coast, and their own homes along with so many of their neighbors'.</p>
+      <p>So they stepped up and made a promise: <em>to always be here to help the coast rebuild, grow, and become as safe as if it were their own family homes they were working on.</em></p>
+    </div>
+    <ul class="facts">
+      <li><span class="big">35+</span><span>years of combined electrical expertise</span></li>
+      <li><span class="big">2005</span><span>loyally serving customers since then</span></li>
+      <li><span class="big">24h</span><span>open 24 hours, per their Google listing</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Homes, businesses, and the call you didn't plan on</h2>
+    <p class="sub">Your home or business plays a huge part in your day-to-day life. AAA helps with every electrical part of the project.</p>
+    <ol class="jobs">
+      <li><h3>Commercial businesses</h3><p>Backed by a Master Electrical license and full insurance.</p></li>
+      <li><h3>Building your dream home</h3><p>Help with every electrical part of the build.</p></li>
+      <li><h3>Electrical safety emergencies</h3><p>The unexpected ones. Their Google listing shows them open 24 hours.</p></li>
+      <li><h3>New fixtures</h3><p>Tired of seeing the same ole fixtures? Swap them out.</p></li>
+    </ol>
+    <div class="mention"><p><b>Jobs customers mention in reviews:</b> lightning strike repair, dead outlets in a new house, and a ceiling fan and chandelier install.</p></div>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="wrap">
+    <div class="head">
+      <h2>What the coast says about Ben and his crew</h2>
+      <div class="score"><span class="n">4.6</span><p><b>20 Google reviews</b>Fair prices, fast response, quality work</p></div>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>"Called after getting home from work to find our house a victim of a lightning strike. He came out to help us sort out what needed to be fixed and what needed to be replaced. Very reasonably priced, high quality, friendly, professional and fast."</blockquote><figcaption>Matt W. <span>· Google review</span></figcaption></figure>
+      <figure><blockquote>"Just moved into our new house to find two outlets in a bedroom were not working.  Called Ben on a Saturday and he showed up promptly. He offered a great solution, and did the work clean and efficiently.  He is my go to electrician from now on."</blockquote><figcaption>Jerome R. <span>· Local Guide · Google review</span></figcaption></figure>
+      <figure><blockquote>"Ben and his crew are very professional and knowledgeable.  I had a ceiling fan and chandelier to be installed.  Their prices are more reasonable than others that were contacted."</blockquote><figcaption>George H. <span>· Google review</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap area-grid">
+    <svg class="coast" viewBox="0 0 520 170" aria-hidden="true">
+      <g fill="none" stroke-linecap="round">
+        <path d="M0 70 C60 58 110 84 170 72 S280 52 340 70 S450 90 520 66" stroke="#20303c" stroke-width="4"/>
+        <path d="M0 104 C70 92 120 116 190 104 S300 86 360 102 S460 120 520 100" stroke="#ff4b39" stroke-width="4"/>
+        <path d="M0 138 C80 126 130 148 210 136 S320 120 380 134 S470 150 520 132" stroke="#20303c" stroke-width="2" opacity=".5"/>
+      </g>
+      <circle cx="170" cy="72" r="9" fill="#ff4b39"/>
+      <text x="184" y="52" font-family="Chonburi, serif" font-size="22" fill="#20303c">Gulfport</text>
+    </svg>
+    <div class="area">
+      <h2>Gulfport and the Mississippi Gulf Coast</h2>
+      <p>AAA Electric is based in <b>Gulfport</b> and works across <b>the coast</b> they call home. Not sure they reach you? Call or text and ask.</p>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <h2>Ask AAA for an estimate</h2>
+      <p class="sub">Fill this in and it opens an email on your device to baykarate911@gmail.com with your details ready. This page sends nothing itself; you press send.</p>
+      <ul class="contact">
+        <li>Call: <a href="tel:+12286099079">(228) 609-9079</a></li>
+        <li>Call or text: <a href="tel:+12283047672">228-304-7672</a></li>
+        <li>Email: <a href="mailto:baykarate911@gmail.com">baykarate911@gmail.com</a></li>
+      </ul>
+    </div>
+    <form id="q">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What's going on?<textarea name="need" placeholder="e.g. two outlets stopped working, or a new chandelier to hang" required></textarea></label>
+      <button type="submit">Open email with my request</button>
+      <p class="small">Preview form: it prepares an email, it doesn't submit anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>AAA Electric · Gulfport, MS · <a href="tel:+12286099079">(228) 609-9079</a> · <a href="mailto:baykarate911@gmail.com">baykarate911@gmail.com</a></p>
+    <p>Preview by Ridgeliner Sites. Not yet the official site of AAA Electric.</p>
+  </div>
+</footer>
+
+<div class="cbar"><span><b>AAA Electric</b><br>4.6 · 20 Google reviews</span><a href="tel:+12286099079">Call now</a></div>
+
+<script>
+document.getElementById('q').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target;
+  var body='Name: '+f.name.value+'\nPhone: '+f.phone.value+'\n\nWhat I need:\n'+f.need.value;
+  location.href='mailto:baykarate911@gmail.com?subject='+encodeURIComponent('Estimate request from '+f.name.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "45aaa4acf7db478f9c3910f2337dc36f"}'></script>
+</body>
+</html>
